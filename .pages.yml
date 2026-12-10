@@ -1,0 +1,584 @@
+# Pages CMS: what Mathew sees when he edits the website at https://app.pagescms.org
+media:
+  - name: audio
+    label: Audio
+    input: media/audio
+    output: /media/audio
+  - name: photos
+    label: Photos
+    input: media/people
+    output: /media/people
+components:
+  language:
+    type: object
+    fields:
+      - name: title
+        label: Title
+        type: string
+      - name: verse
+        label: Bible verse
+        type: text
+      - name: reference
+        label: Verse reference
+        type: string
+        description: "For example: സങ്കീർത്തനങ്ങൾ 23:1 · സത്യവേദപുസ്തകം"
+      - name: message
+        label: Message
+        type: rich-text
+        options:
+          media: false
+      - name: prayer
+        label: Closing prayer
+        type: text
+      - name: audio
+        label: Audio recording
+        type: file
+        options:
+          media: audio
+content:
+  - name: guided
+    label: Guided by God
+    type: collection
+    path: content/guided-by-god
+    icon: flame
+    create:
+      label: New daily message
+    view:
+      fields:
+        - title
+        - date
+        - author
+      primary: title
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        description: The message appears on the website on this date, at about 5 am. Choose a future date to schedule it.
+      - name: author
+        label: Written by
+        type: reference
+        default: Mathew Thayyil
+        options:
+          collection: people
+          value: "{name}"
+          label: "{name}"
+      - name: verse
+        label: Bible verse
+        type: text
+        description: The words of the verse, without quotation marks.
+      - name: reference
+        label: Verse reference
+        type: string
+        description: "For example: Psalm 23:1 · KJV"
+      - name: message
+        label: Message
+        type: rich-text
+        options:
+          media: false
+      - name: prayer
+        label: Closing prayer
+        type: text
+        description: Optional.
+      - name: audio
+        label: Audio recording (English)
+        type: file
+        description: Optional. An MP3 of the message being read aloud.
+        options:
+          media: audio
+      - name: video
+        label: Video
+        type: object
+        description: Optional. Paste the YouTube link. Leave empty if there is no video.
+        fields:
+          - name: link
+            label: YouTube link
+            type: string
+          - name: title
+            label: Video title
+            type: string
+          - name: kind
+            label: What kind of video
+            type: select
+            default: This message on video
+            options:
+              values:
+                - This message on video
+                - A short explanation
+                - An added reflection
+                - A greeting
+          - name: title_ml
+            label: Video title in Malayalam
+            type: string
+          - name: title_hi
+            label: Video title in Hindi
+            type: string
+      - name: malayalam
+        label: Malayalam (optional)
+        component: language
+        description: Fill this in when the Malayalam version is ready. If it is empty, the message shows in English only.
+      - name: hindi
+        label: Hindi (optional)
+        component: language
+        description: Fill this in when the Hindi version is ready. If it is empty, the message shows in English only.
+      - name: draft
+        label: Keep as a draft (don’t show it on the website yet)
+        type: boolean
+        default: false
+  - name: rooted
+    label: Rooted in Promise
+    type: collection
+    path: content/rooted-in-promise
+    icon: sprout
+    create:
+      label: New message
+    view:
+      fields:
+        - title
+        - date
+        - author
+      primary: title
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        description: The message appears on the website on this date, at about 5 am. Choose a future date to schedule it.
+      - name: author
+        label: Written by
+        type: reference
+        default: Mathew Thayyil
+        options:
+          collection: people
+          value: "{name}"
+          label: "{name}"
+      - name: verse
+        label: Bible verse
+        type: text
+        description: The words of the verse, without quotation marks.
+      - name: reference
+        label: Verse reference
+        type: string
+        description: "For example: Psalm 23:1 · KJV"
+      - name: message
+        label: Message
+        type: rich-text
+        options:
+          media: false
+      - name: prayer
+        label: Closing prayer
+        type: text
+        description: Optional.
+      - name: audio
+        label: Audio recording (English)
+        type: file
+        description: Optional. An MP3 of the message being read aloud.
+        options:
+          media: audio
+      - name: video
+        label: Video
+        type: object
+        description: Optional. Paste the YouTube link. Leave empty if there is no video.
+        fields:
+          - name: link
+            label: YouTube link
+            type: string
+          - name: title
+            label: Video title
+            type: string
+          - name: kind
+            label: What kind of video
+            type: select
+            default: This message on video
+            options:
+              values:
+                - This message on video
+                - A short explanation
+                - An added reflection
+                - A greeting
+          - name: title_ml
+            label: Video title in Malayalam
+            type: string
+          - name: title_hi
+            label: Video title in Hindi
+            type: string
+      - name: malayalam
+        label: Malayalam (optional)
+        component: language
+        description: Fill this in when the Malayalam version is ready. If it is empty, the message shows in English only.
+      - name: hindi
+        label: Hindi (optional)
+        component: language
+        description: Fill this in when the Hindi version is ready. If it is empty, the message shows in English only.
+      - name: draft
+        label: Keep as a draft (don’t show it on the website yet)
+        type: boolean
+        default: false
+  - name: renewed
+    label: Renewed in Covenant
+    type: collection
+    path: content/renewed-in-covenant
+    icon: rainbow
+    create:
+      label: New message
+    view:
+      fields:
+        - title
+        - date
+        - author
+      primary: title
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        description: The message appears on the website on this date, at about 5 am. Choose a future date to schedule it.
+      - name: author
+        label: Written by
+        type: reference
+        default: Mathew Thayyil
+        options:
+          collection: people
+          value: "{name}"
+          label: "{name}"
+      - name: verse
+        label: Bible verse
+        type: text
+        description: The words of the verse, without quotation marks.
+      - name: reference
+        label: Verse reference
+        type: string
+        description: "For example: Psalm 23:1 · KJV"
+      - name: message
+        label: Message
+        type: rich-text
+        options:
+          media: false
+      - name: prayer
+        label: Closing prayer
+        type: text
+        description: Optional.
+      - name: audio
+        label: Audio recording (English)
+        type: file
+        description: Optional. An MP3 of the message being read aloud.
+        options:
+          media: audio
+      - name: video
+        label: Video
+        type: object
+        description: Optional. Paste the YouTube link. Leave empty if there is no video.
+        fields:
+          - name: link
+            label: YouTube link
+            type: string
+          - name: title
+            label: Video title
+            type: string
+          - name: kind
+            label: What kind of video
+            type: select
+            default: This message on video
+            options:
+              values:
+                - This message on video
+                - A short explanation
+                - An added reflection
+                - A greeting
+          - name: title_ml
+            label: Video title in Malayalam
+            type: string
+          - name: title_hi
+            label: Video title in Hindi
+            type: string
+      - name: malayalam
+        label: Malayalam (optional)
+        component: language
+        description: Fill this in when the Malayalam version is ready. If it is empty, the message shows in English only.
+      - name: hindi
+        label: Hindi (optional)
+        component: language
+        description: Fill this in when the Hindi version is ready. If it is empty, the message shows in English only.
+      - name: draft
+        label: Keep as a draft (don’t show it on the website yet)
+        type: boolean
+        default: false
+  - name: guest
+    label: Guest Voice
+    type: collection
+    path: content/guest-voice
+    icon: users
+    create:
+      label: New guest message
+    view:
+      fields:
+        - title
+        - date
+        - author
+      primary: title
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        description: The message appears on the website on this date, at about 5 am.
+      - name: author
+        label: Guest
+        type: reference
+        required: true
+        description: Add the guest under People first, with their photo and role.
+        options:
+          collection: people
+          value: "{name}"
+          label: "{name}"
+      - name: verse
+        label: Bible verse
+        type: text
+      - name: reference
+        label: Verse reference
+        type: string
+        description: "For example: John 14:27 · KJV"
+      - name: summary
+        label: Short introduction
+        type: text
+        description: One or two sentences shown on the Guest Voice page.
+      - name: message
+        label: Message
+        type: rich-text
+        options:
+          media: false
+      - name: prayer
+        label: Closing prayer
+        type: text
+        description: Optional.
+      - name: audio
+        label: Audio recording (English)
+        type: file
+        description: Optional. An MP3 of the message being read aloud.
+        options:
+          media: audio
+      - name: video
+        label: Video
+        type: object
+        description: Optional. The guest’s video can be different from the written message.
+        fields:
+          - name: link
+            label: YouTube link
+            type: string
+          - name: title
+            label: Video title
+            type: string
+          - name: kind
+            label: What kind of video
+            type: select
+            default: A greeting
+            options:
+              values:
+                - A greeting
+                - This message on video
+                - A short explanation
+                - An added reflection
+          - name: title_ml
+            label: Video title in Malayalam
+            type: string
+          - name: title_hi
+            label: Video title in Hindi
+            type: string
+      - name: malayalam
+        label: Malayalam (optional)
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: verse
+            label: Bible verse
+            type: text
+          - name: reference
+            label: Verse reference
+            type: string
+          - name: summary
+            label: Short introduction
+            type: text
+          - name: message
+            label: Message
+            type: rich-text
+            options:
+              media: false
+          - name: prayer
+            label: Closing prayer
+            type: text
+          - name: audio
+            label: Audio recording
+            type: file
+            options:
+              media: audio
+      - name: hindi
+        label: Hindi (optional)
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: verse
+            label: Bible verse
+            type: text
+          - name: reference
+            label: Verse reference
+            type: string
+          - name: summary
+            label: Short introduction
+            type: text
+          - name: message
+            label: Message
+            type: rich-text
+            options:
+              media: false
+          - name: prayer
+            label: Closing prayer
+            type: text
+          - name: audio
+            label: Audio recording
+            type: file
+            options:
+              media: audio
+      - name: draft
+        label: Keep as a draft (don’t show it on the website yet)
+        type: boolean
+        default: false
+  - name: reflections
+    label: Reflections
+    type: collection
+    path: content/reflections
+    icon: message-circle
+    create:
+      label: Publish a reflection
+    filename: "{year}-{month}-{day}-{primary}.yml"
+    view:
+      fields:
+        - name
+        - date
+        - kind
+      primary: name
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: name
+        label: Name and place, as they want it shown
+        type: string
+        description: "For example: Leena, Dubai. Leave empty to show “Anonymous”."
+      - name: reflection
+        label: Their reflection
+        type: text
+        required: true
+        description: Copy it from the email. You can correct small typing mistakes.
+      - name: kind
+        label: What kind of reflection
+        type: select
+        default: peace
+        options:
+          values:
+            - value: peace
+              label: A verse brought me peace
+            - value: challenged
+              label: A message challenged me
+            - value: answered
+              label: An answered prayer
+            - value: other
+              label: Something else
+      - name: about
+        label: Message it is about
+        type: string
+        description: Copy the “Message link” line from the email. Leave empty if it was about something else.
+  - name: people
+    label: People
+    type: collection
+    path: content/people
+    icon: user
+    create:
+      label: Add a person
+    filename: "{primary}.yml"
+    view:
+      fields:
+        - name
+        - role
+      primary: name
+    fields:
+      - name: name
+        label: Name in English
+        type: string
+        required: true
+        description: Write it exactly as it should appear. This is also how you choose them when writing a message.
+      - name: role
+        label: Role or description
+        type: string
+        description: "For example: Senior pastor, Muscat"
+      - name: photo
+        label: Photo
+        type: image
+        description: A clear head-and-shoulders photo works best.
+        options:
+          media: photos
+      - name: name_ml
+        label: Name in Malayalam
+        type: string
+      - name: role_ml
+        label: Role in Malayalam
+        type: string
+      - name: name_hi
+        label: Name in Hindi
+        type: string
+      - name: role_hi
+        label: Role in Hindi
+        type: string
+      - name: initials
+        label: Initials (if there is no photo)
+        type: string
+        description: "Optional. For example: PS"
+  - name: settings
+    label: Settings
+    type: file
+    path: content/settings.yml
+    icon: settings
+    fields:
+      - name: whatsapp_channel
+        label: WhatsApp Channel link
+        type: string
+        description: The buttons that say “Follow the WhatsApp Channel” open this link.
+      - name: forms_access_key
+        label: Web3Forms access key
+        type: string
+        description: Prayer requests, reflections and guest submissions are emailed using this key. Change it only if the email address changes.
