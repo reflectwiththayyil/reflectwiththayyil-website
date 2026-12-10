@@ -15,6 +15,7 @@ const { L, LANGS, LANGNAME, WD, MO, MS, TR } = STR;
 // "Today" is the date in India when the site is built. The site rebuilds every morning.
 const TODAY = process.env.SITE_DATE || new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
 const YEAR = TODAY.slice(0, 4);
+const LAUNCH = '2027-01-01'; // public launch day, shown on the home page until the first message appears
 
 /* ---------- reading content ---------- */
 const readYaml = f => yaml.load(fs.readFileSync(f, 'utf8'), { schema: yaml.CORE_SCHEMA }) || {};
@@ -305,7 +306,22 @@ function vHome() {
     <div class="glow">${card}</div>
   </div>`;
   } else {
-    hero = `<div class="wrap hero1"><div class="h1t"><p class="lab">${t('eyebrow')}</p><h1 class="d">${t('tag')}</h1><p class="lead">${t('lead')}</p><p class="lead" style="margin-top:-10px">${t('soon')}</p><div class="row">${waBtn('b-gold', 'wa')}</div></div></div>`;
+    // Before the first message is published (launch on 1 Jan 2027), show a launch card in the same place as today's message.
+    // It only shows in a language whose launch-card text has been filled in (strings.json, pc*); otherwise the page stays as before.
+    const pre = !!(L.pcTitle && L.pcTitle[LI()]);
+    const pd = dp(LAUNCH), me = Object.keys(P).find(k => /^Mathew/.test(P[k].n[0])) || Object.keys(P)[0];
+    const card = pre ? `<article class="today3">
+    <a class="t3" href="${pu('prayer')}" aria-label="${esc(t('pcTitle'))}">
+      <span class="t3h"><span class="t3n">${pd.n}</span><span class="t3m"><b>${t('pcWhen')}</b><span>${WD[LI()][pd.w]} · ${MO[LI()][pd.m]} ${pd.y}</span></span></span>
+      <span class="sec t3s">${ic('guided', 20)}${t('pcLab')}</span>
+      <span class="d t3t">${t('pcTitle')}</span>
+      <blockquote class="verse t3v">“${t('pcVerse')}”</blockquote>
+      <span class="t3f"><span class="vref">${t('pcRef')}</span>${me ? `<span class="t3by">${av(me)}${pick(P[me].n)}</span>` : ''}</span>
+      <span class="t3r">${t('pcCta')} <i aria-hidden="true">→</i></span>
+    </a>
+  </article>` : '';
+    const soonLine = pre && L.soonDate[LI()] ? t('soonDate') : t('soon');
+    hero = `<div class="wrap hero1"><div class="h1t"><p class="lab">${t('eyebrow')}</p><h1 class="d">${t('tag')}</h1><p class="lead">${t('lead')}</p><p class="lead" style="margin-top:-10px">${soonLine}</p><div class="row">${waBtn('b-gold', 'wa')}</div></div>${pre ? `<div class="glow">${card}</div>` : ''}</div>`;
   }
   const nonGuest = ps.filter(m => m.sec !== 'guest');
   const lists = ['all', 'guided', 'rooted', 'renewed'].map(k => {
