@@ -4,7 +4,6 @@ date: "2027-01-01"
 author: Rev. Dr. Babu K. Mathew
 verse: Your word is a lamp to my feet and a light to my path.
 reference: Psalm 119:105 · NKJV
-summary: Rev. Dr. Babu K. Mathew sends his greetings and prayers as Reflect with Thayyil begins, that God’s Word shared here will bring light and new strength to many.
 message: |-
   Dear Br. Mathew K. Thayyil,
 
@@ -37,7 +36,6 @@ malayalam:
   title: ""
   verse: ""
   reference: ""
-  summary: ""
   message: ""
   prayer: ""
   audio: ""
@@ -45,7 +43,6 @@ hindi:
   title: ""
   verse: ""
   reference: ""
-  summary: ""
   message: ""
   prayer: ""
   audio: ""

@@ -48,7 +48,7 @@ const personKey = name => {
   const n = str(name);
   if (byName[n.toLowerCase()]) return byName[n.toLowerCase()];
   const key = 'p-' + n.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-  if (!P[key]) P[key] = { n: [n || 'Mathew Thayyil', '', ''], r: null, img: '', ini: '' };
+  if (!P[key]) P[key] = { n: [n || 'Mathew K Thayyil', '', ''], r: null, img: '', ini: '' };
   return key;
 };
 
@@ -322,7 +322,7 @@ function vHome() {
   <section class="wrap sect"><div class="sh"><div><p class="lab">${t('reflections')}</p><h2 class="d">${t('rTag')}</h2><p>${t('rSub')} ${t('rIntro')}</p></div></div>
     ${cs.length ? `<div class="rgrid">${cs.map(rcard).join('')}</div>` : `<p class="empty">${t('rEmpty')}</p>`}
     <div class="row" style="margin-top:26px;align-items:center"><a class="btn b-ind" href="${pu('reflections')}#rform">${t('rShare')}</a><a class="more" href="${pu('reflections')}">${t('rAll')}</a></div></section>
-  <section class="wrap sect" id="subscribe" style="padding-top:0"><div class="ab"><a href="${pu('about')}"><img src="/img/mathew-close.jpg" alt="Mathew Thayyil" width="400" height="500" loading="lazy"></a>
+  <section class="wrap sect" id="subscribe" style="padding-top:0"><div class="ab"><a href="${pu('about')}"><img src="/img/mathew-close.jpg" alt="Mathew K Thayyil" width="400" height="500" loading="lazy"></a>
     <div><p class="lab">${t('about')}</p><h2 class="d">${t('hi')}</h2><p>${t('bioShort')}</p><a class="more" href="${pu('about')}">${t('moreAbout')}</a></div>
     ${WA_CHANNEL ? `<div class="frame sub"><h3 class="d">${t('subH')}</h3><p style="margin:0;color:#4A5163">${t('subP')}</p>${waBtn('b-ind')}</div>` : ''}</div></section>
   </main>${footer()}`;
@@ -429,7 +429,7 @@ function vPrayer() {
 }
 
 function vAbout() {
-  return `<div class="top">${header('about')}<div class="wrap abt"><div class="portrait"><img src="/img/mathew-portrait.jpg" alt="Mathew Thayyil holding a microphone" width="560" height="700" style="width:100%;aspect-ratio:4/5;object-fit:cover"></div>
+  return `<div class="top">${header('about')}<div class="wrap abt"><div class="portrait"><img src="/img/mathew-portrait.jpg" alt="Mathew K Thayyil holding a microphone" width="560" height="700" style="width:100%;aspect-ratio:4/5;object-fit:cover"></div>
   <div class="txt"><p class="lab">${t('eyebrow')}</p><h1 class="d">${t('abH')}</h1><p>${t('bio1')}</p></div></div><div class="kas r"></div></div>
   <main id="main"><section class="wrap sect"><div class="sh"><h2 class="d">${t('truthsAbout')}</h2></div><div class="truths">${truths()}</div>
   <p style="max-width:40em;margin:clamp(40px,5vw,64px) 0 8px;font-size:20px;color:var(--body)">${t('bio2')}</p><p style="margin:0 0 28px;font-size:20px;color:var(--body)">${t('bio3')}</p>

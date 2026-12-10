@@ -4,7 +4,6 @@ date: "2027-01-01"
 author: Pr. Sam T. Varghese
 verse: Your word is a lamp to my feet and a light to my path.
 reference: Psalm 119:105 · NKJV
-summary: Pr. Sam T. Varghese blesses the launch of Reflect with Thayyil and prays that it will touch lives and make Christ known.
 message: |-
   It is with great joy that I extend my heartfelt blessings and greetings to *Reflect With Thayyil* on the occasion of its launch.
 
@@ -33,7 +32,6 @@ malayalam:
   title: ""
   verse: ""
   reference: ""
-  summary: ""
   message: ""
   prayer: ""
   audio: ""
@@ -41,7 +39,6 @@ hindi:
   title: ""
   verse: ""
   reference: ""
-  summary: ""
   message: ""
   prayer: ""
   audio: ""
