@@ -1,6 +1,6 @@
 # Reflect with Thayyil
 
-The website at **reflectwiththayyil.com**: daily messages from Mathew Thayyil in English, Malayalam and Hindi.
+The website at **reflectwiththayyil.com**: daily messages from Mathew K Thayyil in English, Malayalam and Hindi.
 
 ## How it works
 

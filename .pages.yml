@@ -65,7 +65,7 @@ content:
       - name: author
         label: Written by
         type: reference
-        default: Mathew Thayyil
+        default: Mathew K Thayyil
         options:
           collection: people
           value: "{name}"
@@ -161,7 +161,7 @@ content:
       - name: author
         label: Written by
         type: reference
-        default: Mathew Thayyil
+        default: Mathew K Thayyil
         options:
           collection: people
           value: "{name}"
@@ -257,7 +257,7 @@ content:
       - name: author
         label: Written by
         type: reference
-        default: Mathew Thayyil
+        default: Mathew K Thayyil
         options:
           collection: people
           value: "{name}"
