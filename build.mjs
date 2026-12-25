@@ -153,12 +153,12 @@ const mainAct = m => `${FI.text}${t(m.sec === 'guest' ? 'readMsg' : 'readMore')}
 const waBtn = (cls, label) => WA_CHANNEL ? `<a class="btn ${cls}" href="${esc(WA_CHANNEL)}" target="_blank" rel="noopener">${WAI}${t(label || 'waCh')}</a>` : '';
 
 /* ---------- page shell ---------- */
-const PAGEMAP = { guided: SECS.guided + '/', rooted: SECS.rooted + '/', renewed: SECS.renewed + '/', guest: SECS.guest + '/', reflections: 'reflections/', prayer: 'prayer-drop/', about: 'about/', messages: 'messages/', privacy: 'privacy/', 'guest-share': SECS.guest + '/share/', home: '' };
+const PAGEMAP = { guided: SECS.guided + '/', rooted: SECS.rooted + '/', renewed: SECS.renewed + '/', guest: SECS.guest + '/', reflections: 'reflections/', prayer: 'prayer-drop/', about: 'about/', story: 'about/my-story/', messages: 'messages/', privacy: 'privacy/', 'guest-share': SECS.guest + '/share/', home: '' };
 const pu = k => u(PAGEMAP[k]);
 let ALT_LANGS = ['en', 'ml', 'hi'];   // languages this page exists in
 
 function langSwitch() {
-  return `<div class="lang" role="group" aria-label="Language">${LANGS.map(([c, l]) => `<a class="${c}" href="${PFX(c) + HERE}" lang="${c}" hreflang="${c}" aria-current="${lang === c ? 'true' : 'false'}" data-setlang="${c}">${l}</a>`).join('')}</div>`;
+  return `<div class="lang" role="group" aria-label="Language">${LANGS.map(([c, l]) => `<a class="${c}" href="${PFX(c) + (ALT_LANGS.includes(c) ? HERE : PAGEMAP.about)}" lang="${c}" hreflang="${c}" aria-current="${lang === c ? 'true' : 'false'}" data-setlang="${c}">${l}</a>`).join('')}</div>`;
 }
 const NAV = ['guided', 'rooted', 'renewed', 'guest', 'reflections', 'prayer', 'about'];
 const LOGO = (lg = 'lg') => `<img class="${lg}" src="/img/rt-logo.webp" alt="" width="43" height="52">`;
@@ -278,6 +278,9 @@ function rcard(c) {
    <div class="ft"><span>${esc(c.n || t('anonymous'))} · ${dShort(c.d)}</span><button type="button" class="amen" data-amen="${c.id}" aria-pressed="false">${t('amen')}</button></div></article>`;
 }
 const thanks = (img, inner, id) => `<div class="thanks" role="status" id="${id}" hidden><img src="${img}" alt="" width="${img.includes('prayer') ? 110 : 50}" height="${img.includes('prayer') ? 118 : 61}">${inner}</div>`;
+// Text that has been written in the current language only. Empty until a translation is filled in (strings.json).
+const own = k => (L[k] && L[k][LI()]) || '';
+const headVerse = (v, ref) => own(v) ? `<blockquote class="verse hv">“${own(v)}”<cite class="vref">${own(ref)}</cite></blockquote>` : '';
 const honeypot = '<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">';
 
 /* ---------- views ---------- */
@@ -405,7 +408,7 @@ function vReflections() {
     <p class="err" id="r-err" role="alert"></p>${honeypot}
     <button type="submit" class="btn b-ind">${t('rSend')}</button></form>
     ${thanks('/img/rt-logo.webp', `<h2 class="d">${t('rSentH')}</h2><p>${t('rSentP')}</p><button type="button" class="btn b-line" data-act="again">${t('rShare')}</button>`, 'r-thanks')}`;
-  return top('reflections', `<div class="wrap ph"><p class="lab">${t('reflections')}</p><h1 class="d">${t('rTag')}</h1><p>${t('rSub')}</p><p style="font-size:17px;margin-top:14px">${t('rIntro')}</p></div>`) + `<main id="main" class="mist"><div class="wrap sect">
+  return top('reflections', `<div class="wrap ph"><p class="lab">${t('reflections')}</p><h1 class="d">${t('rTag')}</h1><p>${t('rSub')}</p>${headVerse('rVerse', 'rRef')}<p style="font-size:17px;margin-top:14px">${t('rIntro')}</p></div>`) + `<main id="main" class="mist"><div class="wrap sect">
     <div class="rlay"><div class="rfeed"><div class="row" style="justify-content:space-between;align-items:center"><h2 class="d" style="font-size:calc(var(--ds)*30px)">${t('rShared')}</h2><a class="btn b-ind jump" href="#rform">${t('rShare')}</a></div>${cs.length ? cs.map(rcard).join('') : `<p class="empty">${t('rEmpty')}</p>`}
       <div class="cta"><div><h3 class="d">${t('longer')}</h3><p>${t('beGuestP')}</p></div><a class="btn b-line" href="${pu('guest-share')}">${t('beGuestBtn')}</a></div></div>
     <div class="rform frame" id="rform">${form}</div></div></div></main>${footer()}`;
@@ -440,20 +443,27 @@ function vPrayer() {
     <p class="err" id="pd-err" role="alert"></p>${honeypot}
     <div class="row" style="align-items:center"><button type="submit" class="btn b-ind">${t('sendReq')}</button><span class="hint">${t('straight')}</span></div></form>
     ${thanks('/img/prayer-box.webp', `<h2 class="d">${t('sentH')}</h2><p>${t('sentP')}</p><p class="sos">${t('danger')}</p><div class="row"><a class="btn b-ind" href="${pu('home')}">${t('readLatest')}</a><button type="button" class="btn b-line" data-act="again">${t('another')}</button></div>`, 'pd-thanks')}`;
-  return top('prayer', `<div class="wrap ph phx"><div><h1 class="d">${t('prayer')}</h1><p>${t('prP')}</p></div><img src="/img/prayer-box.webp" alt="The Reflect with Thayyil Prayer Drop box, with an open Bible on top and praying hands on the front" width="657" height="704"></div>`) + `<main id="main" class="mist"><div class="wrap sect fwrap"><div class="fbox frame">${form}</div>
+  return top('prayer', `<div class="wrap ph phx"><div><h1 class="d">${t('prayer')}</h1>${headVerse('prVerse', 'prRef')}<p>${t('prP')}</p></div><img src="/img/prayer-box.webp" alt="The Reflect with Thayyil Prayer Drop box, with an open Bible on top and praying hands on the front" width="657" height="704"></div>`) + `<main id="main" class="mist"><div class="wrap sect fwrap"><div class="fbox frame">${form}</div>
   <aside class="aside"><div><h2 class="d">${t('cared')}</h2><ul class="dots"><li>${t('c1')}</li><li>${t('c2')}</li><li>${t('c3')}</li><li>${t('c4')}</li></ul></div></aside></div></main>${footer()}`;
 }
 
 function vAbout() {
   return `<div class="top">${header('about')}<div class="wrap abt"><div class="portrait"><img src="/img/mathew-portrait.jpg" alt="Mathew K Thayyil holding a microphone" width="560" height="700" style="width:100%;aspect-ratio:4/5;object-fit:cover"></div>
-  <div class="txt"><p class="lab">${t('eyebrow')}</p><h1 class="d">${t('abH')}</h1><p>${t('bio1')}</p></div></div><div class="kas r"></div></div>
+  <div class="txt"><p class="lab">${t('eyebrow')}</p><h1 class="d">${t('abH')}</h1><p>${t('bio1')}</p>${own('bio1b') ? `<p>${own('bio1b')}</p>` : ''}${own('story') ? `<a class="btn b-gold" href="${pu('story')}">${own('storyLink')}</a>` : ''}</div></div><div class="kas r"></div></div>
   <main id="main"><section class="wrap sect"><div class="sh"><h2 class="d">${t('truthsAbout')}</h2></div><div class="truths">${truths()}</div>
   <p style="max-width:40em;margin:clamp(40px,5vw,64px) 0 8px;font-size:20px;color:var(--body)">${t('bio2')}</p><p style="margin:0 0 28px;font-size:20px;color:var(--body)">${t('bio3')}</p>
   <div class="row"><a class="btn b-ind" href="${pu('home')}">${t('readLatest')}</a><a class="btn b-line" href="${pu('prayer')}">${t('pBtn')}</a></div></section></main>${footer()}`;
 }
 
+// Mathew's full life story, opened from the About page. A language gets this page once its text is in strings.json.
+function vStory() {
+  return top('about', `<div class="wrap ph"><p class="lab">${t('abH')}</p><h1 class="d">${own('storyH')}</h1><p>${own('storyRole')}</p></div>`) + `<main id="main" class="wrap sect"><a class="back" href="${pu('about')}">${t('back')}</a>
+  <article class="art" style="max-width:720px">${md(own('story'))}</article>
+  <div class="row"><a class="btn b-ind" href="${pu('home')}">${t('readLatest')}</a><a class="btn b-line" href="${pu('prayer')}">${t('pBtn')}</a></div></main>${footer()}`;
+}
+
 const PRIVACY = [
-  [['What we collect', 'When you send a prayer request, a reflection or a guest message, we receive only what you choose to write, plus your name or contact details if you add them. The website itself stores nothing: your message is delivered by email through our form service, Web3Forms.'], ['Who sees it', 'Only Mathew reads prayer requests. Reflections and guest messages appear on the site only after Mathew has read them and only with your permission. Haritha helps look after the website. We never sell or share your details.'], ['How long we keep it', 'Prayer requests are deleted after 90 days.'], ['Your choices', 'You can ask for anything you have sent to be removed at any time by writing to Mathew through the website.'], ['Bible quotations', 'Scripture quotations marked NIV are taken from the Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide. Scripture quotations marked NKJV are taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.']],
+  [['What we collect', 'When you send a prayer request, a reflection or a guest message, we receive only what you choose to write, plus your name or contact details if you add them. The website itself stores nothing: your message is delivered by email through our form service, Web3Forms.'], ['Who sees it', 'Only Mathew reads prayer requests. Reflections and guest messages appear on the site only after Mathew has read them and only with your permission. Haritha helps look after the website. We never sell or share your details.'], ['How long we keep it', 'Prayer requests are deleted after 90 days.'], ['Your choices', 'You can ask for anything you have sent to be removed at any time by writing to Mathew through the website.'], ['Bible quotations', 'Scripture quotations marked NIV are taken from the Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide. Scripture quotations marked NKJV are taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. Scripture quotations marked ESV are from the ESV® Bible (The Holy Bible, English Standard Version®), © 2001 by Crossway, a publishing ministry of Good News Publishers. ESV Text Edition: 2025. The ESV text may not be quoted in any publication made available to the public by a Creative Commons license. The ESV may not be translated in whole or in part into any other language. Used by permission. All rights reserved.']],
   [['ഞങ്ങൾ ശേഖരിക്കുന്നത്', 'പ്രാർത്ഥനാ അപേക്ഷയോ കുറിപ്പോ അതിഥി സന്ദേശമോ അയയ്ക്കുമ്പോൾ, നിങ്ങൾ എഴുതുന്നതും നൽകിയാൽ പേരും വിലാസവും മാത്രമേ ലഭിക്കൂ. വെബ്സൈറ്റ് ഒന്നും സൂക്ഷിക്കുന്നില്ല: നിങ്ങളുടെ സന്ദേശം Web3Forms എന്ന സേവനം വഴി ഇമെയിലായി എത്തുന്നു.'], ['ആർക്കു കാണാം', 'പ്രാർത്ഥനാ അപേക്ഷകൾ മാത്യു മാത്രമേ വായിക്കൂ. കുറിപ്പുകളും അതിഥി സന്ദേശങ്ങളും മാത്യു വായിച്ച ശേഷം, നിങ്ങളുടെ അനുവാദത്തോടെ മാത്രമേ പ്രസിദ്ധീകരിക്കൂ. നിങ്ങളുടെ വിവരങ്ങൾ ഒരിക്കലും വിൽക്കുകയോ പങ്കുവെക്കുകയോ ചെയ്യില്ല.'], ['എത്ര കാലം സൂക്ഷിക്കും', 'പ്രാർത്ഥനാ അപേക്ഷകൾ 90 ദിവസത്തിനു ശേഷം നീക്കം ചെയ്യും.'], ['നിങ്ങളുടെ അവകാശങ്ങൾ', 'നിങ്ങൾ അയച്ച എന്തും നീക്കം ചെയ്യാൻ എപ്പോൾ വേണമെങ്കിലും മാത്യുവിനോട് ആവശ്യപ്പെടാം.']],
   [['हम क्या लेते हैं', 'जब आप प्रार्थना अनुरोध, चिंतन या अतिथि संदेश भेजते हैं, तो हमें केवल वही मिलता है जो आप लिखते हैं, और यदि आप जोड़ें तो आपका नाम या संपर्क। वेबसाइट स्वयं कुछ भी नहीं रखती: आपका संदेश Web3Forms नामक सेवा के माध्यम से ईमेल द्वारा पहुँचता है।'], ['इसे कौन देखता है', 'प्रार्थना अनुरोध केवल मैथ्यू पढ़ते हैं। चिंतन और अतिथि संदेश मैथ्यू के पढ़ने के बाद और केवल आपकी अनुमति से साइट पर दिखते हैं। हम आपकी जानकारी कभी बेचते या साझा नहीं करते।'], ['हम इसे कब तक रखते हैं', 'प्रार्थना अनुरोध 90 दिनों के बाद हटा दिए जाते हैं।'], ['आपके विकल्प', 'आप कभी भी वेबसाइट के माध्यम से मैथ्यू से अपनी भेजी कोई भी चीज़ हटाने के लिए कह सकते हैं।']]
 ];
@@ -512,6 +522,11 @@ for (const lg of ['en', 'ml', 'hi']) {
   at(PAGEMAP.reflections, vReflections, { title: t('reflections'), desc: t('rSub') });
   at(PAGEMAP.prayer, vPrayer, { title: t('prayer'), desc: t('prP') });
   at(PAGEMAP.about, vAbout, { title: t('abH'), desc: t('bioShort'), image: '/img/share.jpg' });
+  if (own('story')) {
+    ALT_LANGS = ['en', 'ml', 'hi'].filter((_, i) => L.story[i]);
+    at(PAGEMAP.story, vStory, { title: own('storyH'), desc: t('bio1') });
+    ALT_LANGS = ['en', 'ml', 'hi'];
+  }
   at(PAGEMAP.privacy, vPrivacy, { title: t('prvH'), desc: t('prvP') });
   for (const m of pub()) at(msgPath(m), () => vMessage(m), { title: W(m).t, desc: descOf(m), type: 'article' });
 }

@@ -1,6 +1,6 @@
 ---
 title: Guided by God
-date: "2027-01-02"
+date: "2027-01-08"
 author: Mathew K Thayyil
 verse: Your word is a lamp for my feet, a light on my path.
 reference: Psalm 119:105 · NIV
