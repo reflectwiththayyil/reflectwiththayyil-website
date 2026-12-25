@@ -1,6 +1,6 @@
 ---
 title: Renewed in Covenant
-date: "2027-01-08"
+date: "2027-01-02"
 author: Mathew K Thayyil
 verse: I will give you a new heart and put a new spirit in you; I will remove from you your heart of stone and give you a heart of flesh.
 reference: Ezekiel 36:26 · NIV
@@ -83,5 +83,5 @@ hindi:
   message: ""
   prayer: ""
   audio: ""
-draft: false
+draft: true
 ---

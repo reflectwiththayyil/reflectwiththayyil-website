@@ -1,6 +1,6 @@
 ---
 title: Thriving through life’s dry seasons
-date: "2027-01-08"
+date: "2027-01-02"
 author: Mathew K Thayyil
 verse: But blessed is the one who trusts in the Lord, whose confidence is in him. They will be like a tree planted by the water that sends out its roots by the stream. It does not fear when heat comes; its leaves are always green. It has no worries in a year of drought and never fails to bear fruit.
 reference: Jeremiah 17:7–8 · NIV
@@ -68,5 +68,5 @@ hindi:
   message: ""
   prayer: ""
   audio: ""
-draft: false
+draft: true
 ---
