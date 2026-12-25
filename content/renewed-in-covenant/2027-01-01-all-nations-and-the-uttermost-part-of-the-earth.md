@@ -9,7 +9,7 @@ message: |-
 
   I want to take your attention to few words, “all nations and uttermost part of the earth”. It was a big question for many people, how it is possible for a person to go ‘all nations’; if the Scripture says, possible, it is. Christians have an incredible opportunity to influence the media, reaching global audience with the message of the Gospel.
 
-  I pray and wish, let this media ministry of “Reflect with Mathew Thayyil” reach uttermost part of the earth and bring glory and honour to Him and Him alone.
+  I pray and wish, let this media ministry of “Reflect with Thayyil” reach uttermost part of the earth and bring glory and honour to Him and Him alone.
 
   Solo K. Philip<br>
   Director of Studies, Elim Leadership Training Centre
