@@ -256,18 +256,18 @@ function gfeature(g, h2) {
    <div><p class="lab">${t('featured')} · ${dShort(g.d)}</p>
     <div class="gname"><b>${pick(p.n)}</b>${p.r ? `<span>${pick(p.r)}</span>` : ''}</div>
     <${h2 ? 'h2' : 'h3'} class="d gtitle">${w.t}</${h2 ? 'h2' : 'h3'}>
-    <p class="ref" style="margin:0 0 10px">${refShort(w.ref)}</p><p style="margin:0 0 18px;color:#4A5163">${exc(g)}</p>
+    ${w.ref ? `<p class="ref" style="margin:0 0 10px">${refShort(w.ref)}</p>` : ''}<p style="margin:0 0 18px;color:#4A5163">${exc(g)}</p>
     <div class="row"><a class="btn b-ind" href="${mu(g)}">${mainAct(g)}</a></div></div></div>`;
 }
 function gcard(m) {
   const p = P[m.by], w = W(m);
   return `<a class="gcard" href="${mu(m)}"><div class="gtop">${av(m.by)}<div class="gname"><b>${pick(p.n)}</b>${p.r ? `<span>${pick(p.r)}</span>` : ''}</div></div>
-   <h3 class="d">${w.t}</h3><span class="ref">${refShort(w.ref)}</span><p class="gex">${exc(m)}</p><span class="dt">${dShort(m.d)}</span></a>`;
+   <h3 class="d">${w.t}</h3>${w.ref ? `<span class="ref">${refShort(w.ref)}</span>` : ''}<p class="gex">${exc(m)}</p><span class="dt">${dShort(m.d)}</span></a>`;
 }
 function row(m) {
   const p = dp(m.d), w = W(m), fl = fmList(m);
   return `<a class="item" href="${mu(m)}"><span class="inum"><b>${p.n}</b><span>${MS[LI()][p.m]} ${p.y}</span></span>
-  <span class="ib"><span class="sec">${ic(m.sec, 20)}${t(m.sec)}</span><span class="it">${w.t}</span><span class="au" style="font-size:14px">${pick(P[m.by].n)} · <span class="ref" style="font-size:15px">${refShort(w.ref)}</span></span></span>
+  <span class="ib"><span class="sec">${ic(m.sec, 20)}${t(m.sec)}</span><span class="it">${w.t}</span><span class="au" style="font-size:14px">${pick(P[m.by].n)}${w.ref ? ` · <span class="ref" style="font-size:15px">${refShort(w.ref)}</span>` : ''}</span></span>
   <span class="ifm">${fl.map(k => `<span title="${t(k)}" style="display:inline-flex">${FI[k]}</span>`).join('')}<span>${fl.map(k => t(k)).join(' · ')}</span></span></a>`;
 }
 function rcard(c) {
@@ -277,7 +277,7 @@ function rcard(c) {
    <span class="on">${t('on')}: ${m ? `<a href="${mu(m)}">${W(m).t}</a>` : t('elsewhere')}</span>
    <div class="ft"><span>${esc(c.n || t('anonymous'))} · ${dShort(c.d)}</span><button type="button" class="amen" data-amen="${c.id}" aria-pressed="false">${t('amen')}</button></div></article>`;
 }
-const thanks = (img, inner, id) => `<div class="thanks" role="status" id="${id}" hidden><img src="${img}" alt="" width="${img.includes('prayer') ? 110 : 50}" height="${img.includes('prayer') ? 118 : 61}">${inner}</div>`;
+const thanks = (img, inner, id) => `<div class="thanks" role="status" id="${id}" hidden><img src="${img}" alt="" width="${img.includes('prayer') ? 90 : 50}" height="${img.includes('prayer') ? 135 : 61}">${inner}</div>`;
 // Text that has been written in the current language only. Empty until a translation is filled in (strings.json).
 const own = k => (L[k] && L[k][LI()]) || '';
 const headVerse = (v, ref) => own(v) ? `<blockquote class="verse hv">“${own(v)}”<cite class="vref">${own(ref)}</cite></blockquote>` : '';
@@ -337,7 +337,7 @@ function vHome() {
     ${nonGuest.length ? lists : `<p class="empty">${t('soon')}</p>`}</section>
   ${g ? `<section class="mist"><div class="wrap sect"><div class="sh"><div><p class="lab">${t('guest')}</p><h2 class="d">${t('gH')}</h2><p>${t('gP')}</p></div><a class="more" href="${pu('guest')}">${t('allGuests')}</a></div>${gfeature(g, false)}</div></section>` : ''}
   <section class="band"><div class="wrap sect pband"><div><p class="lab">${t('prayer')}</p><h2 class="d">${t('pH')}</h2><p>${t('pP')}</p><a class="btn b-gold" href="${pu('prayer')}">${t('pBtn')}</a></div>
-    <div class="pbox"><img src="/img/prayer-box.webp" alt="The Reflect with Thayyil Prayer Drop box, with an open Bible on top and praying hands on the front" width="657" height="704" loading="lazy"></div></div></section>
+    <div class="pbox"><img src="/img/prayer-drop-box.webp" alt="The Reflect with Thayyil Prayer Drop box, with an open Bible on top and praying hands on the front" width="657" height="984" loading="lazy"></div></div></section>
   <section class="wrap sect"><div class="sh"><div><p class="lab">${t('reflections')}</p><h2 class="d">${t('rTag')}</h2><p>${t('rSub')} ${t('rIntro')}</p></div></div>
     ${cs.length ? `<div class="rgrid">${cs.map(rcard).join('')}</div>` : `<p class="empty">${t('rEmpty')}</p>`}
     <div class="row" style="margin-top:26px;align-items:center"><a class="btn b-ind" href="${pu('reflections')}#rform">${t('rShare')}</a><a class="more" href="${pu('reflections')}">${t('rAll')}</a></div></section>
@@ -359,7 +359,7 @@ function vList(sec, items, pageNo, pages, base) {
 
 function vGuest() {
   const gs = pub().filter(m => m.sec === 'guest'), g = gs[0], rest = gs.slice(1);
-  return top('guest', `<div class="wrap ph"><p class="lab">${ic('guest', 26, '#C9A45C')}${t('guest')}</p><h1 class="d">${t('gH')}</h1><p>${t('gP')}</p></div>`) + `<main id="main">
+  return top('guest', `<div class="wrap ph phx"><div><p class="lab">${ic('guest', 26, '#C9A45C')}${t('guest')}</p><h1 class="d">${t('gH')}</h1><p>${t('gP')}</p></div><img src="/img/guest-voice-pulpit.webp" alt="A wooden pulpit with three microphones and the words Guest Voice" width="609" height="790"></div>`) + `<main id="main">
   <section class="wrap sect">${g ? gfeature(g, true) : `<p class="empty">${t('none')}</p>`}</section>
   <section class="mist"><div class="wrap sect">${rest.length ? `<div class="sh"><h2 class="d">${t('moreGuests')}</h2></div><div class="ggrid">${rest.map(gcard).join('')}</div>` : ''}
     <div class="cta" style="margin-top:${rest.length ? 40 : 0}px"><div><h3 class="d">${t('beGuestH')}</h3><p>${t('beGuestP')}</p></div><a class="btn b-ind" href="${pu('guest-share')}">${t('beGuestBtn')}</a></div></div></section>
@@ -442,8 +442,8 @@ function vPrayer() {
     <label class="chk"><input type="checkbox" id="pd-agree" name="agree" value="yes"><span>${t('agree')} <a href="${pu('privacy')}">${t('pnote')}</a>.</span></label>
     <p class="err" id="pd-err" role="alert"></p>${honeypot}
     <div class="row" style="align-items:center"><button type="submit" class="btn b-ind">${t('sendReq')}</button><span class="hint">${t('straight')}</span></div></form>
-    ${thanks('/img/prayer-box.webp', `<h2 class="d">${t('sentH')}</h2><p>${t('sentP')}</p><p class="sos">${t('danger')}</p><div class="row"><a class="btn b-ind" href="${pu('home')}">${t('readLatest')}</a><button type="button" class="btn b-line" data-act="again">${t('another')}</button></div>`, 'pd-thanks')}`;
-  return top('prayer', `<div class="wrap ph phx"><div><h1 class="d">${t('prayer')}</h1>${headVerse('prVerse', 'prRef')}<p>${t('prP')}</p></div><img src="/img/prayer-box.webp" alt="The Reflect with Thayyil Prayer Drop box, with an open Bible on top and praying hands on the front" width="657" height="704"></div>`) + `<main id="main" class="mist"><div class="wrap sect fwrap"><div class="fbox frame">${form}</div>
+    ${thanks('/img/prayer-drop-box.webp', `<h2 class="d">${t('sentH')}</h2><p>${t('sentP')}</p><p class="sos">${t('danger')}</p><div class="row"><a class="btn b-ind" href="${pu('home')}">${t('readLatest')}</a><button type="button" class="btn b-line" data-act="again">${t('another')}</button></div>`, 'pd-thanks')}`;
+  return top('prayer', `<div class="wrap ph phx"><div><h1 class="d">${t('prayer')}</h1>${headVerse('prVerse', 'prRef')}<p>${t('prP')}</p></div><img src="/img/prayer-drop-box.webp" alt="The Reflect with Thayyil Prayer Drop box, with an open Bible on top and praying hands on the front" width="657" height="984"></div>`) + `<main id="main" class="mist"><div class="wrap sect fwrap"><div class="fbox frame">${form}</div>
   <aside class="aside"><div><h2 class="d">${t('cared')}</h2><ul class="dots"><li>${t('c1')}</li><li>${t('c2')}</li><li>${t('c3')}</li><li>${t('c4')}</li></ul></div></aside></div></main>${footer()}`;
 }
 
