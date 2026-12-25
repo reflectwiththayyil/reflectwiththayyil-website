@@ -68,8 +68,9 @@ content:
         default: Mathew K Thayyil
         options:
           collection: people
-          value: "{name}"
-          label: "{name}"
+          value: "{fields.name}"
+          label: "{fields.name}"
+          search: fields.name
       - name: verse
         label: Bible verse
         type: text
@@ -164,8 +165,9 @@ content:
         default: Mathew K Thayyil
         options:
           collection: people
-          value: "{name}"
-          label: "{name}"
+          value: "{fields.name}"
+          label: "{fields.name}"
+          search: fields.name
       - name: verse
         label: Bible verse
         type: text
@@ -260,8 +262,9 @@ content:
         default: Mathew K Thayyil
         options:
           collection: people
-          value: "{name}"
-          label: "{name}"
+          value: "{fields.name}"
+          label: "{fields.name}"
+          search: fields.name
       - name: verse
         label: Bible verse
         type: text
@@ -357,8 +360,9 @@ content:
         description: Add the guest under People first, with their photo and role.
         options:
           collection: people
-          value: "{name}"
-          label: "{name}"
+          value: "{fields.name}"
+          label: "{fields.name}"
+          search: fields.name
       - name: verse
         label: Bible verse
         type: text
