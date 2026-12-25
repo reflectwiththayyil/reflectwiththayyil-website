@@ -83,5 +83,5 @@ hindi:
   message: ""
   prayer: ""
   audio: ""
-draft: false
+draft: true
 ---

@@ -190,6 +190,7 @@ p:empty{display:none}
 .also{display:flex;flex-direction:column;gap:2px;margin-top:6px;padding-top:14px;border-top:1px solid #E3E5EA}
 .also span{font:600 13px var(--fu);color:var(--mut);margin-bottom:4px}
 .also a{display:flex;align-items:center;gap:10px;min-height:36px;font:var(--dw) calc(19px*var(--ds) + 2px)/1.3 var(--fd);color:var(--ind)}
+.also svg{flex:none}
 .also a:hover{color:var(--gd)}
 .qpaths{display:flex;flex-direction:column;border-top:1px solid #2E3A5C}
 .qpaths a{display:flex;align-items:center;gap:14px;min-height:60px;padding:0 4px;border-bottom:1px solid #2E3A5C;color:#fff;font:500 17px var(--fu);text-decoration:none}
@@ -295,6 +296,9 @@ select.inp{appearance:auto}
 .ph h1{color:#fff;font-size:calc(var(--ds)*clamp(40px,5vw,60px));margin:12px 0 14px}
 .ph p{color:var(--on);font-size:19px;margin:0}
 .ph p+p{margin-top:8px}
+.verse.hv{color:#fff;margin:0 0 16px}
+.hv .vref{display:block;margin-top:6px;font-style:normal;color:var(--gold)}
+.ph p+.hv{margin-top:16px}
 .ph .lab{color:var(--gold);display:flex;align-items:center;gap:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
 .chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #B9BEC9;background:#fff;color:var(--ind);font:600 15px var(--fu);cursor:pointer}
