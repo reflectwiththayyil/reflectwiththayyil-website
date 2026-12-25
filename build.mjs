@@ -291,7 +291,8 @@ function vHome() {
   let hero;
   if (L0) {
     const w = W(L0), p = P[L0.by], isToday = L0.d === TODAY, pd = dp(L0.d);
-    const also = ps.filter(m => m.d === TODAY && m !== L0);
+    // Ten messages go up on launch day, so that day's list shows only the guests' messages. Every other day lists everything new.
+    const also = ps.filter(m => m.d === TODAY && m !== L0 && (TODAY !== LAUNCH || !/^Mathew/.test(P[m.by].n[0])));
     const card = `<article class="today3">
     <a class="t3" href="${mu(L0)}" aria-label="${esc(w.t)}">
       <span class="t3h"><span class="t3n">${pd.n}</span><span class="t3m"><b>${isToday ? t('today') : WD[LI()][pd.w]}</b><span>${isToday ? WD[LI()][pd.w] + ' · ' : ''}${MO[LI()][pd.m]} ${pd.y}</span></span></span>
