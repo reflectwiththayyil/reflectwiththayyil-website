@@ -1,7 +1,7 @@
 ---
 title: All nations and the uttermost part of the earth
 date: "2027-01-01"
-author: Solo K. Philip
+author: Dr. Solo K. Philip
 verse: Go ye therefore, and teach all nations
 reference: Matthew 28:19 · KJV
 message: |-
