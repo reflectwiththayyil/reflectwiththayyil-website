@@ -1,6 +1,6 @@
 ---
 title: "Day 1: Stepping Into a New Beginning"
-date: 2026-12-26
+date: 2026-01-01
 author: Mathew K Thayyil
 verse: " \"Behold, I will do a new thing; now it shall spring forth; shall ye not know it?\" "
 reference: Isaiah 43:19 (KJV)
