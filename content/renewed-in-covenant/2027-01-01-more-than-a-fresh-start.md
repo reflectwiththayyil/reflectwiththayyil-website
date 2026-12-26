@@ -31,7 +31,7 @@ message: >-
 
 
   *Grace replaces guilt* **:** When you stumble, you don’t have to hide from
-  God—you can run to Him in confidence because His covenant love holds you
+  God, you can run to Him in confidence because His covenant love holds you
   secure.
 
 
@@ -52,5 +52,7 @@ prayer: >-
   Thank You that my hope rests on Your faithfulness rather than my own strength.
   Renew my mind today, remind me of who I am in You, and help me walk in the joy
   of Your Spirit. Amen.
+video:
+  kind: This message on video
 draft: false
 ---
