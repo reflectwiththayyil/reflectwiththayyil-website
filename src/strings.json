@@ -271,9 +271,9 @@
    "अगला संदेश WhatsApp पर पाएँ"
   ],
   "followP": [
-   "New messages arrive in the Reflect with Thayyil channel as soon as they’re published.",
-   "പുതിയ സന്ദേശങ്ങൾ പ്രസിദ്ധീകരിക്കുമ്പോൾത്തന്നെ Reflect with Thayyil ചാനലിൽ ലഭിക്കും.",
-   "नए संदेश प्रकाशित होते ही Reflect with Thayyil चैनल पर आ जाते हैं।"
+   "Mathew shares new messages in the Reflect with Thayyil channel.",
+   "പുതിയ സന്ദേശങ്ങൾ മാത്യു Reflect with Thayyil ചാനലിൽ പങ്കുവെക്കും.",
+   "मैथ्यू नए संदेश Reflect with Thayyil चैनल पर साझा करते हैं।"
   ],
   "heroNew": [
    "New",
@@ -511,9 +511,9 @@
    "अपनी प्रार्थना यहाँ छोड़ें। मैथ्यू आपके लिए प्रार्थना करेंगे।"
   ],
   "pP": [
-   "Write what is on your heart, in English, Malayalam or Hindi. Your request stays between you and Mathew unless you choose to share it.",
-   "മനസ്സിലുള്ളത് മലയാളത്തിലോ ഇംഗ്ലീഷിലോ ഹിന്ദിയിലോ എഴുതാം. നിങ്ങൾ അനുവദിക്കാത്തിടത്തോളം അത് നിങ്ങൾക്കും മാത്യുവിനും ഇടയിൽ മാത്രം.",
-   "जो आपके मन में है, अंग्रेज़ी, मलयालम या हिंदी में लिखें। जब तक आप न चाहें, आपकी प्रार्थना केवल आपके और मैथ्यू के बीच रहेगी।"
+   "Write what is on your heart, in English, Malayalam or Hindi. Your request stays private unless you choose to share it.",
+   "മനസ്സിലുള്ളത് മലയാളത്തിലോ ഇംഗ്ലീഷിലോ ഹിന്ദിയിലോ എഴുതാം. നിങ്ങൾ അനുവദിക്കാത്തിടത്തോളം അത് സ്വകാര്യമായിരിക്കും.",
+   "जो आपके मन में है, अंग्रेज़ी, मलयालम या हिंदी में लिखें। जब तक आप न चाहें, आपकी प्रार्थना निजी रहेगी।"
   ],
   "pBtn": [
    "Drop a prayer request",
@@ -731,14 +731,14 @@
    "आपका अनुरोध कौन देख सकता है?"
   ],
   "o1": [
-   "Keep this between me and Mathew",
-   "എനിക്കും മാത്യുവിനും ഇടയിൽ മാത്രം",
-   "यह केवल मेरे और मैथ्यू के बीच रहे"
+   "Keep this private",
+   "ഇതു സ്വകാര്യമായി സൂക്ഷിക്കുക",
+   "इसे निजी रखें"
   ],
   "o1s": [
-   "Nobody else will read it.",
-   "മറ്റാരും ഇതു വായിക്കില്ല.",
-   "कोई और इसे नहीं पढ़ेगा।"
+   "It won’t be shared with anyone else.",
+   "മറ്റാരുമായും പങ്കുവെക്കില്ല.",
+   "इसे किसी और के साथ साझा नहीं किया जाएगा।"
   ],
   "o2": [
    "Mathew may ask others to pray for it, without my name",
@@ -806,24 +806,19 @@
    "आपके अनुरोध की देखभाल कैसे होती है"
   ],
   "c1": [
-   "Only Mathew reads it.",
-   "മാത്യു മാത്രമേ ഇതു വായിക്കൂ.",
-   "इसे केवल मैथ्यू पढ़ते हैं।"
+   "Mathew reads it himself. Haritha, who helps with the website, can also open the inbox.",
+   "മാത്യു തന്നെ ഇതു വായിക്കും. വെബ്സൈറ്റിന്റെ കാര്യങ്ങളിൽ സഹായിക്കുന്ന ഹരിതയ്ക്കും ഇൻബോക്സ് തുറക്കാനാകും.",
+   "इसे मैथ्यू स्वयं पढ़ते हैं। वेबसाइट की देखभाल में मदद के लिए हरिता के पास भी इनबॉक्स की पहुँच है।"
   ],
   "c2": [
    "Nothing appears on this website.",
    "ഈ വെബ്സൈറ്റിൽ ഒന്നും പ്രസിദ്ധീകരിക്കില്ല.",
    "इस वेबसाइट पर कुछ भी प्रकाशित नहीं होता।"
   ],
-  "c3": [
-   "Your request is deleted after 90 days.",
-   "90 ദിവസത്തിനു ശേഷം അപേക്ഷ നീക്കം ചെയ്യും.",
-   "90 दिनों के बाद आपका अनुरोध हटा दिया जाता है।"
-  ],
   "c4": [
-   "You can ask for it to be removed sooner, at any time.",
-   "എപ്പോൾ വേണമെങ്കിലും നേരത്തെ നീക്കം ചെയ്യാൻ ആവശ്യപ്പെടാം.",
-   "आप कभी भी इसे पहले हटाने के लिए कह सकते हैं।"
+   "You can ask for it to be removed at any time.",
+   "എപ്പോൾ വേണമെങ്കിലും നീക്കം ചെയ്യാൻ ആവശ്യപ്പെടാം.",
+   "आप कभी भी इसे हटाने के लिए कह सकते हैं।"
   ],
   "readLatest": [
    "Read the latest messages",
