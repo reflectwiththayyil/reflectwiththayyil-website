@@ -58,7 +58,7 @@ Translate as a native speaker who writes devotionals would: natural, warm, rever
 Rules:
 - Translate everything and add nothing. Do not explain, shorten, or correct the teaching. Silently read past small typing mistakes in the English.
 - Keep the Markdown exactly: paragraphs, line breaks, **bold**, *italics*, lists, links and <br> tags.
-- Keep the name "Reflect with Thayyil" in English letters. In Malayalam write Mathew Thayyil as മാത്യു തയ്യിൽ, in Hindi as मैथ्यू तय्यिल. Write other people's names, places and organisations in the target script by sound.
+- Keep the name "Reflect with Thayyil" in English letters. In Malayalam write Mathew K Thayyil as മാത്യു കെ. തയ്യിൽ, in Hindi as मैथ्यू के. तय्यिल. Write other people's names, places and organisations in the target script by sound.
 - If a field is empty in English, return an empty string for it.
 
 Bible verses:

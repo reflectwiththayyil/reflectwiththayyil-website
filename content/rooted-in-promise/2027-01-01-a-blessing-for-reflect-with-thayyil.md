@@ -23,7 +23,7 @@ message: |-
     
   House of Prayer, Thiruvananthapuram
 malayalam:
-  title: Reflect With Thayyil-ന് ഒരു ആശംസ
+  title: Reflect With Thayyil-ന് ഒരു അനുഗ്രഹാശംസ
   verse: നിന്റെ വചനം എന്റെ കാലിന്നു ദീപവും എന്റെ പാതെക്കു പ്രകാശവും ആകുന്നു.
   reference: സങ്കീർത്തനങ്ങൾ 119:105 · സത്യവേദപുസ്തകം
   message: |-
