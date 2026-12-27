@@ -62,7 +62,7 @@ Rules:
 - If a field is empty in English, return an empty string for it.
 
 Bible verses:
-- You are given the published translation of each passage the message refers to. When the English quotes one of those passages, use the published wording exactly, character for character, and never your own translation. If the English quotes only part of a verse, use only the matching part of the published wording. This applies to the "verse" field and to quotations inside the message.
+- You are given the published translation of each passage the message refers to. When the English quotes one of those passages, use the published wording exactly, character for character, and never your own translation. If the English quotes only part of a verse, use only the matching part of the published wording, provided it says the same thing and makes sense on its own. Word order differs between languages, so when the matching words are spread out, join them with … (for example the first and last words of the verse) or use the whole verse. This applies to the "verse" field and to quotations inside the message.
 - Verse numbers occasionally differ by one between Bibles, so the neighbouring verses are included. Choose the verse that says what the English says.
 - When the English only alludes to a passage or paraphrases it, translate normally.
 - If a verse is quoted but its published text is not given, translate it plainly.
@@ -112,7 +112,9 @@ async function translate(client, en, t, bible) {
   if (mainRef) {
     const { found } = passages.find(p => p.r.book === mainRef.book && p.r.chapter === mainRef.chapter && p.r.from === mainRef.from && p.r.to === mainRef.to);
     const same = s => s.replace(/[\s"“”'‘’.,;:!?।…–—-]+/g, '');
-    const published = same(out.verse) !== '' && same(found.around.map(v => v.text).join(' ')).includes(same(out.verse));
+    const source = same(found.around.map(v => v.text).join(' '));
+    const parts = out.verse.split('…').map(same).filter(Boolean);
+    const published = parts.length > 0 && parts.every(p => source.includes(p));
     const plain = en.verse && !published && !found.complete;
     if (en.verse && !published && found.complete) out.verse = found.text;
     out.reference = refLabel(mainRef, t.lang) + (plain ? '' : ` · ${VERSION[t.lang]}`);
