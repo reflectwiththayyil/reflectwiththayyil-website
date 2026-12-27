@@ -68,6 +68,6 @@ hindi:
       
     हाउस ऑफ प्रेयर, तिरुवनंतपुरम
   prayer: ''
-translations_checked: false
+translations_checked: true
 draft: false
 ---
