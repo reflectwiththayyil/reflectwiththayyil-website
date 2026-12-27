@@ -13,6 +13,6 @@ prayer: >-
   tasks, let my effort honor You. Amen.
 video:
   kind: This message on video
-translations_checked: false
+translations_checked: true
 draft: false
 ---
