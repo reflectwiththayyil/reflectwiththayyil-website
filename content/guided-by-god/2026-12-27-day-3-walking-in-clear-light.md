@@ -27,6 +27,6 @@ message: >-
   facing today to Jesus in prayer and ask Him to light your next step.
 video:
   kind: This message on video
-translations_checked: false
+translations_checked: true
 draft: false
 ---
