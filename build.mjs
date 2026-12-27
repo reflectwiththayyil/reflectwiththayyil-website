@@ -61,10 +61,15 @@ const youtubeId = link => {
 };
 const md = s => str(s) ? marked.parse(str(s), { breaks: false }) : '';
 const plain = html => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+// The site puts its own quotation marks around a verse, so drop a pair typed around the whole verse in the editor
+const unquote = v => {
+  const m = str(v).match(/^(?:"([^"]*)"|“([^“”]*)”)$/);
+  return m ? (m[1] ?? m[2]).trim() : str(v);
+};
 const langPart = (o, isGuest) => {
   o = o || {};
   const body = md(o.message);
-  return { t: str(o.title), v: str(o.verse), ref: str(o.reference), s: isGuest ? str(o.summary) : '', b: body, p: str(o.prayer), audio: str(o.audio) };
+  return { t: str(o.title), v: unquote(o.verse), ref: str(o.reference), s: isGuest ? str(o.summary) : '', b: body, p: str(o.prayer), audio: str(o.audio) };
 };
 const M = [];
 for (const [dir, sec] of Object.entries(SEC_OF_DIR)) {
@@ -300,7 +305,7 @@ function vHome() {
       <span class="t3h"><span class="t3n">${pd.n}</span><span class="t3m"><b>${isToday ? t('today') : WD[LI()][pd.w]}</b><span>${isToday ? WD[LI()][pd.w] + ' · ' : ''}${MO[LI()][pd.m]} ${pd.y}</span></span></span>
       <span class="sec t3s">${ic(L0.sec, 20)}${t(L0.sec)}</span>
       <span class="d t3t">${w.t}</span>
-      <blockquote class="verse t3v">“${w.v}”</blockquote>
+      ${w.v ? `<blockquote class="verse t3v">“${w.v}”</blockquote>` : ''}
       <span class="t3f"><span class="vref">${w.ref}</span><span class="t3by">${av(L0.by)}${pick(p.n)}</span></span>
       <span class="t3r">${t('readMore')} <i aria-hidden="true">→</i></span>
     </a>

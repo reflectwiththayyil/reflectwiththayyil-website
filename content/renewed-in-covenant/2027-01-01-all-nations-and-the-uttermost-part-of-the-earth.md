@@ -30,7 +30,7 @@ message: >-
 video:
   kind: This message on video
 malayalam:
-  title: "\"Reflect with Thayyil\"-ന് പ്രാർത്ഥനയും ആശംസകളും  - Dr. Solo K. Philip"
+  title: "\"Reflect with Thayyil\"-ന് പ്രാർത്ഥനയും ആശംസകളും"
   verse: ആകയാൽ നിങ്ങൾ പുറപ്പെട്ടു … സകലജാതികളെയും ശിഷ്യരാക്കിക്കൊൾവിൻ
   reference: മത്തായി 28:19 · സത്യവേദപുസ്തകം
   message: >-
@@ -59,9 +59,7 @@ malayalam:
 
     ഡയറക്ടർ ഓഫ് സ്റ്റഡീസ്, ഏലിം ലീഡർഷിപ്പ് ട്രെയിനിംഗ് സെന്റർ
 hindi:
-  title: >-
-    “Reflect with Thayyil” के लिए प्रार्थना और शुभकामनाएँ - Dr. Solo K.
-    Philip                                                                                           
+  title: “Reflect with Thayyil” के लिए प्रार्थना और शुभकामनाएँ
   verse: इसलिए तुम जाकर सब जातियों के लोगों को चेला बनाओ
   reference: मत्ती 28:19 · IRV हिंदी
   message: >-
