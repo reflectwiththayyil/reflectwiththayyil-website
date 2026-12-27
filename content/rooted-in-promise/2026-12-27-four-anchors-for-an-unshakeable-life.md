@@ -133,6 +133,6 @@ prayer: >-
   whatever comes my way. Amen." 
 video:
   kind: This message on video
-translations_checked: true
+translations_checked: false
 draft: false
 ---
