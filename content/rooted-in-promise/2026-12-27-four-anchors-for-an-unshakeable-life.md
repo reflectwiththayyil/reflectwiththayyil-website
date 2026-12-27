@@ -2,137 +2,102 @@
 title: Four Anchors for an Unshakeable Life
 date: 2027-01-02
 author: Mathew K Thayyil
-verse: >-
+verse: |-
   1. "For to me, to live is Christ, and to die is gain    
-
   2. "Let this mind be in you, which was also in Christ Jesus." 
-
-  3. "I press toward the mark for the prize of the high calling of God in Christ
-  Jesus." 
+  3. "I press toward the mark for the prize of the high calling of God in Christ Jesus." 
 reference: Philippians 1:21, Philippians 2:5 & Philippians 3:14
-message: >-
+message: |-
   **Four Anchors for an Unshakeable Life**
 
+  In a world that moves fast and changes every single day, it is easy to feel lost, overwhelmed, or unsure about where we are heading. People spend their entire lives searching for meaning, chasing temporary success, and trying to find enough strength just to make it through difficult weeks. Yet, hidden within four short chapters of the ancient letter to the Philippians lies a complete, timeless blueprint for a steady and joyful life. What makes this message even more remarkable is the setting in which it was written. The Apostle Paul did not write these words from a peaceful retreat or a comfortable home; he wrote them while chained to a Roman guard inside a dark prison cell. Even in chains, his spirit was completely free because his life was held steady by four spiritual anchors: a clear purpose, a humble pattern, an eternal prize, and an unstoppable power.
 
-  In a world that moves fast and changes every single day, it is easy to feel
-  lost, overwhelmed, or unsure about where we are heading. People spend their
-  entire lives searching for meaning, chasing temporary success, and trying to
-  find enough strength just to make it through difficult weeks. Yet, hidden
-  within four short chapters of the ancient letter to the Philippians lies a
-  complete, timeless blueprint for a steady and joyful life. What makes this
-  message even more remarkable is the setting in which it was written. The
-  Apostle Paul did not write these words from a peaceful retreat or a
-  comfortable home; he wrote them while chained to a Roman guard inside a dark
-  prison cell. Even in chains, his spirit was completely free because his life
-  was held steady by four spiritual anchors: a clear purpose, a humble pattern,
-  an eternal prize, and an unstoppable power.
+  Every meaningful journey begins with knowing why you are walking in the first place, which brings us to the anchor of life’s purpose. In Philippians 1:21, Paul makes a bold declaration: "For to me, to live is Christ, and to die is gain." If you ask ten people what they are living for, you will likely hear answers like financial security, family happiness, career growth, or personal comfort. While none of these things are bad on their own, they are fragile foundations that can crumble overnight when a crisis hits. When Christ becomes the central reason we wake up in the morning, our entire perspective shifts. Faith stops being a small box we check off on Sunday mornings and becomes the heartbeat of everything we do—how we speak to our neighbours, how we handle stress at work, and how we treat the people around us. Even death loses its power to frighten us, because when Jesus is our whole life, leaving this world simply means stepping closer to the One we love most.
 
+  Once a person knows why they are living, the next natural question is how they should live day to day, and this is where life’s pattern comes into focus. In Philippians 2:5, we are instructed, "Let this mind be in you, which was also in Christ Jesus." In a culture that constantly pushes us to put ourselves first, promote our own achievements, and demand our rights, the mindset of Jesus feels completely upside down. Though He held all the glory and majesty of heaven, He willingly laid it aside, stepped down into our broken world, and took on the role of a humble servant. Adopting the mind of Christ means trading selfishness for service in the quiet, ordinary moments of our lives. It looks like choosing patience over winning an argument at the dinner table, celebrating someone else’s success without feeling jealous, and showing kindness to people who can offer us nothing in return. Jesus is the blueprint we trace our daily actions over, shaping our character until we begin to reflect His grace to everyone we meet.
 
-  Every meaningful journey begins with knowing why you are walking in the first
-  place, which brings us to the anchor of life’s purpose. In Philippians 1:21,
-  Paul makes a bold declaration: "For to me, to live is Christ, and to die is
-  gain." If you ask ten people what they are living for, you will likely hear
-  answers like financial security, family happiness, career growth, or personal
-  comfort. While none of these things are bad on their own, they are fragile
-  foundations that can crumble overnight when a crisis hits. When Christ becomes
-  the central reason we wake up in the morning, our entire perspective shifts.
-  Faith stops being a small box we check off on Sunday mornings and becomes the
-  heartbeat of everything we do—how we speak to our neighbours, how we handle
-  stress at work, and how we treat the people around us. Even death loses its
-  power to frighten us, because when Jesus is our whole life, leaving this world
-  simply means stepping closer to the One we love most.
+  Of course, living with purpose and humility is not a one-time event; it is a lifelong race that requires focus, which points us to life’s prize. In Philippians 3:14, Paul writes with the energy of a focused athlete: "I press toward the mark for the prize of the high calling of God in Christ Jesus." Anyone who has ever watched a championship race knows that a serious runner never looks over their shoulder to see who is behind them, nor do they allow the noise of the crowd to pull their attention away from the track. In the same way, many of us get stuck in our spiritual lives because we spend too much time staring into the rearview mirror. Some people are paralyzed by guilt over past failures, while others become lazy by relying on past victories. The secret to moving forward is letting go of yesterday—both the bad and the good—and keeping our eyes locked on the finish line. The ultimate prize waiting for us is not a golden trophy or worldly recognition, but Christ Himself and the joy of being fully transformed into His likeness forever.
 
+  At some point along this journey, even the most dedicated person will feel exhausted and wonder how they can possibly keep going, which is why we desperately need the final anchor: life’s power. Philippians 4:13 offers one of the most comforting promises ever written: "I can do all things through Christ which strengthened me." While people often quote this verse hoping for easy wins or instant success, its true beauty shines brightest during hard times. Paul wrote these words right after explaining that he had learned how to be content whether he had a full stomach or was starving, whether he lived in abundance or had nothing at all. This promise reminds us that we are never expected to live the Christian life on our own limited energy. When our personal strength runs dry, we are connected to an unlimited source of divine power living right inside us, giving us the endurance to face any storm without breaking.
 
-  Once a person knows why they are living, the next natural question is how they
-  should live day to day, and this is where life’s pattern comes into focus. In
-  Philippians 2:5, we are instructed, "Let this mind be in you, which was also
-  in Christ Jesus." In a culture that constantly pushes us to put ourselves
-  first, promote our own achievements, and demand our rights, the mindset of
-  Jesus feels completely upside down. Though He held all the glory and majesty
-  of heaven, He willingly laid it aside, stepped down into our broken world, and
-  took on the role of a humble servant. Adopting the mind of Christ means
-  trading selfishness for service in the quiet, ordinary moments of our lives.
-  It looks like choosing patience over winning an argument at the dinner table,
-  celebrating someone else’s success without feeling jealous, and showing
-  kindness to people who can offer us nothing in return. Jesus is the blueprint
-  we trace our daily actions over, shaping our character until we begin to
-  reflect His grace to everyone we meet.
-
-
-  Of course, living with purpose and humility is not a one-time event; it is a
-  lifelong race that requires focus, which points us to life’s prize. In
-  Philippians 3:14, Paul writes with the energy of a focused athlete: "I press
-  toward the mark for the prize of the high calling of God in Christ Jesus."
-  Anyone who has ever watched a championship race knows that a serious runner
-  never looks over their shoulder to see who is behind them, nor do they allow
-  the noise of the crowd to pull their attention away from the track. In the
-  same way, many of us get stuck in our spiritual lives because we spend too
-  much time staring into the rearview mirror. Some people are paralyzed by guilt
-  over past failures, while others become lazy by relying on past victories. The
-  secret to moving forward is letting go of yesterday—both the bad and the
-  good—and keeping our eyes locked on the finish line. The ultimate prize
-  waiting for us is not a golden trophy or worldly recognition, but Christ
-  Himself and the joy of being fully transformed into His likeness forever.
-
-
-  At some point along this journey, even the most dedicated person will feel
-  exhausted and wonder how they can possibly keep going, which is why we
-  desperately need the final anchor: life’s power. Philippians 4:13 offers one
-  of the most comforting promises ever written: "I can do all things through
-  Christ which strengthened me." While people often quote this verse hoping for
-  easy wins or instant success, its true beauty shines brightest during hard
-  times. Paul wrote these words right after explaining that he had learned how
-  to be content whether he had a full stomach or was starving, whether he lived
-  in abundance or had nothing at all. This promise reminds us that we are never
-  expected to live the Christian life on our own limited energy. When our
-  personal strength runs dry, we are connected to an unlimited source of divine
-  power living right inside us, giving us the endurance to face any storm
-  without breaking.
-
-
-  When you weave these four truths together, they form a complete circle of
-  grace that covers every part of human existence. Living for Christ gives us a
-  reason to get up, living like Christ shows us how to walk through the day,
-  running toward Christ keeps our eyes fixed on the future, and leaning on
-  Christ gives us the strength to take the next step. Life will always bring
-  unexpected waves, unanswered questions, and heavy seasons, but when your soul
-  is anchored in Him, you do not have to drift away. You can stand firm, walk in
-  peace, and face whatever tomorrow brings with quiet confidence.
-
+  When you weave these four truths together, they form a complete circle of grace that covers every part of human existence. Living for Christ gives us a reason to get up, living like Christ shows us how to walk through the day, running toward Christ keeps our eyes fixed on the future, and leaning on Christ gives us the strength to take the next step. Life will always bring unexpected waves, unanswered questions, and heavy seasons, but when your soul is anchored in Him, you do not have to drift away. You can stand firm, walk in peace, and face whatever tomorrow brings with quiet confidence.
 
   *Pause and Reflect*
 
+  Before you close this page and return to your busy day, take a quiet moment to think about how these four anchors apply to your life right now:
 
-  Before you close this page and return to your busy day, take a quiet moment to
-  think about how these four anchors apply to your life right now:
+  *Check Your Purpose :* If you had to honestly finish the sentence, *"For me to live is \_\_\_\_\_\_\_\_,"* what would be the first word that comes to mind? Is there anything competing with Christ for the centre of your heart this week?
 
+  *Examine Your Pattern :* Think about one relationship or situation in your life that feels frustrating right now. How would things change if you approached it with the humble, servant-hearted mindset of Jesus?
 
-  *Check Your Purpose :* If you had to honestly finish the sentence, *"For me to
-  live is \_\_\_\_\_\_\_\_,"* what would be the first word that comes to mind?
-  Is there anything competing with Christ for the centre of your heart this
-  week?
+  *Release the Past :* Are you holding onto a past mistake that makes you feel guilty, or a past success that makes you feel comfortable? What does it look like for you to let go of yesterday and press forward today?
 
-
-  *Examine Your Pattern :* Think about one relationship or situation in your
-  life that feels frustrating right now. How would things change if you
-  approached it with the humble, servant-hearted mindset of Jesus?
-
-
-  *Release the Past :* Are you holding onto a past mistake that makes you feel
-  guilty, or a past success that makes you feel comfortable? What does it look
-  like for you to let go of yesterday and press forward today?
-
-
-  *Lean on His Power :* Where do you feel most tired, weak, or overwhelmed at
-  this moment? Take a breath and invite Christ’s strength into that exact area
-  instead of trying to carry it all on your own.
-prayer: >-
-  "Lord, thank You for being my anchor when life feels uncertain. Remind me
-  today that my purpose is found in You, shape my attitude to look more like
-  Yours, keep my eyes fixed on the goal ahead, and give me Your strength for
-  whatever comes my way. Amen." 
+  *Lean on His Power :* Where do you feel most tired, weak, or overwhelmed at this moment? Take a breath and invite Christ’s strength into that exact area instead of trying to carry it all on your own.
+prayer: '"Lord, thank You for being my anchor when life feels uncertain. Remind me today that my purpose is found in You, shape my attitude to look more like Yours, keep my eyes fixed on the goal ahead, and give me Your strength for whatever comes my way. Amen." '
 video:
   kind: This message on video
 translations_checked: false
 draft: false
+malayalam:
+  title: ഇളകാത്ത ജീവിതത്തിന് നാല് നങ്കൂരങ്ങൾ
+  verse: എനിക്കു ജീവിക്കുന്നതു ക്രിസ്തുവും മരിക്കുന്നതു ലാഭവും ആകുന്നു.
+  message: |-
+    **ഇളകാത്ത ജീവിതത്തിന് നാല് നങ്കൂരങ്ങൾ**
+
+    അതിവേഗം പായുകയും ഓരോ ദിവസവും മാറിക്കൊണ്ടിരിക്കുകയും ചെയ്യുന്ന ഈ ലോകത്തിൽ, വഴിതെറ്റിയതുപോലെയോ ഭാരങ്ങളാൽ തളർന്നതുപോലെയോ എങ്ങോട്ടാണ് പോകുന്നതെന്ന് നിശ്ചയമില്ലാത്തതുപോലെയോ നമുക്കു തോന്നുക എളുപ്പമാണ്. ജീവിതത്തിന്റെ അർത്ഥം അന്വേഷിച്ചും, താൽക്കാലിക വിജയങ്ങളുടെ പിന്നാലെ ഓടിയും, പ്രയാസമേറിയ ആഴ്ചകൾ എങ്ങനെയെങ്കിലും കടന്നുകൂടാനുള്ള ശക്തി തേടിയും ആളുകൾ ആയുസ്സു മുഴുവൻ ചെലവഴിക്കുന്നു. എന്നാൽ, ഫിലിപ്പിയർക്ക് എഴുതിയ പുരാതന ലേഖനത്തിന്റെ നാലു ചെറിയ അധ്യായങ്ങൾക്കുള്ളിൽ, സ്ഥിരതയും സന്തോഷവുമുള്ള ജീവിതത്തിന് കാലാതീതവും സമ്പൂർണ്ണവുമായ ഒരു രൂപരേഖ മറഞ്ഞുകിടക്കുന്നു. ഈ സന്ദേശത്തെ കൂടുതൽ ശ്രദ്ധേയമാക്കുന്നത് അത് എഴുതപ്പെട്ട സാഹചര്യമാണ്. അപ്പൊസ്തലനായ പൗലൊസ് ഈ വാക്കുകൾ എഴുതിയത് ശാന്തമായ ഒരു വിശ്രമസ്ഥലത്തോ സുഖസൗകര്യങ്ങളുള്ള ഒരു വീട്ടിലോ ഇരുന്നല്ല; ഇരുണ്ട ഒരു തടവറയ്ക്കുള്ളിൽ, ഒരു റോമൻ പടയാളിയോടു ചേർത്തു ചങ്ങലയാൽ ബന്ധിക്കപ്പെട്ടിരിക്കുമ്പോഴാണ്. ചങ്ങലകളിലും അദ്ദേഹത്തിന്റെ ആത്മാവ് പൂർണ്ണമായും സ്വതന്ത്രമായിരുന്നു. കാരണം, നാല് ആത്മിക നങ്കൂരങ്ങൾ അദ്ദേഹത്തിന്റെ ജീവിതത്തെ ഉറപ്പിച്ചുനിർത്തി: വ്യക്തമായ ഒരു ലക്ഷ്യം, താഴ്മയുള്ള ഒരു മാതൃക, നിത്യമായ ഒരു വിരുത്, തടുക്കാനാവാത്ത ഒരു ശക്തി.
+
+    അർത്ഥവത്തായ ഏതൊരു യാത്രയും ആരംഭിക്കുന്നത് നാം എന്തിനു നടക്കുന്നു എന്ന തിരിച്ചറിവോടെയാണ്. അതു നമ്മെ ജീവിതലക്ഷ്യം എന്ന നങ്കൂരത്തിലേക്ക് എത്തിക്കുന്നു. ഫിലിപ്പിയർ 1:21-ൽ പൗലൊസ് ധൈര്യത്തോടെ പ്രഖ്യാപിക്കുന്നു: "എനിക്കു ജീവിക്കുന്നതു ക്രിസ്തുവും മരിക്കുന്നതു ലാഭവും ആകുന്നു." എന്തിനുവേണ്ടിയാണ് ജീവിക്കുന്നതെന്ന് പത്തു പേരോടു ചോദിച്ചാൽ, സാമ്പത്തിക ഭദ്രത, കുടുംബത്തിന്റെ സന്തോഷം, തൊഴിലിലെ ഉയർച്ച, വ്യക്തിപരമായ സുഖസൗകര്യങ്ങൾ എന്നിങ്ങനെയുള്ള ഉത്തരങ്ങളാകും ഒരുപക്ഷേ കേൾക്കുക. ഇവയൊന്നും അതിൽത്തന്നെ മോശമല്ലെങ്കിലും, ഒരു പ്രതിസന്ധി വരുമ്പോൾ ഒറ്റ രാത്രികൊണ്ടു തകർന്നുപോകാവുന്ന ദുർബലമായ അടിസ്ഥാനങ്ങളാണ് അവ. രാവിലെ നാം ഉണർന്നെഴുന്നേൽക്കുന്നതിന്റെ മുഖ്യ കാരണം ക്രിസ്തുവായിത്തീരുമ്പോൾ നമ്മുടെ കാഴ്ചപ്പാട് മുഴുവനും മാറുന്നു. വിശ്വാസം ഞായറാഴ്ച രാവിലെ ചെയ്തുതീർക്കുന്ന ഒരു ചെറിയ കടമയല്ലാതായി, നാം ചെയ്യുന്ന സകലത്തിന്റെയും ഹൃദയമിടിപ്പായി മാറുന്നു—അയൽക്കാരോടു നാം സംസാരിക്കുന്ന വിധത്തിലും, ജോലിസ്ഥലത്തെ സമ്മർദ്ദങ്ങളെ നേരിടുന്ന വിധത്തിലും, ചുറ്റുമുള്ളവരോടു പെരുമാറുന്ന വിധത്തിലും. മരണത്തിനുപോലും നമ്മെ ഭയപ്പെടുത്താനുള്ള ശക്തി നഷ്ടമാകുന്നു. കാരണം, യേശു നമ്മുടെ ജീവിതം മുഴുവനും ആയിരിക്കുമ്പോൾ, ഈ ലോകം വിട്ടുപോകുന്നത് നാം ഏറ്റവും അധികം സ്നേഹിക്കുന്നവനോട് കൂടുതൽ അടുത്തു ചെല്ലുന്നതു മാത്രമാണ്.
+
+    എന്തിനാണു ജീവിക്കുന്നതെന്ന് അറിഞ്ഞുകഴിഞ്ഞാൽ, സ്വാഭാവികമായും അടുത്ത ചോദ്യം അനുദിനം എങ്ങനെ ജീവിക്കണം എന്നതാണ്. ഇവിടെയാണ് ജീവിതമാതൃക വ്യക്തമാകുന്നത്. ഫിലിപ്പിയർ 2:5-ൽ നമ്മെ ഇപ്രകാരം പ്രബോധിപ്പിക്കുന്നു: "ക്രിസ്തുയേശുവിലുള്ള ഭാവം തന്നേ നിങ്ങളിലും ഉണ്ടായിരിക്കട്ടെ." നമ്മെത്തന്നെ ഒന്നാമതു വയ്ക്കാനും, സ്വന്തം നേട്ടങ്ങൾ ഉയർത്തിക്കാട്ടാനും, അവകാശങ്ങൾ പിടിച്ചുവാങ്ങാനും നിരന്തരം പ്രേരിപ്പിക്കുന്ന ഒരു സംസ്കാരത്തിൽ, യേശുവിന്റെ മനോഭാവം തികച്ചും തലകീഴായതായി തോന്നും. സ്വർഗ്ഗത്തിലെ സകല മഹത്വവും പ്രതാപവും തനിക്കുണ്ടായിരുന്നിട്ടും, അവൻ മനസ്സോടെ അതു മാറ്റിവച്ച്, തകർന്ന നമ്മുടെ ലോകത്തിലേക്ക് ഇറങ്ങിവന്ന്, താഴ്മയുള്ള ഒരു ദാസന്റെ സ്ഥാനം ഏറ്റെടുത്തു. ക്രിസ്തുവിന്റെ ഭാവം ധരിക്കുക എന്നാൽ, ജീവിതത്തിലെ ശാന്തവും സാധാരണവുമായ നിമിഷങ്ങളിൽ സ്വാർത്ഥത വെടിഞ്ഞ് സേവനം തിരഞ്ഞെടുക്കുക എന്നാണ്. ഊണുമേശയിലെ തർക്കത്തിൽ ജയിക്കുന്നതിനെക്കാൾ ക്ഷമ തിരഞ്ഞെടുക്കുന്നതും, അസൂയ കൂടാതെ മറ്റൊരാളുടെ വിജയത്തിൽ സന്തോഷിക്കുന്നതും, തിരിച്ചൊന്നും തരാൻ കഴിയാത്തവരോടു ദയ കാണിക്കുന്നതുമാണ് അത്. നമ്മുടെ അനുദിന പ്രവൃത്തികൾ പകർത്തിവരയ്ക്കേണ്ട മാതൃക യേശുവാണ്. കണ്ടുമുട്ടുന്ന എല്ലാവരിലേക്കും അവന്റെ കൃപ പ്രതിഫലിപ്പിക്കുവോളം അതു നമ്മുടെ സ്വഭാവത്തെ രൂപപ്പെടുത്തുന്നു.
+
+    ലക്ഷ്യബോധത്തോടും താഴ്മയോടും കൂടെ ജീവിക്കുന്നത് ഒരിക്കൽ മാത്രം സംഭവിക്കുന്ന ഒന്നല്ല, തീർച്ച; അത് ഏകാഗ്രത ആവശ്യമായ, ജീവിതകാലം മുഴുവൻ നീളുന്ന ഒരു ഓട്ടമാണ്. അതു നമ്മെ ജീവിതത്തിന്റെ വിരുതിലേക്കു ചൂണ്ടിക്കാണിക്കുന്നു. ഫിലിപ്പിയർ 3:14-ൽ, ലക്ഷ്യത്തിൽ മാത്രം ശ്രദ്ധയുള്ള ഒരു കായികതാരത്തിന്റെ ഊർജ്ജത്തോടെ പൗലൊസ് എഴുതുന്നു: "ക്രിസ്തുയേശുവിൽ ദൈവത്തിന്റെ പരമവിളിയുടെ വിരുതിന്നായി ലാക്കിലേക്കു ഓടുന്നു." ഒരു ചാമ്പ്യൻഷിപ്പ് ഓട്ടമത്സരം കണ്ടിട്ടുള്ള ഏവർക്കും അറിയാം, ഗൗരവത്തോടെ ഓടുന്ന ഒരാൾ പിന്നിൽ ആരുണ്ടെന്നു കാണാൻ ഒരിക്കലും തിരിഞ്ഞുനോക്കുകയില്ല; ജനക്കൂട്ടത്തിന്റെ ആരവം തന്റെ ശ്രദ്ധ ഓട്ടക്കളത്തിൽനിന്നു മാറ്റിക്കളയാൻ അനുവദിക്കുകയുമില്ല. അതുപോലെ, പിന്നിലേക്കു നോക്കാനുള്ള കണ്ണാടിയിൽ ഏറെനേരം കണ്ണുനട്ടിരിക്കുന്നതുകൊണ്ടാണ് നമ്മിൽ പലരും ആത്മികജീവിതത്തിൽ മുന്നോട്ടുപോകാനാവാതെ നിന്നുപോകുന്നത്. ചിലർ കഴിഞ്ഞകാല പരാജയങ്ങളുടെ കുറ്റബോധത്താൽ തളർന്നുകിടക്കുന്നു; മറ്റു ചിലർ കഴിഞ്ഞകാല വിജയങ്ങളിൽ ആശ്രയിച്ച് അലസരായിത്തീരുന്നു. ഇന്നലെകളെ—അതിലെ നന്മയെയും തിന്മയെയും—വിട്ടുകളഞ്ഞ്, ഓട്ടം പൂർത്തിയാക്കേണ്ട ഇടത്തുതന്നെ കണ്ണുകൾ ഉറപ്പിക്കുന്നതാണ് മുന്നോട്ടു പോകുന്നതിന്റെ രഹസ്യം. നമുക്കായി കാത്തിരിക്കുന്ന പരമമായ വിരുത് ഒരു സ്വർണ്ണക്കപ്പോ ലോകത്തിന്റെ അംഗീകാരമോ അല്ല; ക്രിസ്തു തന്നെയും, എന്നേക്കുമായി അവന്റെ സാദൃശ്യത്തിലേക്കു പൂർണ്ണമായി രൂപാന്തരപ്പെടുന്നതിന്റെ സന്തോഷവുമാണ്.
+
+    ഈ യാത്രയിൽ എവിടെയെങ്കിലും വച്ച്, ഏറ്റവും സമർപ്പണമുള്ള വ്യക്തിപോലും തളർന്നുപോകുകയും ഇനി എങ്ങനെ മുന്നോട്ടു പോകുമെന്നു ചിന്തിക്കുകയും ചെയ്യും. അതുകൊണ്ടാണ് അവസാനത്തെ നങ്കൂരം നമുക്ക് അത്രമേൽ ആവശ്യമായിരിക്കുന്നത്: ജീവിതത്തിന്റെ ശക്തി. എഴുതപ്പെട്ടിട്ടുള്ളതിൽ ഏറ്റവും ആശ്വാസകരമായ വാഗ്ദാനങ്ങളിലൊന്ന് ഫിലിപ്പിയർ 4:13 നമുക്കു നൽകുന്നു: "എന്നെ ശക്തനാക്കുന്നവൻമുഖാന്തരം ഞാൻ സകലത്തിന്നും മതിയാകുന്നു." എളുപ്പമുള്ള ജയങ്ങളോ പെട്ടെന്നുള്ള വിജയമോ പ്രതീക്ഷിച്ചാണ് ആളുകൾ പലപ്പോഴും ഈ വാക്യം ഉദ്ധരിക്കുന്നതെങ്കിലും, അതിന്റെ യഥാർത്ഥ സൗന്ദര്യം ഏറ്റവും തിളങ്ങുന്നത് കഷ്ടകാലങ്ങളിലാണ്. വയറു നിറഞ്ഞിരുന്നാലും വിശന്നുവലഞ്ഞാലും, സമൃദ്ധിയിൽ ജീവിച്ചാലും ഒന്നുമില്ലാതിരുന്നാലും, സംതൃപ്തനായിരിക്കാൻ താൻ പഠിച്ചു എന്നു വിശദീകരിച്ച ഉടനെയാണ് പൗലൊസ് ഈ വാക്കുകൾ എഴുതിയത്. നമ്മുടെ സ്വന്തം പരിമിതമായ ശക്തികൊണ്ടു ക്രിസ്തീയജീവിതം നയിക്കാൻ ഒരിക്കലും നമ്മോട് ആവശ്യപ്പെടുന്നില്ല എന്ന് ഈ വാഗ്ദാനം നമ്മെ ഓർമ്മിപ്പിക്കുന്നു. നമ്മുടെ സ്വന്തശക്തി വറ്റിപ്പോകുമ്പോൾ, നമ്മുടെ ഉള്ളിൽത്തന്നെ വസിക്കുന്ന ദൈവശക്തിയുടെ അളവില്ലാത്ത ഉറവയോടു നാം ബന്ധിക്കപ്പെട്ടിരിക്കുന്നു. തകർന്നുപോകാതെ ഏതു കൊടുങ്കാറ്റിനെയും നേരിടാനുള്ള സഹിഷ്ണുത അതു നമുക്കു നൽകുന്നു.
+
+    ഈ നാലു സത്യങ്ങളും ഒരുമിച്ചു നെയ്തെടുക്കുമ്പോൾ, മനുഷ്യജീവിതത്തിന്റെ എല്ലാ മേഖലകളെയും ഉൾക്കൊള്ളുന്ന കൃപയുടെ ഒരു പൂർണ്ണവൃത്തം രൂപപ്പെടുന്നു. ക്രിസ്തുവിനായി ജീവിക്കുന്നത് എഴുന്നേൽക്കാൻ നമുക്ക് ഒരു കാരണം നൽകുന്നു; ക്രിസ്തുവിനെപ്പോലെ ജീവിക്കുന്നത് ഓരോ ദിവസവും എങ്ങനെ നടക്കണമെന്നു കാണിച്ചുതരുന്നു; ക്രിസ്തുവിങ്കലേക്ക് ഓടുന്നത് നമ്മുടെ കണ്ണുകളെ ഭാവിയിൽ ഉറപ്പിച്ചുനിർത്തുന്നു; ക്രിസ്തുവിൽ ചാരുന്നത് അടുത്ത ചുവടു വയ്ക്കാനുള്ള ശക്തി നൽകുന്നു. അപ്രതീക്ഷിതമായ തിരമാലകളും ഉത്തരം കിട്ടാത്ത ചോദ്യങ്ങളും ഭാരമേറിയ കാലങ്ങളും ജീവിതത്തിൽ എപ്പോഴും ഉണ്ടാകും. എന്നാൽ നിങ്ങളുടെ ആത്മാവ് അവനിൽ നങ്കൂരമിട്ടിരിക്കുമ്പോൾ, നിങ്ങൾ ഒഴുകിപ്പോകേണ്ടതില്ല. ഉറച്ചുനിൽക്കാനും, സമാധാനത്തോടെ നടക്കാനും, നാളെ എന്തു കൊണ്ടുവന്നാലും ശാന്തമായ ഉറപ്പോടെ അതിനെ നേരിടാനും നിങ്ങൾക്കു കഴിയും.
+
+    *അല്പനേരം നിന്ന് ധ്യാനിക്കുക*
+
+    ഈ താൾ അടച്ച് ദിവസത്തിന്റെ തിരക്കുകളിലേക്കു മടങ്ങുന്നതിനു മുമ്പ്, ഈ നാലു നങ്കൂരങ്ങൾ ഇപ്പോൾ നിങ്ങളുടെ ജീവിതത്തിൽ എങ്ങനെ ബാധകമാകുന്നു എന്ന് ശാന്തമായി അല്പനേരം ചിന്തിക്കുക:
+
+    *നിങ്ങളുടെ ലക്ഷ്യം പരിശോധിക്കുക :* *"എനിക്കു ജീവിക്കുന്നത് \_\_\_\_\_\_\_\_ ആകുന്നു,"* എന്ന വാചകം സത്യസന്ധമായി പൂർത്തിയാക്കേണ്ടിവന്നാൽ, ആദ്യം മനസ്സിൽ വരുന്ന വാക്ക് എന്തായിരിക്കും? ഈ ആഴ്ച നിങ്ങളുടെ ഹൃദയത്തിന്റെ കേന്ദ്രസ്ഥാനത്തിനായി ക്രിസ്തുവിനോടു മത്സരിക്കുന്ന എന്തെങ്കിലും ഉണ്ടോ?
+
+    *നിങ്ങളുടെ മാതൃക ശോധന ചെയ്യുക :* ഇപ്പോൾ നിങ്ങളെ വിഷമിപ്പിക്കുന്ന ഒരു ബന്ധത്തെയോ സാഹചര്യത്തെയോ കുറിച്ചു ചിന്തിക്കുക. യേശുവിന്റെ താഴ്മയും ദാസമനസ്സുമുള്ള ഭാവത്തോടെ നിങ്ങൾ അതിനെ സമീപിച്ചാൽ കാര്യങ്ങൾ എങ്ങനെ മാറും?
+
+    *കഴിഞ്ഞകാലം വിട്ടുകളയുക :* കുറ്റബോധം ഉളവാക്കുന്ന ഒരു പഴയ തെറ്റിനെയോ, സ്വസ്ഥതയിൽ ഇരുത്തുന്ന ഒരു പഴയ വിജയത്തെയോ നിങ്ങൾ മുറുകെ പിടിച്ചിരിക്കുകയാണോ? ഇന്നലെയെ വിട്ടുകളഞ്ഞ് ഇന്നു മുന്നോട്ട് ആയുക എന്നത് നിങ്ങളെ സംബന്ധിച്ച് എങ്ങനെയായിരിക്കും?
+
+    *അവന്റെ ശക്തിയിൽ ചാരുക :* ഈ നിമിഷം നിങ്ങൾക്ക് ഏറ്റവും ക്ഷീണമോ ബലഹീനതയോ ഭാരമോ തോന്നുന്നത് എവിടെയാണ്? എല്ലാം തനിയെ ചുമക്കാൻ ശ്രമിക്കാതെ, ഒന്നു ശ്വാസമെടുത്ത്, ആ മേഖലയിലേക്കുതന്നെ ക്രിസ്തുവിന്റെ ശക്തിയെ ക്ഷണിക്കുക.
+  prayer: '"കർത്താവേ, ജീവിതം അനിശ്ചിതമെന്നു തോന്നുമ്പോൾ അങ്ങ് എന്റെ നങ്കൂരമായിരിക്കുന്നതിനായി നന്ദി. എന്റെ ജീവിതലക്ഷ്യം അങ്ങയിലാണെന്ന് ഇന്ന് എന്നെ ഓർമ്മിപ്പിക്കേണമേ. എന്റെ മനോഭാവം അങ്ങയുടേതിനോടു കൂടുതൽ സദൃശമാകുവാൻ എന്നെ രൂപപ്പെടുത്തേണമേ. എന്റെ കണ്ണുകളെ മുമ്പിലുള്ള ലക്ഷ്യത്തിൽ ഉറപ്പിച്ചുനിർത്തേണമേ. എന്റെ വഴിയിൽ വരുന്ന എന്തിനെയും നേരിടുവാൻ അങ്ങയുടെ ശക്തി എനിക്കു നൽകേണമേ. ആമേൻ."'
+  reference: ഫിലിപ്പിയർ 1:21 · സത്യവേദപുസ്തകം
+hindi:
+  title: अडिग जीवन के लिए चार लंगर
+  verse: क्योंकि मेरे लिये जीवित रहना मसीह है, और मर जाना लाभ है।
+  message: |-
+    **अडिग जीवन के लिए चार लंगर**
+
+    तेज़ी से भागती और हर दिन बदलती इस दुनिया में भटका हुआ या बोझ से दबा हुआ महसूस करना, या यह न समझ पाना कि हम किस ओर जा रहे हैं, बहुत आसान है। लोग अपना सारा जीवन अर्थ की खोज में, थोड़े समय की सफलता के पीछे भागने में, और कठिन सप्ताहों को किसी तरह पार करने भर की ताकत जुटाने में बिता देते हैं। फिर भी, फिलिप्पियों के नाम लिखी गई प्राचीन पत्री के चार छोटे अध्यायों में एक स्थिर और आनन्दमय जीवन की संपूर्ण रूपरेखा छिपी है, जो हर युग के लिए है। जिन परिस्थितियों में यह संदेश लिखा गया, वे इसे और भी अद्भुत बना देती हैं। प्रेरित पौलुस ने ये शब्द किसी शांत विश्राम-स्थल या आरामदायक घर में बैठकर नहीं लिखे; उसने इन्हें एक अंधेरी जेल की कोठरी में, एक रोमी पहरेदार के साथ ज़ंजीर से बंधे हुए लिखा। ज़ंजीरों में भी उसकी आत्मा पूरी तरह स्वतंत्र थी, क्योंकि उसके जीवन को चार आत्मिक लंगर थामे हुए थे: एक स्पष्ट उद्देश्य, एक दीन आदर्श, एक अनन्त इनाम, और एक ऐसी सामर्थ्य जिसे कोई रोक नहीं सकता।
+
+    हर सार्थक यात्रा इस बात को जानने से शुरू होती है कि हम आखिर चल क्यों रहे हैं, और यही हमें जीवन के उद्देश्य के लंगर तक ले आता है। फिलिप्पियों 1:21 में पौलुस साहस के साथ घोषणा करता है: "क्योंकि मेरे लिये जीवित रहना मसीह है, और मर जाना लाभ है।" यदि आप दस लोगों से पूछें कि वे किसके लिए जी रहे हैं, तो शायद आपको आर्थिक सुरक्षा, परिवार की खुशी, करियर में उन्नति या अपने सुख-चैन जैसे उत्तर सुनने को मिलेंगे। इनमें से कोई भी बात अपने आप में बुरी नहीं है, परन्तु ये ऐसी कमज़ोर नींव हैं जो संकट आने पर रातों-रात ढह सकती हैं। जब मसीह हमारे सुबह उठने का मुख्य कारण बन जाता है, तो हमारा पूरा दृष्टिकोण बदल जाता है। तब विश्वास केवल रविवार की सुबह निभाई जाने वाली एक औपचारिकता नहीं रहता, बल्कि हमारे हर काम की धड़कन बन जाता है—हम अपने पड़ोसियों से कैसे बात करते हैं, काम के तनाव को कैसे संभालते हैं, और अपने आस-पास के लोगों के साथ कैसा व्यवहार करते हैं। मृत्यु भी हमें डराने की अपनी शक्ति खो देती है, क्योंकि जब यीशु ही हमारा संपूर्ण जीवन है, तो इस संसार से विदा होने का अर्थ बस उसके और निकट जाना है जिससे हम सबसे अधिक प्रेम करते हैं।
+
+    जब कोई व्यक्ति यह जान लेता है कि वह क्यों जी रहा है, तो स्वाभाविक रूप से अगला प्रश्न यह उठता है कि उसे प्रतिदिन कैसे जीना चाहिए, और यहीं जीवन का आदर्श हमारे सामने स्पष्ट होता है। फिलिप्पियों 2:5 में हमें यह निर्देश दिया गया है, "जैसा मसीह यीशु का स्वभाव था वैसा ही तुम्हारा भी स्वभाव हो"। ऐसी संस्कृति में, जो हमें लगातार अपने आप को पहला स्थान देने, अपनी उपलब्धियों का प्रचार करने और अपने अधिकार माँगने के लिए उकसाती है, यीशु का स्वभाव बिल्कुल उल्टा लगता है। यद्यपि स्वर्ग की सारी महिमा और वैभव उसी का था, फिर भी उसने अपनी इच्छा से उसे एक ओर रख दिया, हमारे इस टूटे हुए संसार में उतर आया, और एक दीन सेवक का रूप ले लिया। मसीह का स्वभाव अपनाने का अर्थ है अपने जीवन के शांत और साधारण पलों में स्वार्थ को छोड़कर सेवा को चुनना। इसका अर्थ है भोजन की मेज़ पर बहस जीतने के बजाय धीरज को चुनना, बिना जलन के किसी और की सफलता का आनन्द मनाना, और उन लोगों पर कृपा करना जो बदले में हमें कुछ नहीं दे सकते। यीशु वह नमूना है जिसके अनुसार हम अपने प्रतिदिन के कामों को ढालते हैं, और इस प्रकार हमारा चरित्र गढ़ता जाता है, जब तक कि हम हर मिलने वाले पर उसका अनुग्रह प्रकट न करने लगें।
+
+    निस्संदेह, उद्देश्य और दीनता के साथ जीना एक बार की घटना नहीं है; यह जीवन भर की दौड़ है जिसमें एकाग्रता चाहिए, और यह हमारा ध्यान जीवन के इनाम की ओर ले जाती है। फिलिप्पियों 3:14 में पौलुस एक एकाग्र खिलाड़ी के जोश के साथ लिखता है: "निशाने की ओर दौड़ा चला जाता हूँ, ताकि वह इनाम पाऊँ, जिसके लिये परमेश्वर ने मुझे मसीह यीशु में ऊपर बुलाया है।" जिसने भी कभी कोई बड़ी दौड़ प्रतियोगिता देखी है, वह जानता है कि एक गंभीर धावक कभी मुड़कर नहीं देखता कि उसके पीछे कौन है, और न ही वह भीड़ के शोर को अपना ध्यान दौड़ के मार्ग से हटाने देता है। इसी प्रकार, हममें से बहुत से लोग अपने आत्मिक जीवन में इसलिए अटक जाते हैं क्योंकि हम पीछे का दृश्य दिखाने वाले शीशे में ही बहुत देर तक ताकते रहते हैं। कुछ लोग पिछली असफलताओं के दोष-बोध से जड़ हो जाते हैं, जबकि कुछ लोग पुरानी जीतों के भरोसे आलसी हो जाते हैं। आगे बढ़ने का रहस्य यह है कि हम बीते हुए कल को—उसकी बुरी और अच्छी, दोनों बातों को—छोड़ दें और अपनी आँखें दौड़ की अंतिम रेखा पर टिकाए रखें। जो परम इनाम हमारी प्रतीक्षा कर रहा है, वह कोई सोने की ट्रॉफी या सांसारिक सम्मान नहीं, बल्कि स्वयं मसीह है, और सदा के लिए पूरी तरह उसके स्वरूप में बदल जाने का आनन्द है।
+
+    इस यात्रा में कहीं न कहीं सबसे समर्पित व्यक्ति भी थककर चूर हो जाएगा और सोचेगा कि अब वह आगे कैसे बढ़ पाएगा। इसीलिए हमें अंतिम लंगर की अत्यंत आवश्यकता है: जीवन की सामर्थ्य। फिलिप्पियों 4:13 हमें अब तक लिखी गई सबसे अधिक शान्ति देने वाली प्रतिज्ञाओं में से एक देता है: "जो मुझे सामर्थ्य देता है उसमें मैं सब कुछ कर सकता हूँ।" लोग अक्सर आसान जीत या तुरंत सफलता की आशा में इस वचन को दोहराते हैं, परन्तु इसकी सच्ची सुंदरता कठिन समय में ही सबसे अधिक चमकती है। पौलुस ने ये शब्द ठीक यह बताने के बाद लिखे कि उसने हर दशा में संतुष्ट रहना सीख लिया है, चाहे उसका पेट भरा हो या वह भूखा हो, चाहे वह बहुतायत में जी रहा हो या उसके पास कुछ भी न हो। यह प्रतिज्ञा हमें याद दिलाती है कि हमसे कभी यह अपेक्षा नहीं की जाती कि हम मसीही जीवन अपनी सीमित शक्ति से जीएँ। जब हमारी अपनी ताकत समाप्त हो जाती है, तब भी हम ईश्वरीय सामर्थ्य के उस असीम स्रोत से जुड़े रहते हैं जो हमारे भीतर ही वास करता है, और हमें हर तूफ़ान का सामना बिना टूटे करने का धीरज देता है।
+
+    जब आप इन चारों सच्चाइयों को एक साथ पिरोते हैं, तो ये अनुग्रह का एक संपूर्ण घेरा बनाती हैं जो मानव जीवन के हर भाग को समेट लेता है। मसीह के लिए जीना हमें उठने का कारण देता है, मसीह के समान जीना हमें दिखाता है कि दिन भर कैसे चलना है, मसीह की ओर दौड़ना हमारी आँखों को भविष्य पर टिकाए रखता है, और मसीह पर टिके रहना हमें अगला कदम उठाने की ताकत देता है। जीवन में अचानक उठने वाली लहरें, अनुत्तरित प्रश्न और भारी समय तो सदा आते रहेंगे, परन्तु जब आपके प्राण का लंगर मसीह में है, तो आपको बह जाने की आवश्यकता नहीं। आप दृढ़ खड़े रह सकते हैं, शान्ति से चल सकते हैं, और आने वाला कल जो कुछ भी लाए, उसका सामना शांत भरोसे के साथ कर सकते हैं।
+
+    *ठहरिए और मनन कीजिए*
+
+    इस पृष्ठ को बंद करके अपने व्यस्त दिन में लौटने से पहले, एक शांत पल निकालकर सोचिए कि ये चार लंगर इस समय आपके जीवन पर कैसे लागू होते हैं:
+
+    *अपने उद्देश्य को जाँचिए :* यदि आपको ईमानदारी से यह वाक्य पूरा करना हो, *"मेरे लिये जीवित रहना \_\_\_\_\_\_\_\_ है,"* तो आपके मन में सबसे पहले कौन-सा शब्द आएगा? क्या इस सप्ताह कोई बात आपके हृदय के केंद्र में मसीह का स्थान लेने की होड़ कर रही है?
+
+    *अपने आदर्श को परखिए :* अपने जीवन के किसी एक ऐसे रिश्ते या परिस्थिति के बारे में सोचिए जो इस समय आपको परेशान कर रही है। यदि आप यीशु के दीन और सेवा-भाव वाले स्वभाव के साथ उसका सामना करें, तो क्या कुछ बदल जाएगा?
+
+    *बीते हुए कल को छोड़ दीजिए :* क्या आप अतीत की किसी ऐसी गलती को पकड़े हुए हैं जो आपको दोषी महसूस कराती है, या किसी ऐसी पुरानी सफलता को जो आपको निश्चिंत कर देती है? बीते हुए कल को छोड़कर आज आगे बढ़ना आपके लिए कैसा होगा?
+
+    *उसकी सामर्थ्य पर टिके रहिए :* इस पल आप कहाँ सबसे अधिक थका हुआ, कमज़ोर या बोझ से दबा हुआ महसूस कर रहे हैं? एक गहरी साँस लीजिए, और सब कुछ अकेले उठाने की कोशिश करने के बजाय, ठीक उसी जगह मसीह की सामर्थ्य को आमंत्रित कीजिए।
+  prayer: '"हे प्रभु, जब जीवन अनिश्चित लगता है, तब मेरा लंगर बने रहने के लिए तेरा धन्यवाद। आज मुझे याद दिला कि मेरा उद्देश्य तुझी में मिलता है; मेरे स्वभाव को ऐसा ढाल कि वह और भी तेरे जैसा दिखे; मेरी आँखों को आगे रखे लक्ष्य पर टिकाए रख; और मेरे मार्ग में जो कुछ भी आए, उसके लिए मुझे अपनी सामर्थ्य दे। आमीन।"'
+  reference: फिलिप्पियों 1:21 · IRV हिंदी
 ---
