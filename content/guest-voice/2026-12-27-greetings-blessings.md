@@ -1,0 +1,9 @@
+---
+title: "Greetings & Blessings "
+date: 2027-01-01
+author: Rt. Rev. Dr. Isaac Mar Philoxenos Episcopa
+verse: "Malankara Mar Thoma Syrian Church\nThiruvananthapuram - Kollam Diocese\nRt. Rev. Dr Isaac Mar Philoxenos\nDiocesan Bishop\n\nDate: 15.12.2026\n\nDearly Beloved in Christ,\n\nGreetings from Mar Thoma Kendram, Trivandrum\n.\nIt is with great joy, I extend my heartfelt greetings and blessings to Mr. Mathew K. Thayyil on the launch of his personal faith-based webpage, \"Reflect with Thayyil,\" on January 1, 2027.\nI fondly recall Mr. Mathew Thayyil as a student in Allahabad during my ministry there. It is indeed encouraging to see his commitment to nurturing and sharing faith through this meaningful initiative. This endeavour is a testimony to his conviction that faith-based learning, reflection and spiritual growth are essential in our journey with God.\nIn an age where digital platforms have become powerful means of communication, may \"Reflect with Thayyil\" serve as a meaningful space for spiritual reflection, learning and inspiration, bringing God's Word closer to people's lives.\nI hope this will be a fruitful initiative for sharing the Word of God and encouraging the faith community to remain steadfast in faith and committed to the service of God.\nMay the Almighty God bless this initiative and make it a source of spiritual enrichment and transformation to many.\n\nWith blessings and prayers,\n\n[Signature]\nRt. Rev. Dr. Isaac Mar Philoxenos Episcopa\n________________________________________\nContact Details (Footer):\n•\tPhone: +91 98460 74191 / +91 47125 30540\n•\tAddress: Mar Thoma Kendram, Mannanthala P.O., Thiruvananthapuram - 695015, Kerala, India\n•\tEmail: isaacmarp@yahoo.co.in / mttvmqlndiocese@gmail.com\n"
+video:
+  kind: A greeting
+draft: false
+---
