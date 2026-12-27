@@ -122,13 +122,18 @@ content:
             label: Video title in Hindi
             type: string
       - name: malayalam
-        label: Malayalam (optional)
+        label: Malayalam
         component: language
-        description: Fill this in when the Malayalam version is ready. If it is empty, the message shows in English only.
+        description: This fills in by itself a few minutes after you save. You can change anything in it.
       - name: hindi
-        label: Hindi (optional)
+        label: Hindi
         component: language
-        description: Fill this in when the Hindi version is ready. If it is empty, the message shows in English only.
+        description: This fills in by itself a few minutes after you save. You can change anything in it.
+      - name: translations_checked
+        label: Translations checked (show the Malayalam and Hindi on the website)
+        type: boolean
+        default: false
+        description: The Malayalam and Hindi fill in by themselves a few minutes after you save the English. Read them, change anything you like, then tick this and save.
       - name: draft
         label: Keep as a draft (don’t show it on the website yet)
         type: boolean
@@ -219,13 +224,18 @@ content:
             label: Video title in Hindi
             type: string
       - name: malayalam
-        label: Malayalam (optional)
+        label: Malayalam
         component: language
-        description: Fill this in when the Malayalam version is ready. If it is empty, the message shows in English only.
+        description: This fills in by itself a few minutes after you save. You can change anything in it.
       - name: hindi
-        label: Hindi (optional)
+        label: Hindi
         component: language
-        description: Fill this in when the Hindi version is ready. If it is empty, the message shows in English only.
+        description: This fills in by itself a few minutes after you save. You can change anything in it.
+      - name: translations_checked
+        label: Translations checked (show the Malayalam and Hindi on the website)
+        type: boolean
+        default: false
+        description: The Malayalam and Hindi fill in by themselves a few minutes after you save the English. Read them, change anything you like, then tick this and save.
       - name: draft
         label: Keep as a draft (don’t show it on the website yet)
         type: boolean
@@ -316,13 +326,18 @@ content:
             label: Video title in Hindi
             type: string
       - name: malayalam
-        label: Malayalam (optional)
+        label: Malayalam
         component: language
-        description: Fill this in when the Malayalam version is ready. If it is empty, the message shows in English only.
+        description: This fills in by itself a few minutes after you save. You can change anything in it.
       - name: hindi
-        label: Hindi (optional)
+        label: Hindi
         component: language
-        description: Fill this in when the Hindi version is ready. If it is empty, the message shows in English only.
+        description: This fills in by itself a few minutes after you save. You can change anything in it.
+      - name: translations_checked
+        label: Translations checked (show the Malayalam and Hindi on the website)
+        type: boolean
+        default: false
+        description: The Malayalam and Hindi fill in by themselves a few minutes after you save the English. Read them, change anything you like, then tick this and save.
       - name: draft
         label: Keep as a draft (don’t show it on the website yet)
         type: boolean
@@ -417,7 +432,7 @@ content:
             label: Video title in Hindi
             type: string
       - name: malayalam
-        label: Malayalam (optional)
+        label: Malayalam
         type: object
         fields:
           - name: title
@@ -446,7 +461,7 @@ content:
             options:
               media: audio
       - name: hindi
-        label: Hindi (optional)
+        label: Hindi
         type: object
         fields:
           - name: title
@@ -474,6 +489,11 @@ content:
             type: file
             options:
               media: audio
+      - name: translations_checked
+        label: Translations checked (show the Malayalam and Hindi on the website)
+        type: boolean
+        default: false
+        description: The Malayalam and Hindi fill in by themselves a few minutes after you save the English. Read them, change anything you like, then tick this and save.
       - name: draft
         label: Keep as a draft (don’t show it on the website yet)
         type: boolean

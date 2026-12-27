@@ -6,7 +6,7 @@ The website at **reflectwiththayyil.com**: daily messages from Mathew K Thayyil 
 
 - **Writing and publishing.** Mathew edits everything at [app.pagescms.org](https://app.pagescms.org). Each section (Guided by God, Rooted in Promise, Renewed in Covenant, Guest Voice) is a list of messages. Saving a message updates the website in about two minutes.
 - **Scheduling.** A message appears on its date at about 5 am India time. The site rebuilds itself every morning, so messages written ahead go live on their own.
-- **Languages.** English is the main version. The Malayalam and Hindi parts of a message are optional. When they are empty, that language shows the message's title in English with a note that it isn't translated yet.
+- **Languages.** Mathew writes in English. A few minutes after he saves, the Malayalam and Hindi boxes fill in by themselves (`translate/`, run by `.github/workflows/translate.yml` with the Claude API). They stay off the website until he ticks **Translations checked** and saves. Until then those pages show the English with a note. A translation that a person has edited or checked is never changed; to get a fresh one, empty the box and save. Bible verses come from published Bibles (ebible.org `mal2015` and `hin2017`, both CC BY-SA 4.0). The repository secret `ANTHROPIC_API_KEY` holds the key; the credit is prepaid.
 - **Forms.** Prayer requests, reflections and guest submissions are emailed to Mathew through Web3Forms. Nothing is stored on the website. Reflections appear on the site only after Mathew adds them under **Reflections** in the editor.
 - **Video and audio.** Videos are YouTube links. Audio is an MP3 uploaded in the editor (64 kbps mono keeps files small).
 

@@ -1,0 +1,60 @@
+name: Translate new messages
+
+# Fills the empty Malayalam and Hindi boxes after a message is saved.
+# The translations stay off the website until "Translations checked" is ticked in the editor.
+on:
+  push:
+    branches: [main]
+    paths: ["content/**", "translate/**"]
+  schedule:
+    # Every hour, in case an earlier try failed. It does nothing when no message is waiting.
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: translate
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/cache@v4
+        with:
+          path: .bibles
+          key: bibles-mal2015-hin2017-v1
+      - run: sh translate/fetch-bibles.sh .bibles "$RUNNER_TEMP"
+      - name: Translate
+        id: translate
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node translate/translate.mjs
+      - name: Save the translations
+        run: |
+          git add content translate/state.json
+          git diff --cached --quiet && exit 0
+          git config user.name "Website translations"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add Malayalam and Hindi translations for checking"
+          for try in 1 2 3 4; do
+            git pull --rebase origin main || { git rebase --abort; echo "::warning::A message was edited during translation. The next run will try again."; exit 0; }
+            git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
+      - name: Report a failed translation
+        if: steps.translate.outcome == 'failure'
+        run: exit 1
