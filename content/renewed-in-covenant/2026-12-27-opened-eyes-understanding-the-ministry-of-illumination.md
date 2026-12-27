@@ -1,189 +1,228 @@
 ---
-title: "Opened Eyes: Understanding the Ministry of Illumination"
+title: 'Opened Eyes: Understanding the Ministry of Illumination'
 date: 2027-01-09
 author: Mathew K Thayyil
-verse: >2-
+verse: |2-
    1."Open my eyes, that I may behold wondrous things out of your law."
-  2.  "Anyone who chooses to do the will of God will find out whether my
-  teaching comes from God or whether I speak on my own"
-reference: " Psalm 119:18,  John 7:17"
-message: >-
-  Have you ever read a Bible passage three or four times and felt like the words
-  just bounced off the page? You understood the words and the grammar, yet the
-  meaning felt locked behind a heavy door.
+  2.  "Anyone who chooses to do the will of God will find out whether my teaching comes from God or whether I speak on my own"
+reference: ' Psalm 119:18,  John 7:17'
+message: |-
+  Have you ever read a Bible passage three or four times and felt like the words just bounced off the page? You understood the words and the grammar, yet the meaning felt locked behind a heavy door.
 
-
-  This happens because reading the Bible is not just a mental workout—it is a
-  spiritual meeting with God. To truly understand God’s Word, we need more than
-  a smart mind or good study books. We need the ongoing help of the Holy Spirit.
-  Believers call this work **illumination**.
-
+  This happens because reading the Bible is not just a mental workout—it is a spiritual meeting with God. To truly understand God’s Word, we need more than a smart mind or good study books. We need the ongoing help of the Holy Spirit. Believers call this work **illumination**.
 
   In this study, we will look at three important questions:
 
-
   What is illumination, and how is it different from revelation and inspiration?
-
 
   Why do we need illumination so badly?
 
-
-  What happens when the Holy Spirit gives us illumination, and how should we
-  respond?
-
+  What happens when the Holy Spirit gives us illumination, and how should we respond?
 
   **I. Defining Illumination: Revelation, Inspiration, and Illumination**
 
+  To understand illumination, we must look at three words that explain how God gives us His truth: **revelation**, **inspiration**, and **illumination**. Notice how the timing changes from the first two words to the third.
 
-  To understand illumination, we must look at three words that explain how God
-  gives us His truth: **revelation**, **inspiration**, and **illumination**.
-  Notice how the timing changes from the first two words to the third.
+  **Revelation (Past):** This is how God showed His truth to the Bible writers. Humans could never guess things like the Trinity, how to be saved, or the future on their own. So, God pulled back the curtain and shared His secrets with chosen writers.
 
+  **Inspiration (Past):** This is how God made sure those writers wrote down His truth without any mistakes. As 2 Peter 1:21 says, men spoke from God as the Holy Spirit guided them. God used their own personalities and styles, yet kept every word accurate and trustworthy.
 
-  **Revelation (Past):** This is how God showed His truth to the Bible writers.
-  Humans could never guess things like the Trinity, how to be saved, or the
-  future on their own. So, God pulled back the curtain and shared His secrets
-  with chosen writers.
+  **Illumination (Present):** This is how God shines His light into our hearts *today* so we can understand what He wrote.
 
+  Notice the difference in time: Revelation **was**. Inspiration **was**. Illumination **is**.
 
-  **Inspiration (Past):** This is how God made sure those writers wrote down His
-  truth without any mistakes. As 2 Peter 1:21 says, men spoke from God as the
-  Holy Spirit guided them. God used their own personalities and styles, yet kept
-  every word accurate and trustworthy.
-
-
-  **Illumination (Present):** This is how God shines His light into our hearts
-  *today* so we can understand what He wrote.
-
-
-  Notice the difference in time: Revelation **was**. Inspiration **was**.
-  Illumination **is**.
-
-
-  God has finished writing the Bible; He is not adding new chapters. However,
-  the Holy Spirit is still working every day to help us understand it.
-  **Revelation** brought truth from God to man. **Inspiration** put truth from
-  man onto paper. **Illumination** takes truth from the paper and puts it into
-  our hearts.
-
+  God has finished writing the Bible; He is not adding new chapters. However, the Holy Spirit is still working every day to help us understand it. **Revelation** brought truth from God to man. **Inspiration** put truth from man onto paper. **Illumination** takes truth from the paper and puts it into our hearts.
 
   **II. Why Illumination Is Needed: Four Kinds of Blindness**
 
+  You might wonder why we need the Spirit's help to read the Bible. Most of the Bible is written in simple language. Anyone can read sentences like, *"Love your neighbour as yourself"* or *"Christ died for our sins."*
 
-  You might wonder why we need the Spirit's help to read the Bible. Most of the
-  Bible is written in simple language. Anyone can read sentences like, *"Love
-  your neighbour as yourself"* or *"Christ died for our sins."*
+  The problem is not with our brains—it is with our hearts. Because of sin, humans suffer from four types of spiritual blindness.
 
+  **1. Natural Blindness (Unbelievers)** Every person is born spiritually blind. Romans 3:10–13 tells us that on our own, no one understands or seeks God. In 1 Corinthians 2:14, Paul says that a person without the Spirit cannot accept or understand God's truths; they sound foolish to him. Even being close to Jesus could not fix this. Jesus's own brothers grew up with Him and saw His perfect life every day, yet John 7:5 says they did not believe in Him. Later, when Paul clearly explained the gospel to a Roman ruler named Festus, Festus shouted, *"Paul, you are out of your mind!"* (Acts 26:24). To a naturally blind heart, God's wisdom sounds crazy.
 
-  The problem is not with our brains—it is with our hearts. Because of sin,
-  humans suffer from four types of spiritual blindness.
+  **2. Satanic Blindness (Unbelievers)**  Not only are human hearts dark, but Satan actively tries to keep the lights off. Second Corinthians 4:4 says that *"the god of this world \[Satan\] has blinded the minds of the unbelievers"* so they cannot see the good news about Jesus. Satan tries to snatch away God's Word before it can take root.
 
+  **3. Judicial Blindness (Unbelievers)** When people keep hardening their hearts and saying "no" to God, God sometimes judges them by letting them stay in the darkness they chose. God did this to rebellious people in the Old Testament, giving them *"eyes that would not see and ears that would not hear"* (Romans 11:8). Romans 1:21–28 also warns that when people refuse to honour God, their hearts grow dark and confused.
 
-  **1. Natural Blindness (Unbelievers)** Every person is born spiritually blind.
-  Romans 3:10–13 tells us that on our own, no one understands or seeks God. In 1
-  Corinthians 2:14, Paul says that a person without the Spirit cannot accept or
-  understand God's truths; they sound foolish to him. Even being close to Jesus
-  could not fix this. Jesus's own brothers grew up with Him and saw His perfect
-  life every day, yet John 7:5 says they did not believe in Him. Later, when
-  Paul clearly explained the gospel to a Roman ruler named Festus, Festus
-  shouted, *"Paul, you are out of your mind!"* (Acts 26:24). To a naturally
-  blind heart, God's wisdom sounds crazy.
+  \*\*4. Carnal Blindness (Believers)\*\*When we trust in Jesus, the Holy Spirit removes our natural and Satanic blindness. However, Christians can still get "spiritual fog." When we hold onto unconfessed sin, pride, or worldly habits, our spiritual eyesight gets blurry. Paul told the Christians in Corinth that he could not speak to them as mature believers because their jealousy and fighting were clouding their minds (1 Corinthians 3:1–3). Even Christians need the Spirit's daily help to see clearly.
 
+  **III. The Results and Lessons of Illumination** When the Holy Spirit steps into our darkness and turns on the light, wonderful things happen.                                                                                                                     **What Illumination Does for Us**
 
-  **2. Satanic Blindness (Unbelievers)**  Not only are human hearts dark, but
-  Satan actively tries to keep the lights off. Second Corinthians 4:4 says that
-  *"the god of this world \[Satan\] has blinded the minds of the unbelievers"*
-  so they cannot see the good news about Jesus. Satan tries to snatch away God's
-  Word before it can take root.
+  **True Understanding:** The Bible stops feeling like a dry textbook and becomes the living voice of our Father (1 Corinthians 2:12).
 
+  **Changed Lives:** The Spirit uses the Bible to show us our sin, comfort our fears, and slowly make us more like Jesus (2 Corinthians 3:18).
 
-  **3. Judicial Blindness (Unbelievers)** When people keep hardening their
-  hearts and saying "no" to God, God sometimes judges them by letting them stay
-  in the darkness they chose. God did this to rebellious people in the Old
-  Testament, giving them *"eyes that would not see and ears that would not
-  hear"* (Romans 11:8). Romans 1:21–28 also warns that when people refuse to
-  honour God, their hearts grow dark and confused.
+  **Spiritual Wisdom:** The Spirit helps us recognize God's truth and spot false teachings (1 John 2:20, 27).
 
-
-  \*\*4. Carnal Blindness (Believers)\*\*When we trust in Jesus, the Holy Spirit
-  removes our natural and Satanic blindness. However, Christians can still get
-  "spiritual fog." When we hold onto unconfessed sin, pride, or worldly habits,
-  our spiritual eyesight gets blurry. Paul told the Christians in Corinth that
-  he could not speak to them as mature believers because their jealousy and
-  fighting were clouding their minds (1 Corinthians 3:1–3). Even Christians need
-  the Spirit's daily help to see clearly.
-
-
-  **III. The Results and Lessons of Illumination** When the Holy Spirit steps
-  into our darkness and turns on the light, wonderful things
-  happen.                                                                                                                    
-  **What Illumination Does for Us**
-
-
-  **True Understanding:** The Bible stops feeling like a dry textbook and
-  becomes the living voice of our Father (1 Corinthians 2:12).
-
-
-  **Changed Lives:** The Spirit uses the Bible to show us our sin, comfort our
-  fears, and slowly make us more like Jesus (2 Corinthians 3:18).
-
-
-  **Spiritual Wisdom:** The Spirit helps us recognize God's truth and spot false
-  teachings (1 John 2:20, 27).
-
-
-  **Hope and Peace:** The Spirit opens the eyes of our hearts so we can deeply
-  know the hope God has given us (Ephesians 1:17–18).
-
+  **Hope and Peace:** The Spirit opens the eyes of our hearts so we can deeply know the hope God has given us (Ephesians 1:17–18).
 
   **How We Should Approach the Bible**
 
-
   Because we need illumination, we should read the Bible in four practical ways:
 
+  **Pray before you read:** Pride is the enemy of understanding. Before opening your Bible, pray the words of Psalm 119:18: *"Open my eyes, that I may behold wondrous things out of your law."*
 
-  **Pray before you read:** Pride is the enemy of understanding. Before opening
-  your Bible, pray the words of Psalm 119:18: *"Open my eyes, that I may behold
-  wondrous things out of your law."*
+  **Study carefully:** The Holy Spirit does not reward laziness. He works *through* our careful reading and thinking, not around it. Do the work to understand what the passage means, and trust the Spirit to bring it to life.
 
+  **Obey what you learn:** Jesus said in John 7:17 that people who are willing to do God's will are the ones who truly understand His teaching. God rarely shows new truth to someone who ignores the truth they already know. Confessing sin and obeying God keeps our spiritual vision clear.
 
-  **Study carefully:** The Holy Spirit does not reward laziness. He works
-  *through* our careful reading and thinking, not around it. Do the work to
-  understand what the passage means, and trust the Spirit to bring it to life.
+  **Stick to the written Word:** Because the Bible is finished, the Holy Spirit will never use "illumination" to tell you something that goes against Scripture or adds new rules to it. True illumination always shines light *on* the Bible, never away from i
 
-
-  **Obey what you learn:** Jesus said in John 7:17 that people who are willing
-  to do God's will are the ones who truly understand His teaching. God rarely
-  shows new truth to someone who ignores the truth they already know. Confessing
-  sin and obeying God keeps our spiritual vision clear.
-
-
-  **Stick to the written Word:** Because the Bible is finished, the Holy Spirit
-  will never use "illumination" to tell you something that goes against
-  Scripture or adds new rules to it. True illumination always shines light *on*
-  the Bible, never away from i
-
-
-  ***Revelation** gave us the Word. **Inspiration** kept the Word free from
-  error. Today, **illumination** opens our eyes to receive the Word with joy.*
-  The next time you sit down to read your Bible, remember that you are not
-  reading alone. The same Holy Spirit who guided the Bible writers is right
-  there with you, ready to shine His light into your heart. Open your Bible with
-  a humble mind, a praying heart, and a willingness to obey.
-prayer: >-
+  ***Revelation** gave us the Word. **Inspiration** kept the Word free from error. Today, **illumination** opens our eyes to receive the Word with joy.* The next time you sit down to read your Bible, remember that you are not reading alone. The same Holy Spirit who guided the Bible writers is right there with you, ready to shine His light into your heart. Open your Bible with a humble mind, a praying heart, and a willingness to obey.
+prayer: |-
   Heavenly Father,
-
-  Thank You for giving us Your Word so we can know You. We confess that on our
-  own, our hearts are often blind and slow to understand.
-
-  Remove any pride, sin, or distraction that blocks our spiritual sight. Make
-  Your Holy Spirit to shine Your light into our minds and hearts today. Open our
-  eyes so we can see the wonderful truths in Your Word, and give us humble
-  hearts ready to obey everything You show us.
-
+  Thank You for giving us Your Word so we can know You. We confess that on our own, our hearts are often blind and slow to understand.
+  Remove any pride, sin, or distraction that blocks our spiritual sight. Make Your Holy Spirit to shine Your light into our minds and hearts today. Open our eyes so we can see the wonderful truths in Your Word, and give us humble hearts ready to obey everything You show us.
   We ask this in Jesus’s name, Amen.
 video:
   kind: This message on video
 translations_checked: true
 draft: false
+malayalam:
+  title: 'തുറന്ന കണ്ണുകൾ: ആത്മിക പ്രകാശനം എന്ന ശുശ്രൂഷയെ മനസ്സിലാക്കാം'
+  verse: നിന്റെ ന്യായപ്രമാണത്തിലെ അത്ഭുതങ്ങളെ കാണേണ്ടതിന്നു എന്റെ കണ്ണുകളെ തുറക്കേണമേ.
+  message: |-
+    ഒരു വേദഭാഗം മൂന്നോ നാലോ പ്രാവശ്യം വായിച്ചിട്ടും അതിലെ വാക്കുകൾ ഉള്ളിലേക്കു കടക്കാതെ തെന്നിമാറിപ്പോകുന്നതായി നിങ്ങൾക്ക് എപ്പോഴെങ്കിലും തോന്നിയിട്ടുണ്ടോ? വാക്കുകളും വ്യാകരണവും മനസ്സിലായി; എന്നിട്ടും അർത്ഥം ഭാരമേറിയ ഒരു വാതിലിനു പിന്നിൽ പൂട്ടിവെച്ചിരിക്കുന്നതുപോലെ തോന്നി.
+
+    വേദപുസ്തകം വായിക്കുന്നത് കേവലം ബുദ്ധികൊണ്ടുള്ള ഒരു വ്യായാമമല്ല, അതു ദൈവവുമായുള്ള ആത്മികമായ ഒരു കൂടിക്കാഴ്ചയാണ്; അതുകൊണ്ടാണ് ഇങ്ങനെ സംഭവിക്കുന്നത്. ദൈവവചനം യഥാർത്ഥമായി ഗ്രഹിക്കുവാൻ കൂർമ്മബുദ്ധിയോ നല്ല പഠനഗ്രന്ഥങ്ങളോ മാത്രം പോരാ. പരിശുദ്ധാത്മാവിന്റെ നിരന്തരമായ സഹായം നമുക്ക് ആവശ്യമാണ്. ഈ പ്രവൃത്തിയെ വിശ്വാസികൾ **ആത്മിക പ്രകാശനം** എന്നു വിളിക്കുന്നു.
+
+    ഈ പഠനത്തിൽ പ്രധാനപ്പെട്ട മൂന്നു ചോദ്യങ്ങൾ നമുക്കു ചിന്തിക്കാം:
+
+    എന്താണ് പ്രകാശനം? വെളിപ്പാടിൽനിന്നും ദൈവശ്വാസീയതയിൽനിന്നും അത് എങ്ങനെ വ്യത്യസ്തമായിരിക്കുന്നു?
+
+    പ്രകാശനം നമുക്ക് ഇത്രയധികം ആവശ്യമായിരിക്കുന്നത് എന്തുകൊണ്ട്?
+
+    പരിശുദ്ധാത്മാവ് നമുക്കു പ്രകാശനം നൽകുമ്പോൾ എന്തു സംഭവിക്കുന്നു? നാം അതിനോട് എങ്ങനെ പ്രതികരിക്കണം?
+
+    **I. പ്രകാശനത്തിന്റെ നിർവചനം: വെളിപ്പാട്, ദൈവശ്വാസീയത, പ്രകാശനം**
+
+    പ്രകാശനം എന്തെന്നു മനസ്സിലാക്കുവാൻ, ദൈവം തന്റെ സത്യം നമുക്കു നൽകുന്നത് എങ്ങനെയെന്നു വിശദീകരിക്കുന്ന മൂന്നു വാക്കുകൾ നാം ശ്രദ്ധിക്കണം: **വെളിപ്പാട്**, **ദൈവശ്വാസീയത**, **പ്രകാശനം**. ആദ്യത്തെ രണ്ടു വാക്കുകളിൽനിന്നു മൂന്നാമത്തേതിലേക്കു വരുമ്പോൾ കാലം മാറുന്നതു ശ്രദ്ധിക്കുക.
+
+    **വെളിപ്പാട് (ഭൂതകാലം):** ദൈവം തന്റെ സത്യം വേദപുസ്തക എഴുത്തുകാർക്കു കാണിച്ചുകൊടുത്തത് ഇങ്ങനെയാണ്. ത്രിത്വം, രക്ഷയുടെ മാർഗ്ഗം, ഭാവികാര്യങ്ങൾ എന്നിവയൊന്നും മനുഷ്യർക്കു സ്വയമായി ഊഹിച്ചറിയുവാൻ ഒരിക്കലും കഴിയുമായിരുന്നില്ല. അതുകൊണ്ടു ദൈവം തിരശ്ശീല നീക്കി, താൻ തിരഞ്ഞെടുത്ത എഴുത്തുകാർക്കു തന്റെ രഹസ്യങ്ങൾ വെളിപ്പെടുത്തി.
+
+    **ദൈവശ്വാസീയത (ഭൂതകാലം):** ആ എഴുത്തുകാർ ദൈവത്തിന്റെ സത്യം ഒരു തെറ്റും കൂടാതെ എഴുതി എന്നു ദൈവം ഉറപ്പുവരുത്തിയത് ഇങ്ങനെയാണ്. 2 പത്രൊസ് 1:21 പറയുന്നതുപോലെ, പരിശുദ്ധാത്മാവ് നയിച്ചതനുസരിച്ചു മനുഷ്യർ ദൈവത്തിൽനിന്നു സംസാരിച്ചു. ദൈവം അവരുടെ വ്യക്തിത്വവും ശൈലിയും ഉപയോഗിച്ചു; എങ്കിലും ഓരോ വാക്കും കൃത്യവും വിശ്വാസയോഗ്യവുമായി കാത്തുസൂക്ഷിച്ചു.
+
+    **പ്രകാശനം (വർത്തമാനകാലം):** ദൈവം എഴുതിയതു നമുക്കു ഗ്രഹിക്കുവാൻ കഴിയേണ്ടതിന് *ഇന്ന്* അവിടുന്നു തന്റെ വെളിച്ചം നമ്മുടെ ഹൃദയങ്ങളിൽ പ്രകാശിപ്പിക്കുന്നത് ഇങ്ങനെയാണ്.
+
+    കാലത്തിന്റെ വ്യത്യാസം ശ്രദ്ധിക്കുക: വെളിപ്പാട് **നടന്നുകഴിഞ്ഞു**. ദൈവശ്വാസീയത **നടന്നുകഴിഞ്ഞു**. പ്രകാശനം **ഇന്നും നടക്കുന്നു**.
+
+    ദൈവം വേദപുസ്തകം എഴുതി പൂർത്തിയാക്കിയിരിക്കുന്നു; അവിടുന്നു പുതിയ അദ്ധ്യായങ്ങൾ കൂട്ടിച്ചേർക്കുന്നില്ല. എന്നാൽ അതു ഗ്രഹിക്കുവാൻ നമ്മെ സഹായിക്കേണ്ടതിനു പരിശുദ്ധാത്മാവ് ഇന്നും ദിനംപ്രതി പ്രവർത്തിച്ചുകൊണ്ടിരിക്കുന്നു. **വെളിപ്പാട്** സത്യത്തെ ദൈവത്തിൽനിന്നു മനുഷ്യനിലേക്കു കൊണ്ടുവന്നു. **ദൈവശ്വാസീയത** സത്യത്തെ മനുഷ്യനിൽനിന്നു കടലാസിലേക്കു പകർന്നു. **പ്രകാശനം** സത്യത്തെ കടലാസിൽനിന്ന് എടുത്തു നമ്മുടെ ഹൃദയങ്ങളിൽ സ്ഥാപിക്കുന്നു.
+
+    **II. പ്രകാശനം ആവശ്യമായിരിക്കുന്നത് എന്തുകൊണ്ട്: നാലുതരം അന്ധത**
+
+    വേദപുസ്തകം വായിക്കുവാൻ ആത്മാവിന്റെ സഹായം എന്തിനാണെന്നു നിങ്ങൾ ചിന്തിച്ചേക്കാം. വേദപുസ്തകത്തിന്റെ ഭൂരിഭാഗവും ലളിതമായ ഭാഷയിലാണ് എഴുതിയിരിക്കുന്നത്. *"നിന്റെ അയൽക്കാരനെ നിന്നെപ്പോലെ സ്നേഹിക്കുക"* എന്നോ *"ക്രിസ്തു നമ്മുടെ പാപങ്ങൾക്കുവേണ്ടി മരിച്ചു"* എന്നോ ഉള്ള വാക്യങ്ങൾ ആർക്കും വായിക്കാം.
+
+    പ്രശ്നം നമ്മുടെ ബുദ്ധിക്കല്ല, നമ്മുടെ ഹൃദയത്തിനാണ്. പാപം നിമിത്തം മനുഷ്യർ നാലുതരം ആത്മിക അന്ധതയാൽ കഷ്ടപ്പെടുന്നു.
+
+    **1. സ്വാഭാവികമായ അന്ധത (അവിശ്വാസികൾ)** ഓരോ മനുഷ്യനും ആത്മികമായി അന്ധനായിട്ടാണു ജനിക്കുന്നത്. സ്വന്തനിലയിൽ ആരും ഗ്രഹിക്കുന്നില്ല, ദൈവത്തെ അന്വേഷിക്കുന്നതുമില്ല എന്നു റോമർ 3:10–13 നമ്മോടു പറയുന്നു. ആത്മാവില്ലാത്ത മനുഷ്യനു ദൈവത്തിന്റെ സത്യങ്ങൾ സ്വീകരിക്കുവാനോ ഗ്രഹിക്കുവാനോ കഴിയുകയില്ലെന്നും അവ അവനു ഭോഷത്വമായി തോന്നുമെന്നും 1 കൊരിന്ത്യർ 2:14-ൽ പൗലൊസ് പറയുന്നു. യേശുവിനോട് അടുത്തു ജീവിച്ചതുകൊണ്ടുപോലും ഇതിനു പരിഹാരമായില്ല. യേശുവിന്റെ സ്വന്തം സഹോദരന്മാർ അവിടുത്തോടുകൂടെ വളർന്നു, അവിടുത്തെ തികവുറ്റ ജീവിതം ദിവസവും കണ്ടു; എന്നിട്ടും അവർ അവനിൽ വിശ്വസിച്ചില്ല എന്നു യോഹന്നാൻ 7:5 പറയുന്നു. പിന്നീട്, ഫെസ്തൊസ് എന്ന റോമൻ ഭരണാധികാരിയോടു പൗലൊസ് സുവിശേഷം വ്യക്തമായി വിവരിച്ചപ്പോൾ ഫെസ്തൊസ് ഉറക്കെ പറഞ്ഞു: *"പൗലൊസേ, നിനക്കു ഭ്രാന്തുണ്ടു"* (പ്രവൃത്തികൾ 26:24). സ്വാഭാവികമായി അന്ധമായ ഹൃദയത്തിനു ദൈവത്തിന്റെ ജ്ഞാനം ഭ്രാന്തായി തോന്നുന്നു.
+
+    **2. സാത്താൻ വരുത്തുന്ന അന്ധത (അവിശ്വാസികൾ)**  മനുഷ്യഹൃദയം ഇരുണ്ടതാണെന്നു മാത്രമല്ല, അവിടെ വെളിച്ചം തെളിയാതിരിക്കുവാൻ സാത്താൻ സജീവമായി ശ്രമിക്കുകയും ചെയ്യുന്നു. യേശുവിനെക്കുറിച്ചുള്ള സുവാർത്ത കാണാതിരിക്കേണ്ടതിന് *"ഈ ലോകത്തിന്റെ ദൈവം \[സാത്താൻ\] അവിശ്വാസികളുടെ മനസ്സിനെ അന്ധമാക്കിയിരിക്കുന്നു"* എന്നു 2 കൊരിന്ത്യർ 4:4 പറയുന്നു. ദൈവവചനം വേരൂന്നുന്നതിനു മുമ്പേ അതു തട്ടിയെടുക്കുവാൻ സാത്താൻ ശ്രമിക്കുന്നു.
+
+    **3. ന്യായവിധിയായി വരുന്ന അന്ധത (അവിശ്വാസികൾ)** മനുഷ്യർ തങ്ങളുടെ ഹൃദയം വീണ്ടും വീണ്ടും കഠിനമാക്കി ദൈവത്തോട് "ഇല്ല" എന്നു പറഞ്ഞുകൊണ്ടിരിക്കുമ്പോൾ, അവർ തിരഞ്ഞെടുത്ത ഇരുട്ടിൽത്തന്നെ തുടരുവാൻ അനുവദിച്ചുകൊണ്ടു ദൈവം ചിലപ്പോൾ അവരെ ന്യായംവിധിക്കുന്നു. പഴയനിയമത്തിൽ മത്സരികളായ ജനത്തോടു ദൈവം ഇങ്ങനെ ചെയ്തു; അവർക്കു *"കാണാത്ത കണ്ണും കേൾക്കാത്ത ചെവിയും"* കൊടുത്തു (റോമർ 11:8). മനുഷ്യർ ദൈവത്തെ മഹത്വപ്പെടുത്തുവാൻ വിസമ്മതിക്കുമ്പോൾ അവരുടെ ഹൃദയം ഇരുണ്ടു കലങ്ങിപ്പോകുന്നു എന്നു റോമർ 1:21–28 വാക്യങ്ങളും മുന്നറിയിപ്പു നൽകുന്നു.
+
+    \*\*4. ജഡികമായ അന്ധത (വിശ്വാസികൾ)\*\*നാം യേശുവിൽ വിശ്വസിക്കുമ്പോൾ, നമ്മുടെ സ്വാഭാവികമായ അന്ധതയും സാത്താൻ വരുത്തിയ അന്ധതയും പരിശുദ്ധാത്മാവ് നീക്കിക്കളയുന്നു. എങ്കിലും ക്രിസ്ത്യാനികൾക്കും "ആത്മികമായ മൂടൽമഞ്ഞ്" ഉണ്ടാകാം. ഏറ്റുപറയാത്ത പാപമോ നിഗളമോ ലോകപ്രകാരമുള്ള ശീലങ്ങളോ നാം മുറുകെപ്പിടിക്കുമ്പോൾ നമ്മുടെ ആത്മിക കാഴ്ച മങ്ങിപ്പോകുന്നു. കൊരിന്തിലെ ക്രിസ്ത്യാനികളോടു പക്വതയുള്ള വിശ്വാസികളോടെന്നപോലെ സംസാരിക്കുവാൻ തനിക്കു കഴിഞ്ഞില്ല എന്നു പൗലൊസ് പറഞ്ഞു; കാരണം, അവരുടെ അസൂയയും കലഹവും അവരുടെ മനസ്സിനെ മൂടിയിരുന്നു (1 കൊരിന്ത്യർ 3:1–3). വ്യക്തമായി കാണുവാൻ ക്രിസ്ത്യാനികൾക്കുപോലും ആത്മാവിന്റെ അനുദിന സഹായം ആവശ്യമാണ്.
+
+    **III. പ്രകാശനത്തിന്റെ ഫലങ്ങളും പാഠങ്ങളും** പരിശുദ്ധാത്മാവ് നമ്മുടെ ഇരുട്ടിലേക്കു കടന്നുവന്നു വെളിച്ചം തെളിയിക്കുമ്പോൾ അത്ഭുതകരമായ കാര്യങ്ങൾ സംഭവിക്കുന്നു.                                                                                                                     **പ്രകാശനം നമുക്കുവേണ്ടി ചെയ്യുന്നത്**
+
+    **യഥാർത്ഥ ഗ്രാഹ്യം:** വേദപുസ്തകം വിരസമായ ഒരു പാഠപുസ്തകമായി തോന്നാതെ, നമ്മുടെ പിതാവിന്റെ ജീവനുള്ള ശബ്ദമായിത്തീരുന്നു (1 കൊരിന്ത്യർ 2:12).
+
+    **രൂപാന്തരപ്പെട്ട ജീവിതം:** ആത്മാവ് വേദപുസ്തകത്തിലൂടെ നമ്മുടെ പാപം നമുക്കു കാണിച്ചുതരുന്നു, നമ്മുടെ ഭയങ്ങളിൽ ആശ്വസിപ്പിക്കുന്നു, ക്രമേണ നമ്മെ കൂടുതൽ യേശുവിനെപ്പോലെ ആക്കിത്തീർക്കുന്നു (2 കൊരിന്ത്യർ 3:18).
+
+    **ആത്മിക ജ്ഞാനം:** ദൈവത്തിന്റെ സത്യം തിരിച്ചറിയുവാനും ദുരുപദേശങ്ങൾ കണ്ടെത്തുവാനും ആത്മാവ് നമ്മെ സഹായിക്കുന്നു (1 യോഹന്നാൻ 2:20, 27).
+
+    **പ്രത്യാശയും സമാധാനവും:** ദൈവം നമുക്കു നൽകിയിരിക്കുന്ന പ്രത്യാശ ആഴമായി അറിയേണ്ടതിന് ആത്മാവ് നമ്മുടെ ഹൃദയത്തിന്റെ കണ്ണുകൾ തുറക്കുന്നു (എഫെസ്യർ 1:17–18).
+
+    **നാം വേദപുസ്തകത്തെ സമീപിക്കേണ്ടത് എങ്ങനെ**
+
+    നമുക്കു പ്രകാശനം ആവശ്യമായിരിക്കുന്നതിനാൽ, പ്രായോഗികമായ നാലു വിധങ്ങളിൽ നാം വേദപുസ്തകം വായിക്കണം:
+
+    **വായിക്കുന്നതിനു മുമ്പു പ്രാർത്ഥിക്കുക:** നിഗളം ഗ്രാഹ്യത്തിന്റെ ശത്രുവാണ്. വേദപുസ്തകം തുറക്കുന്നതിനു മുമ്പു സങ്കീർത്തനങ്ങൾ 119:18-ലെ വാക്കുകൾ പ്രാർത്ഥിക്കുക: *"നിന്റെ ന്യായപ്രമാണത്തിലെ അത്ഭുതങ്ങളെ കാണേണ്ടതിന്നു എന്റെ കണ്ണുകളെ തുറക്കേണമേ."*
+
+    **ശ്രദ്ധയോടെ പഠിക്കുക:** പരിശുദ്ധാത്മാവ് അലസതയ്ക്കു പ്രതിഫലം നൽകുന്നില്ല. നമ്മുടെ ശ്രദ്ധയോടെയുള്ള വായനയെയും ചിന്തയെയും ഒഴിവാക്കിക്കൊണ്ടല്ല, അവയി*ലൂടെയാണ്* അവിടുന്നു പ്രവർത്തിക്കുന്നത്. വേദഭാഗത്തിന്റെ അർത്ഥം മനസ്സിലാക്കുവാൻ പരിശ്രമിക്കുക; ആത്മാവ് അതിനെ ജീവനുള്ളതാക്കുമെന്നു വിശ്വസിക്കുക.
+
+    **പഠിക്കുന്നത് അനുസരിക്കുക:** ദൈവേഷ്ടം ചെയ്യുവാൻ മനസ്സുള്ളവരാണു തന്റെ ഉപദേശം യഥാർത്ഥമായി ഗ്രഹിക്കുന്നത് എന്നു യോഹന്നാൻ 7:17-ൽ യേശു പറഞ്ഞു. അറിഞ്ഞിരിക്കുന്ന സത്യം അവഗണിക്കുന്ന ഒരാൾക്കു ദൈവം പുതിയ സത്യം കാണിച്ചുകൊടുക്കുന്നതു വിരളമാണ്. പാപം ഏറ്റുപറയുന്നതും ദൈവത്തെ അനുസരിക്കുന്നതും നമ്മുടെ ആത്മിക കാഴ്ചയെ തെളിമയുള്ളതായി സൂക്ഷിക്കുന്നു.
+
+    **എഴുതപ്പെട്ട വചനത്തിൽ ഉറച്ചുനിൽക്കുക:** വേദപുസ്തകം പൂർത്തിയായിരിക്കുന്നതിനാൽ, തിരുവെഴുത്തിനു വിരുദ്ധമായതോ അതിനോടു പുതിയ നിയമങ്ങൾ കൂട്ടിച്ചേർക്കുന്നതോ ആയ ഒന്നും നിങ്ങളോടു പറയുവാൻ പരിശുദ്ധാത്മാവ് ഒരിക്കലും "പ്രകാശനം" ഉപയോഗിക്കുകയില്ല. യഥാർത്ഥ പ്രകാശനം എപ്പോഴും വേദപുസ്തകത്തി*ന്മേൽ* വെളിച്ചം വീശുന്നു; ഒരിക്കലും അതിൽനിന്ന് അകറ്റുന്നില്ല.
+
+    ***വെളിപ്പാട്** നമുക്കു വചനം നൽകി. **ദൈവശ്വാസീയത** വചനത്തെ തെറ്റില്ലാതെ കാത്തു. ഇന്നു **പ്രകാശനം** വചനം സന്തോഷത്തോടെ സ്വീകരിക്കുവാൻ നമ്മുടെ കണ്ണുകൾ തുറക്കുന്നു.* ഇനി വേദപുസ്തകം വായിക്കുവാൻ ഇരിക്കുമ്പോൾ, നിങ്ങൾ തനിച്ചല്ല വായിക്കുന്നത് എന്ന് ഓർക്കുക. വേദപുസ്തക എഴുത്തുകാരെ നയിച്ച അതേ പരിശുദ്ധാത്മാവ്, നിങ്ങളുടെ ഹൃദയത്തിൽ തന്റെ വെളിച്ചം പ്രകാശിപ്പിക്കുവാൻ ഒരുക്കമുള്ളവനായി നിങ്ങളോടുകൂടെത്തന്നെയുണ്ട്. താഴ്മയുള്ള മനസ്സോടും പ്രാർത്ഥനയുള്ള ഹൃദയത്തോടും അനുസരിക്കുവാനുള്ള സന്നദ്ധതയോടുംകൂടെ നിങ്ങളുടെ വേദപുസ്തകം തുറക്കുക.
+  prayer: |-
+    സ്വർഗ്ഗസ്ഥനായ പിതാവേ,
+    അങ്ങയെ അറിയേണ്ടതിന് അങ്ങയുടെ വചനം ഞങ്ങൾക്കു നൽകിയതിനായി സ്തോത്രം. സ്വന്തനിലയിൽ ഞങ്ങളുടെ ഹൃദയങ്ങൾ പലപ്പോഴും അന്ധവും ഗ്രഹിക്കുവാൻ മന്ദതയുള്ളതുമാണെന്നു ഞങ്ങൾ ഏറ്റുപറയുന്നു.
+    ഞങ്ങളുടെ ആത്മിക കാഴ്ചയെ തടയുന്ന എല്ലാ നിഗളവും പാപവും ശ്രദ്ധ പതറിക്കുന്ന കാര്യങ്ങളും നീക്കിക്കളയേണമേ. അങ്ങയുടെ പരിശുദ്ധാത്മാവ് ഇന്നു ഞങ്ങളുടെ മനസ്സിലും ഹൃദയത്തിലും അങ്ങയുടെ വെളിച്ചം പ്രകാശിപ്പിക്കുവാൻ ഇടയാക്കേണമേ. അങ്ങയുടെ വചനത്തിലെ അത്ഭുതകരമായ സത്യങ്ങൾ കാണേണ്ടതിനു ഞങ്ങളുടെ കണ്ണുകൾ തുറക്കേണമേ; അങ്ങ് കാണിച്ചുതരുന്നതെല്ലാം അനുസരിക്കുവാൻ ഒരുക്കമുള്ള താഴ്മയുള്ള ഹൃദയം ഞങ്ങൾക്കു നൽകേണമേ.
+    യേശുവിന്റെ നാമത്തിൽ ഞങ്ങൾ അപേക്ഷിക്കുന്നു, ആമേൻ.
+  reference: സങ്കീർത്തനങ്ങൾ 119:18 · സത്യവേദപുസ്തകം
+hindi:
+  title: 'खुली हुई आँखें: आत्मिक ज्योति देने की पवित्र आत्मा की सेवकाई को समझना'
+  verse: मेरी आँखें खोल दे, कि मैं तेरी व्यवस्था की अद्भुत बातें देख सकूँ।
+  message: |-
+    क्या आपके साथ कभी ऐसा हुआ है कि आपने बाइबल का कोई भाग तीन-चार बार पढ़ा, फिर भी लगा कि शब्द मन को छुए बिना ही लौट गए? शब्द भी समझ में आए और व्याकरण भी, फिर भी लगा मानो उनका अर्थ किसी भारी दरवाज़े के पीछे बंद है।
+
+    ऐसा इसलिए होता है क्योंकि बाइबल पढ़ना केवल दिमाग़ी कसरत नहीं है—यह परमेश्वर के साथ एक आत्मिक भेंट है। परमेश्वर के वचन को सचमुच समझने के लिए हमें तेज़ दिमाग़ या अच्छी अध्ययन-पुस्तकों से बढ़कर कुछ चाहिए। हमें पवित्र आत्मा की निरंतर सहायता चाहिए। विश्वासी इस कार्य को **आत्मिक ज्योति** कहते हैं।
+
+    इस अध्ययन में हम तीन महत्वपूर्ण प्रश्नों पर विचार करेंगे:
+
+    आत्मिक ज्योति क्या है, और यह प्रकाशन और प्रेरणा से किस प्रकार भिन्न है?
+
+    हमें आत्मिक ज्योति की इतनी अधिक आवश्यकता क्यों है?
+
+    जब पवित्र आत्मा हमें आत्मिक ज्योति देता है तो क्या होता है, और हमारा प्रत्युत्तर कैसा होना चाहिए?
+
+    **I. आत्मिक ज्योति की परिभाषा: प्रकाशन, प्रेरणा और आत्मिक ज्योति**
+
+    आत्मिक ज्योति को समझने के लिए हमें उन तीन शब्दों को देखना होगा जो बताते हैं कि परमेश्वर अपना सत्य हमें कैसे देता है: **प्रकाशन**, **प्रेरणा** और **आत्मिक ज्योति**। ध्यान दीजिए कि पहले दो शब्दों से तीसरे शब्द तक आते-आते समय कैसे बदल जाता है।
+
+    **प्रकाशन (भूतकाल):** इसके द्वारा परमेश्वर ने बाइबल के लेखकों पर अपना सत्य प्रगट किया। त्रिएकता, उद्धार का मार्ग या भविष्य जैसी बातों को मनुष्य अपने आप कभी नहीं जान सकता था। इसलिए परमेश्वर ने परदा हटाया और अपने भेद चुने हुए लेखकों को बताए।
+
+    **प्रेरणा (भूतकाल):** इसके द्वारा परमेश्वर ने यह निश्चित किया कि वे लेखक उसके सत्य को बिना किसी भूल के लिखें। जैसा 2 पतरस 1:21 बताता है, पवित्र आत्मा की अगुवाई में मनुष्य परमेश्वर की ओर से बोले। परमेश्वर ने उनके अपने व्यक्तित्व और शैली का उपयोग किया, फिर भी हर एक शब्द को सही और विश्वासयोग्य बनाए रखा।
+
+    **आत्मिक ज्योति (वर्तमान):** इसके द्वारा परमेश्वर *आज* हमारे हृदयों में अपनी ज्योति चमकाता है, ताकि हम उसके लिखे हुए वचन को समझ सकें।
+
+    समय के अंतर पर ध्यान दीजिए: प्रकाशन **था**। प्रेरणा **थी**। आत्मिक ज्योति **है**।
+
+    परमेश्वर बाइबल को पूरा लिखवा चुका है; वह उसमें नए अध्याय नहीं जोड़ रहा। परन्तु उसे समझने में हमारी सहायता करने के लिए पवित्र आत्मा आज भी प्रतिदिन कार्य कर रहा है। **प्रकाशन** सत्य को परमेश्वर से मनुष्य तक लाया। **प्रेरणा** ने सत्य को मनुष्य से काग़ज़ पर उतारा। **आत्मिक ज्योति** सत्य को काग़ज़ से लेकर हमारे हृदयों में बसाती है।
+
+    **II. आत्मिक ज्योति क्यों आवश्यक है: चार प्रकार का अंधापन**
+
+    शायद आप सोचें कि बाइबल पढ़ने के लिए हमें पवित्र आत्मा की सहायता क्यों चाहिए। बाइबल का अधिकांश भाग सरल भाषा में लिखा है। *“अपने पड़ोसी से अपने समान प्रेम रख”* या *“मसीह हमारे पापों के लिये मरा”* जैसे वाक्य तो कोई भी पढ़ सकता है।
+
+    समस्या हमारे दिमाग़ में नहीं—हमारे हृदय में है। पाप के कारण मनुष्य चार प्रकार के आत्मिक अंधेपन से पीड़ित है।
+
+    **1. स्वाभाविक अंधापन (अविश्वासी)** हर व्यक्ति आत्मिक रूप से अंधा जन्म लेता है। रोमियों 3:10–13 हमें बताता है कि अपने आप कोई भी न तो परमेश्वर को समझता है और न उसे खोजता है। 1 कुरिन्थियों 2:14 में पौलुस कहता है कि जिस मनुष्य में पवित्र आत्मा नहीं, वह परमेश्वर की सच्चाइयों को न तो ग्रहण कर सकता है और न समझ सकता है; वे उसे मूर्खता की बातें लगती हैं। यीशु के निकट रहने से भी यह अंधापन दूर नहीं हो सका। यीशु के अपने भाई उसके साथ पले-बढ़े और प्रतिदिन उसके सिद्ध जीवन को देखते रहे, फिर भी यूहन्ना 7:5 कहता है कि वे उस पर विश्वास नहीं करते थे। बाद में, जब पौलुस ने फेस्तुस नामक रोमी शासक को सुसमाचार स्पष्ट रूप से समझाया, तो फेस्तुस ने ऊँचे शब्द से कहा, *“हे पौलुस, तू पागल है।”* (प्रेरितों के काम 26:24)। स्वभाव से अंधे हृदय को परमेश्वर का ज्ञान पागलपन लगता है।
+
+    **2. शैतान की ओर से अंधापन (अविश्वासी)**  मनुष्य का हृदय तो अंधकारमय है ही, इसके साथ शैतान भी पूरा प्रयत्न करता है कि ज्योति बुझी रहे। 2 कुरिन्थियों 4:4 कहता है कि *“इस संसार के ईश्वर \[शैतान\] ने अविश्वासियों की बुद्धि को अंधा कर दिया है”*, ताकि वे यीशु के सुसमाचार को न देख सकें। शैतान परमेश्वर के वचन को जड़ पकड़ने से पहले ही छीन लेने का प्रयास करता है।
+
+    **3. न्याय के रूप में अंधापन (अविश्वासी)** जब लोग अपने हृदय को कठोर करते जाते हैं और परमेश्वर को “नहीं” कहते रहते हैं, तब कभी-कभी परमेश्वर उनका न्याय इस प्रकार करता है कि उन्हें उसी अंधकार में रहने देता है जिसे उन्होंने चुना है। पुराने नियम में परमेश्वर ने विद्रोही लोगों के साथ ऐसा ही किया और उन्हें *“ऐसी आँखें दी जो न देखें और ऐसे कान जो न सुनें”* (रोमियों 11:8)। रोमियों 1:21–28 भी चेतावनी देता है कि जब लोग परमेश्वर का आदर करने से इनकार करते हैं, तो उनके हृदय अंधकार और उलझन से भर जाते हैं।
+
+    \*\*4. शारीरिक अंधापन (विश्वासी)\*\*जब हम यीशु पर भरोसा करते हैं, तो पवित्र आत्मा हमारे स्वाभाविक अंधेपन और शैतान की ओर से आए अंधेपन को दूर कर देता है। फिर भी मसीहियों पर “आत्मिक कोहरा” छा सकता है। जब हम उन पापों को जिन्हें हमने मान नहीं लिया, घमंड को या सांसारिक आदतों को पकड़े रहते हैं, तो हमारी आत्मिक दृष्टि धुंधली हो जाती है। पौलुस ने कुरिन्थुस के मसीहियों से कहा कि वह उनसे परिपक्व विश्वासियों की तरह बातें न कर सका, क्योंकि उनकी ईर्ष्या और झगड़े उनकी समझ को धुंधला कर रहे थे (1 कुरिन्थियों 3:1–3)। स्पष्ट देखने के लिए मसीहियों को भी प्रतिदिन पवित्र आत्मा की सहायता चाहिए।
+
+    **III. आत्मिक ज्योति के परिणाम और शिक्षाएँ** जब पवित्र आत्मा हमारे अंधकार में आकर ज्योति जलाता है, तो अद्भुत बातें होती हैं।                                                                                                                     **आत्मिक ज्योति हमारे लिए क्या करती है**
+
+    **सच्ची समझ:** बाइबल फिर कोई नीरस पाठ्यपुस्तक नहीं लगती, बल्कि हमारे पिता की जीवित वाणी बन जाती है (1 कुरिन्थियों 2:12)।
+
+    **बदला हुआ जीवन:** पवित्र आत्मा बाइबल के द्वारा हमें हमारा पाप दिखाता है, हमारे भय में हमें शांति देता है, और धीरे-धीरे हमें यीशु के समान बनाता जाता है (2 कुरिन्थियों 3:18)।
+
+    **आत्मिक बुद्धि:** पवित्र आत्मा परमेश्वर के सत्य को पहचानने और झूठी शिक्षाओं को परखने में हमारी सहायता करता है (1 यूहन्ना 2:20, 27)।
+
+    **आशा और शांति:** पवित्र आत्मा हमारे मन की आँखें खोलता है, ताकि हम उस आशा को गहराई से जान सकें जो परमेश्वर ने हमें दी है (इफिसियों 1:17–18)।
+
+    **हमें बाइबल के पास कैसे आना चाहिए**
+
+    हमें आत्मिक ज्योति की आवश्यकता है, इसलिए हमें बाइबल को इन चार व्यावहारिक तरीकों से पढ़ना चाहिए:
+
+    **पढ़ने से पहले प्रार्थना कीजिए:** घमंड समझ का शत्रु है। अपनी बाइबल खोलने से पहले भजन संहिता 119:18 के शब्दों में प्रार्थना कीजिए: *“मेरी आँखें खोल दे, कि मैं तेरी व्यवस्था की अद्भुत बातें देख सकूँ।”*
+
+    **ध्यान से अध्ययन कीजिए:** पवित्र आत्मा आलस्य का प्रतिफल नहीं देता। वह हमारे ध्यानपूर्वक पढ़ने और विचार करने के *द्वारा* कार्य करता है, उसे किनारे करके नहीं। उस भाग का अर्थ समझने के लिए परिश्रम कीजिए, और भरोसा रखिए कि पवित्र आत्मा उसे आपके लिए जीवंत कर देगा।
+
+    **जो सीखें, उसका पालन कीजिए:** यूहन्ना 7:17 में यीशु ने कहा कि जो लोग परमेश्वर की इच्छा पर चलने को तैयार हैं, वही उसकी शिक्षा को सचमुच समझते हैं। जो व्यक्ति पहले से जाने हुए सत्य की उपेक्षा करता है, उसे परमेश्वर विरले ही नया सत्य दिखाता है। पाप को मान लेना और परमेश्वर की आज्ञा मानना हमारी आत्मिक दृष्टि को स्पष्ट रखता है।
+
+    **लिखित वचन पर स्थिर रहिए:** बाइबल पूरी हो चुकी है, इसलिए पवित्र आत्मा “आत्मिक ज्योति” के द्वारा आपको कभी ऐसी बात नहीं बताएगा जो पवित्रशास्त्र के विरुद्ध हो या उसमें नए नियम जोड़े। सच्ची आत्मिक ज्योति सदा बाइबल *पर* प्रकाश डालती है, कभी उससे दूर नहीं ले जाती।
+
+    ***प्रकाशन** ने हमें वचन दिया। **प्रेरणा** ने वचन को त्रुटि से मुक्त रखा। आज **आत्मिक ज्योति** हमारी आँखें खोलती है कि हम वचन को आनंद से ग्रहण करें।* अगली बार जब आप बाइबल पढ़ने बैठें, तो स्मरण रखिए कि आप अकेले नहीं पढ़ रहे हैं। वही पवित्र आत्मा जिसने बाइबल के लेखकों की अगुवाई की, आपके साथ है और आपके हृदय में अपनी ज्योति चमकाने को तैयार है। नम्र मन, प्रार्थना से भरे हृदय और आज्ञा मानने की इच्छा के साथ अपनी बाइबल खोलिए।
+  prayer: |-
+    हे स्वर्गीय पिता,
+    हम तेरा धन्यवाद करते हैं कि तूने हमें अपना वचन दिया, ताकि हम तुझे जान सकें। हम मान लेते हैं कि अपने आप में हमारे हृदय अक्सर अंधे और समझने में धीमे होते हैं।
+    हर उस घमंड, पाप और ध्यान भटकाने वाली बात को दूर कर जो हमारी आत्मिक दृष्टि को रोकती है। ऐसा कर कि तेरा पवित्र आत्मा आज हमारे मन और हृदय में तेरी ज्योति चमकाए। हमारी आँखें खोल दे कि हम तेरे वचन की अद्भुत सच्चाइयों को देख सकें, और हमें ऐसा नम्र हृदय दे जो तेरी दिखाई हुई हर बात को मानने के लिए तैयार रहे।
+    हम यह यीशु के नाम से माँगते हैं, आमीन।
+  reference: भजन संहिता 119:18 · IRV हिंदी
 ---
