@@ -151,5 +151,6 @@ hindi:
 
     संस्थापक एवं अध्यक्ष, साल्ट एंड लाइट पावर मिनिस्ट्रीज़ (Salt &amp; Light
     Power Ministries), केरल, भारत
+translations_checked: true
 draft: false
 ---

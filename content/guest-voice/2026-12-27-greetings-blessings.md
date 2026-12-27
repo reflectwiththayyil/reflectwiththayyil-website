@@ -168,5 +168,6 @@ hindi:
     *\[हस्ताक्षर\]*  
 
     **राइट रेव. डॉ. आइजैक मार फिलोक्सिनोस एपिस्कोपा**
+translations_checked: true
 draft: false
 ---
