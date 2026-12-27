@@ -130,7 +130,7 @@ prayer: >-
   "Lord, thank You for being my anchor when life feels uncertain. Remind me
   today that my purpose is found in You, shape my attitude to look more like
   Yours, keep my eyes fixed on the goal ahead, and give me Your strength for
-  whatever comes my way. Amen."
+  whatever comes my way. Amen." 
 video:
   kind: This message on video
 translations_checked: false
