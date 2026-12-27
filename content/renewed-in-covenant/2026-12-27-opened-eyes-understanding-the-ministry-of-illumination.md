@@ -184,6 +184,6 @@ prayer: >-
   We ask this in Jesus’s name, Amen.
 video:
   kind: This message on video
-translations_checked: false
+translations_checked: true
 draft: false
 ---
