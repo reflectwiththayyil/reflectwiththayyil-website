@@ -7,8 +7,11 @@ verse: >2-
   2.  "Anyone who chooses to do the will of God will find out whether my
   teaching comes from God or whether I speak on my own"
 reference: " Psalm 119:18,  John 7:17"
-message: >2-
-                  Have you ever read a Bible passage three or four times and felt like the words just bounced off the page? You understood the words and the grammar, yet the meaning felt locked behind a heavy door.
+message: >-
+  Have you ever read a Bible passage three or four times and felt like the words
+  just bounced off the page? You understood the words and the grammar, yet the
+  meaning felt locked behind a heavy door.
+
 
   This happens because reading the Bible is not just a mental workout—it is a
   spiritual meeting with God. To truly understand God’s Word, we need more than
@@ -102,7 +105,7 @@ message: >2-
   honour God, their hearts grow dark and confused.
 
 
-  **4. Carnal Blindness (Believers)**When we trust in Jesus, the Holy Spirit
+  \*\*4. Carnal Blindness (Believers)\*\*When we trust in Jesus, the Holy Spirit
   removes our natural and Satanic blindness. However, Christians can still get
   "spiritual fog." When we hold onto unconfessed sin, pride, or worldly habits,
   our spiritual eyesight gets blurry. Paul told the Christians in Corinth that
