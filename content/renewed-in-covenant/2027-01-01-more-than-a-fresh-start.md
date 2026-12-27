@@ -1,58 +1,70 @@
 ---
-title: "More Than a Fresh Start: Living in the New Covenant"
+title: 'More Than a Fresh Start: Living in the New Covenant'
 date: 2027-01-01
 author: Mathew K Thayyil
-verse: >-
-  I will give you a new heart and put a new spirit in you; I will remove from
-  you your heart of stone and give you a heart of flesh.
+verse: I will give you a new heart and put a new spirit in you; I will remove from you your heart of stone and give you a heart of flesh.
 reference: Ezekiel 36:26 · NIV
-message: >-
-  Every new year or Monday morning, we tell ourselves we just need a fresh
-  start. We make resolutions, try to break old habits, and promise to do better
-  next time. Yet before long, we often find ourselves right back where we
-  started, frustrated by our own limitations.
+message: |-
+  Every new year or Monday morning, we tell ourselves we just need a fresh start. We make resolutions, try to break old habits, and promise to do better next time. Yet before long, we often find ourselves right back where we started, frustrated by our own limitations.
 
+  The gospel offers something infinitely greater than a temporary fresh start, it offers a New Covenant.
 
-  The gospel offers something infinitely greater than a temporary fresh start,
-  it offers a New Covenant.
+  In the Bible, a covenant is far deeper than a casual agreement or a self improvement plan. It is a sacred, unbreakable bond initiated and upheld by God Himself. Under the old way of trying to earn righteousness through sheer willpower, human hearts remained trapped by sin and failure. So God promised a radical transformation: instead of simply handing us new rules to follow, He would give us a brand-new heart through Jesus Christ.
 
+  Being renewed in covenant means your standing with God no longer depends on your flawless performance. It rests entirely on Christ’s finished work on the cross. That truth changes everything about how we walk with Him daily:
 
-  In the Bible, a covenant is far deeper than a casual agreement or a self
-  improvement plan. It is a sacred, unbreakable bond initiated and upheld by God
-  Himself. Under the old way of trying to earn righteousness through sheer
-  willpower, human hearts remained trapped by sin and failure. So God promised a
-  radical transformation: instead of simply handing us new rules to follow, He
-  would give us a brand-new heart through Jesus Christ.
+  *Grace replaces guilt* **:** When you stumble, you don’t have to hide from God, you can run to Him in confidence because His covenant love holds you secure.
 
+  *Transformation comes from within* **:** True spiritual growth isn’t forced from the outside in; it flows naturally from the Holy Spirit living inside you.
 
-  Being renewed in covenant means your standing with God no longer depends on
-  your flawless performance. It rests entirely on Christ’s finished work on the
-  cross. That truth changes everything about how we walk with Him daily:
+  *Your identity is settled* **:** You are no longer defined by past mistakes, but by your permanent adoption as a child of God.
 
-
-  *Grace replaces guilt* **:** When you stumble, you don’t have to hide from
-  God, you can run to Him in confidence because His covenant love holds you
-  secure.
-
-
-  *Transformation comes from within* **:** True spiritual growth isn’t forced
-  from the outside in; it flows naturally from the Holy Spirit living inside
-  you.
-
-
-  *Your identity is settled* **:** You are no longer defined by past mistakes,
-  but by your permanent adoption as a child of God.
-
-
-  You do not have to carry the exhausting weight of trying to fix yourself
-  today. Rest in the grace Jesus has already secured, walk in the freedom of a
-  renewed heart, and let His life shine through yours.
-prayer: >-
-  Lord Jesus, thank You for sealing a New Covenant with Your own grace and love.
-  Thank You that my hope rests on Your faithfulness rather than my own strength.
-  Renew my mind today, remind me of who I am in You, and help me walk in the joy
-  of Your Spirit. Amen.
+  You do not have to carry the exhausting weight of trying to fix yourself today. Rest in the grace Jesus has already secured, walk in the freedom of a renewed heart, and let His life shine through yours.
+prayer: Lord Jesus, thank You for sealing a New Covenant with Your own grace and love. Thank You that my hope rests on Your faithfulness rather than my own strength. Renew my mind today, remind me of who I am in You, and help me walk in the joy of Your Spirit. Amen.
 video:
   kind: This message on video
 draft: false
+malayalam:
+  title: 'ഒരു പുതിയ തുടക്കത്തിലും അധികം: പുതിയനിയമത്തിൽ ജീവിക്കുക'
+  verse: ഞാൻ നിങ്ങൾക്കു പുതിയോരു ഹൃദയം തരും; പുതിയോരു ആത്മാവിനെ ഞാൻ നിങ്ങളുടെ ഉള്ളിൽ ആക്കും; കല്ലായുള്ള ഹൃദയം ഞാൻ നിങ്ങളുടെ ജഡത്തിൽനിന്നു നീക്കി മാംസമായുള്ള ഹൃദയം നിങ്ങൾക്കു തരും.
+  message: |-
+    ഓരോ പുതുവർഷത്തിലും, അല്ലെങ്കിൽ ഓരോ തിങ്കളാഴ്ച രാവിലെയും, നമുക്കു വേണ്ടത് ഒരു പുതിയ തുടക്കം മാത്രമാണെന്ന് നാം നമ്മോടുതന്നെ പറയാറുണ്ട്. നാം തീരുമാനങ്ങൾ എടുക്കുന്നു, പഴയ ശീലങ്ങൾ ഉപേക്ഷിക്കാൻ ശ്രമിക്കുന്നു, അടുത്ത തവണ കൂടുതൽ നന്നായി ചെയ്യാമെന്ന് വാക്കു കൊടുക്കുന്നു. എന്നാൽ അധികം വൈകാതെ, സ്വന്തം പരിമിതികളിൽ മനസ്സു മടുത്ത്, തുടങ്ങിയ ഇടത്തുതന്നെ നാം പലപ്പോഴും തിരിച്ചെത്തുന്നു.
+
+    താൽക്കാലികമായ ഒരു പുതിയ തുടക്കത്തെക്കാൾ അളവറ്റവിധം ശ്രേഷ്ഠമായ ഒന്നാണ് സുവിശേഷം നൽകുന്നത്; അത് ഒരു പുതിയനിയമം നൽകുന്നു.
+
+    വേദപുസ്തകത്തിൽ ഉടമ്പടി എന്നത് വെറുമൊരു സാധാരണ കരാറിനെക്കാളും സ്വയം മെച്ചപ്പെടാനുള്ള പദ്ധതിയെക്കാളും എത്രയോ ആഴമുള്ളതാണ്. ദൈവം തന്നെ തുടങ്ങിവെച്ച് ദൈവം തന്നെ നിലനിർത്തുന്ന, പവിത്രവും അഭേദ്യവുമായ ഒരു ബന്ധമാണത്. സ്വന്തം മനശ്ശക്തികൊണ്ടു മാത്രം നീതി നേടാൻ ശ്രമിച്ച പഴയ വഴിയിൽ, മനുഷ്യഹൃദയങ്ങൾ പാപത്തിലും പരാജയത്തിലും കുടുങ്ങിക്കിടന്നു. അതുകൊണ്ട് ദൈവം സമൂലമായ ഒരു രൂപാന്തരം വാഗ്ദാനം ചെയ്തു: അനുസരിക്കാൻ പുതിയ നിയമങ്ങൾ നമ്മുടെ കൈയിൽ തരുന്നതിനു പകരം, യേശുക്രിസ്തുവിലൂടെ അവിടുന്ന് നമുക്ക് തികച്ചും പുതിയൊരു ഹൃദയം നൽകും.
+
+    ഉടമ്പടിയിൽ പുതുക്കപ്പെടുക എന്നാൽ, ദൈവമുമ്പാകെയുള്ള നിങ്ങളുടെ നില ഇനി നിങ്ങളുടെ കുറവറ്റ പ്രവൃത്തികളെ ആശ്രയിച്ചല്ല എന്നാണ് അർത്ഥം. അത് പൂർണ്ണമായും ക്രൂശിൽ ക്രിസ്തു പൂർത്തീകരിച്ച പ്രവൃത്തിയിൽ അധിഷ്ഠിതമാണ്. ദിനംതോറും നാം അവിടുത്തോടുകൂടെ നടക്കുന്ന വിധത്തെ ആ സത്യം അടിമുടി മാറ്റുന്നു:
+
+    *കുറ്റബോധത്തിനു പകരം കൃപ* **:** നിങ്ങൾ ഇടറുമ്പോൾ ദൈവത്തിൽനിന്ന് ഒളിക്കേണ്ടതില്ല; അവിടുത്തെ ഉടമ്പടിയുടെ സ്നേഹം നിങ്ങളെ ഭദ്രമായി കാക്കുന്നതിനാൽ ധൈര്യത്തോടെ അവിടുത്തെ അടുക്കലേക്ക് ഓടിച്ചെല്ലാം.
+
+    *രൂപാന്തരം ഉള്ളിൽനിന്നു വരുന്നു* **:** യഥാർത്ഥ ആത്മിക വളർച്ച പുറത്തുനിന്ന് ഉള്ളിലേക്ക് അടിച്ചേൽപ്പിക്കുന്നതല്ല; നിങ്ങളുടെ ഉള്ളിൽ വസിക്കുന്ന പരിശുദ്ധാത്മാവിൽനിന്ന് അത് സ്വാഭാവികമായി ഒഴുകിവരുന്നു.
+
+    *നിങ്ങൾ ആരെന്നത് ഉറപ്പിക്കപ്പെട്ടിരിക്കുന്നു* **:** ഇനി നിങ്ങൾ ആരെന്നു നിർണ്ണയിക്കുന്നത് കഴിഞ്ഞകാല തെറ്റുകളല്ല, ദൈവപൈതലായി എന്നേക്കുമുള്ള നിങ്ങളുടെ ദത്തെടുപ്പാണ്.
+
+    നിങ്ങളെത്തന്നെ നന്നാക്കാൻ ശ്രമിക്കുന്നതിന്റെ തളർത്തുന്ന ഭാരം ഇന്ന് നിങ്ങൾ ചുമക്കേണ്ടതില്ല. യേശു ഇതിനകം നേടിത്തന്ന കൃപയിൽ വിശ്രമിക്കുക, പുതുക്കപ്പെട്ട ഹൃദയത്തിന്റെ സ്വാതന്ത്ര്യത്തിൽ നടക്കുക, അവിടുത്തെ ജീവൻ നിങ്ങളുടെ ജീവിതത്തിലൂടെ പ്രകാശിക്കട്ടെ.
+  prayer: കർത്താവായ യേശുവേ, അങ്ങയുടെ സ്വന്തം കൃപയാലും സ്നേഹത്താലും ഒരു പുതിയനിയമം മുദ്രയിട്ട് ഉറപ്പിച്ചതിനായി നന്ദി. എന്റെ പ്രത്യാശ എന്റെ സ്വന്തം ശക്തിയിലല്ല, അങ്ങയുടെ വിശ്വസ്തതയിലാണ് അധിഷ്ഠിതമായിരിക്കുന്നത് എന്നതിനായി നന്ദി. ഇന്ന് എന്റെ മനസ്സിനെ പുതുക്കണമേ, അങ്ങിൽ ഞാൻ ആരാകുന്നു എന്ന് എന്നെ ഓർമ്മിപ്പിക്കണമേ, അങ്ങയുടെ ആത്മാവിന്റെ സന്തോഷത്തിൽ നടക്കാൻ എന്നെ സഹായിക്കണമേ. ആമേൻ.
+  reference: യെഹെസ്കേൽ 36:26 · സത്യവേദപുസ്തകം
+translations_checked: false
+hindi:
+  title: 'एक नई शुरुआत से कहीं बढ़कर: नई वाचा में जीवन'
+  verse: मैं तुम को नया मन दूँगा, और तुम्हारे भीतर नई आत्मा उत्पन्न करूँगा; और तुम्हारी देह में से पत्थर का हृदय निकालकर तुम को माँस का हृदय दूँगा।
+  message: |-
+    हर नए साल पर या हर सोमवार की सुबह हम अपने आप से कहते हैं कि हमें बस एक नई शुरुआत चाहिए। हम संकल्प करते हैं, पुरानी आदतों को छोड़ने की कोशिश करते हैं, और वादा करते हैं कि अगली बार बेहतर करेंगे। फिर भी कुछ ही समय में हम अकसर अपने आप को वहीं खड़ा पाते हैं जहाँ से चले थे, अपनी ही सीमाओं से निराश।
+
+    सुसमाचार हमें कुछ दिनों की नई शुरुआत से कहीं अधिक महान बात देता है, वह हमें एक नई वाचा देता है।
+
+    बाइबल में वाचा किसी साधारण समझौते या आत्म-सुधार की योजना से कहीं अधिक गहरी बात है। यह एक पवित्र और अटूट बंधन है, जिसे स्वयं परमेश्वर ने आरंभ किया और वही उसे बनाए रखता है। केवल अपनी इच्छाशक्ति के बल पर धार्मिकता कमाने के पुराने तरीके में मनुष्य का हृदय पाप और असफलता में ही जकड़ा रहा। इसलिए परमेश्वर ने एक संपूर्ण परिवर्तन की प्रतिज्ञा की: हमें पालन करने के लिए केवल नए नियम थमाने के बजाय, वह यीशु मसीह के द्वारा हमें एक बिलकुल नया हृदय देगा।
+
+    वाचा में नए किए जाने का अर्थ यह है कि परमेश्वर के सामने आपका स्थान अब इस पर निर्भर नहीं कि आप हर काम में खरे उतरें। वह पूरी तरह क्रूस पर मसीह के पूरे किए हुए कार्य पर टिका है। यह सच्चाई प्रतिदिन उसके साथ हमारे चलने के ढंग को पूरी तरह बदल देती है:
+
+    *दोषभावना की जगह अनुग्रह ले लेता है* **:** जब आप ठोकर खाते हैं, तो आपको परमेश्वर से छिपने की ज़रूरत नहीं; आप पूरे भरोसे के साथ उसके पास दौड़कर आ सकते हैं, क्योंकि उसकी वाचा का प्रेम आपको सुरक्षित थामे रहता है।
+
+    *परिवर्तन भीतर से आता है* **:** सच्ची आत्मिक उन्नति बाहर से भीतर थोपी नहीं जाती; वह आपके भीतर वास करने वाले पवित्र आत्मा से सहज ही बहती है।
+
+    *आपकी पहचान तय हो चुकी है* **:** अब आपकी पहचान बीती हुई गलतियों से नहीं, बल्कि इस बात से है कि आप परमेश्वर की संतान के रूप में सदा के लिए अपनाए गए हैं।
+
+    अपने आप को सुधारने की कोशिश का थका देने वाला बोझ आज आपको उठाने की ज़रूरत नहीं है। उस अनुग्रह में विश्राम कीजिए जिसे यीशु ने पहले ही आपके लिए सुनिश्चित कर दिया है, नए किए गए हृदय की स्वतंत्रता में चलिए, और उसके जीवन को अपने जीवन से चमकने दीजिए।
+  prayer: हे प्रभु यीशु, अपने ही अनुग्रह और प्रेम से नई वाचा पर मुहर लगाने के लिए आपका धन्यवाद। आपका धन्यवाद कि मेरी आशा मेरी अपनी शक्ति पर नहीं, बल्कि आपकी विश्वासयोग्यता पर टिकी है। आज मेरे मन को नया कीजिए, मुझे याद दिलाइए कि आप में मैं कौन हूँ, और अपने आत्मा के आनंद में चलने में मेरी सहायता कीजिए। आमीन।
+  reference: यहेजकेल 36:26 · IRV हिंदी
 ---
