@@ -121,5 +121,5 @@ prayer: >-
 video:
   kind: This message on video
 translations_checked: false
-draft: false
+draft: true
 ---
