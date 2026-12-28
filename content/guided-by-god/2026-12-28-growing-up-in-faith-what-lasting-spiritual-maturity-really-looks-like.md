@@ -1,125 +1,100 @@
 ---
-title: "Growing Up in Faith: What Lasting Spiritual Maturity Really Looks Like"
+title: 'Growing Up in Faith: What Lasting Spiritual Maturity Really Looks Like'
 date: 2027-01-16
 author: Mathew K Thayyil
-verse: >-
-  2 Consider it pure joy, my brothers and sisters,[a] whenever you face trials
-  of many kinds, 3 because you know that the testing of your faith produces
-  perseverance. 4 Let perseverance finish its work so that you may be mature and
-  complete, not lacking anything.
+verse: 2 Consider it pure joy, my brothers and sisters,[a] whenever you face trials of many kinds, 3 because you know that the testing of your faith produces perseverance. 4 Let perseverance finish its work so that you may be mature and complete, not lacking anything.
 reference: James 1:2–4
-message: >-
-  It is easy to feel overwhelmed by the noise of modern life. Between constant
-  bad news, endless scrolling, and daily stress, staying steady can feel almost
-  impossible. For a long time, I thought spiritual growth meant knowing all the
-  right answers, reading more books, or staying busy with church events. Over
-  the years, though, I have realized that real maturity is much quieter and much
-  harder. It is about building a strong, steady character that holds up when
-  life gets messy. When we choose to grow up in our faith, we trade panic and
-  distraction for peace, wisdom, and genuine love.
+message: |-
+  It is easy to feel overwhelmed by the noise of modern life. Between constant bad news, endless scrolling, and daily stress, staying steady can feel almost impossible. For a long time, I thought spiritual growth meant knowing all the right answers, reading more books, or staying busy with church events. Over the years, though, I have realized that real maturity is much quieter and much harder. It is about building a strong, steady character that holds up when life gets messy. When we choose to grow up in our faith, we trade panic and distraction for peace, wisdom, and genuine love.
 
+  For me, this journey began when I realized how easily I was being tossed around by the chaos around me. We live in a noisy world filled with endless opinions, viral outrage, and shifting trends. Looking back, I can see how often I acted like a small boat on a choppy sea—letting a rude comment, a bad headline, or someone else's bad mood ruin my entire week (Ephesians 4:14). Growing up means planting our feet on solid ground. I am still learning how to become like a healthy tree with deep roots near a river, staying steady and green even when life feels dry and difficult (Psalm 1:3).
 
-  For me, this journey began when I realized how easily I was being tossed
-  around by the chaos around me. We live in a noisy world filled with endless
-  opinions, viral outrage, and shifting trends. Looking back, I can see how
-  often I acted like a small boat on a choppy sea—letting a rude comment, a bad
-  headline, or someone else's bad mood ruin my entire week (Ephesians 4:14).
-  Growing up means planting our feet on solid ground. I am still learning how to
-  become like a healthy tree with deep roots near a river, staying steady and
-  green even when life feels dry and difficult (Psalm 1:3).
+  Of course, having deep roots does not mean we get a free pass to avoid storms. Nobody likes pain, delays, or stress—myself included. My first instinct when trouble hits is usually to complain or look for the quickest exit. Yet I am learning that instead of panicking or quitting, a mature person views hard seasons as a training ground (James 1:2–4). Just like muscles only grow when pushed against resistance, our character only becomes strong when our patience is tested. Looking back at my toughest seasons, those were the exact moments that shaped me most. When we let hard days finish their work in us, we come out resilient and whole.
 
+  Building that kind of resilience also required me to move past spiritual baby food. There was a season in my life when I loved collecting inspiring quotes and listening to great sermons, thinking that was enough. Those things are a great start, but they are only "milk," and we cannot live on milk forever (Hebrews 5:12–14). True maturity happens when we train ourselves to tell right from wrong through daily practice. Instead of just nodding along to good advice and forgetting it five minutes later, we have to put it into action right away (James 1:22). I have had to remind myself that real faith is measured by how I treat people on a random Tuesday, not just what I say I believe on a Sunday.
 
-  Of course, having deep roots does not mean we get a free pass to avoid storms.
-  Nobody likes pain, delays, or stress—myself included. My first instinct when
-  trouble hits is usually to complain or look for the quickest exit. Yet I am
-  learning that instead of panicking or quitting, a mature person views hard
-  seasons as a training ground (James 1:2–4). Just like muscles only grow when
-  pushed against resistance, our character only becomes strong when our patience
-  is tested. Looking back at my toughest seasons, those were the exact moments
-  that shaped me most. When we let hard days finish their work in us, we come
-  out resilient and whole.
+  One of the hardest—and clearest—places this daily practice shows up is in how we handle our words and reactions. In an era of instant replies, hot takes, and constant venting, the true mark of a grown-up is self-control (James 3:2). Anyone can fire back when insulted or join in on gossip when bored, and I have certainly regretted hitting "send" too fast more than once. A mature person chooses to be quick to listen, slow to speak, and slow to lose their temper (James 1:19). I have found that when I pause before reacting, I protect my peace. Learning to steer our tongue and our thumbs truly helps us steer the entire direction of our lives.
 
+  That kind of self-control naturally pushes us toward undivided integrity. Spiritual growth calls us to stop living a divided life where we act one way in public or online, and another way behind closed doors. A "double-minded" person is restless and unstable because they are trying to please both God and the crowd at the exact same time (James 1:8; 4:8). I know how exhausting it is to curate an image for others while neglecting my own soul. Maturity means being the exact same person everywhere, carefully aligning our private habits with our highest values even when nobody is watching.
 
-  Building that kind of resilience also required me to move past spiritual baby
-  food. There was a season in my life when I loved collecting inspiring quotes
-  and listening to great sermons, thinking that was enough. Those things are a
-  great start, but they are only "milk," and we cannot live on milk forever
-  (Hebrews 5:12–14). True maturity happens when we train ourselves to tell right
-  from wrong through daily practice. Instead of just nodding along to good
-  advice and forgetting it five minutes later, we have to put it into action
-  right away (James 1:22). I have had to remind myself that real faith is
-  measured by how I treat people on a random Tuesday, not just what I say I
-  believe on a Sunday.
+  Ultimately, all of these habits point toward one final goal: leading with humble, practical love. In my younger years, I often confused being right with being wise. Now I see that true wisdom is never loud, arrogant, or obsessed with winning arguments (James 3:13–17). Spiritual adulthood looks like humility, patience, and genuine care for people who can offer us nothing in return—the lonely, the struggling, and the overlooked (James 1:27). Above all, we must put on love, because without real, patient, self-giving love for others, all our knowledge and achievements mean nothing (1 Corinthians 13:1–3, 11).
 
-
-  One of the hardest—and clearest—places this daily practice shows up is in how
-  we handle our words and reactions. In an era of instant replies, hot takes,
-  and constant venting, the true mark of a grown-up is self-control (James 3:2).
-  Anyone can fire back when insulted or join in on gossip when bored, and I have
-  certainly regretted hitting "send" too fast more than once. A mature person
-  chooses to be quick to listen, slow to speak, and slow to lose their temper
-  (James 1:19). I have found that when I pause before reacting, I protect my
-  peace. Learning to steer our tongue and our thumbs truly helps us steer the
-  entire direction of our lives.
-
-
-  That kind of self-control naturally pushes us toward undivided integrity.
-  Spiritual growth calls us to stop living a divided life where we act one way
-  in public or online, and another way behind closed doors. A "double-minded"
-  person is restless and unstable because they are trying to please both God and
-  the crowd at the exact same time (James 1:8; 4:8). I know how exhausting it is
-  to curate an image for others while neglecting my own soul. Maturity means
-  being the exact same person everywhere, carefully aligning our private habits
-  with our highest values even when nobody is watching.
-
-
-  Ultimately, all of these habits point toward one final goal: leading with
-  humble, practical love. In my younger years, I often confused being right with
-  being wise. Now I see that true wisdom is never loud, arrogant, or obsessed
-  with winning arguments (James 3:13–17). Spiritual adulthood looks like
-  humility, patience, and genuine care for people who can offer us nothing in
-  return—the lonely, the struggling, and the overlooked (James 1:27). Above all,
-  we must put on love, because without real, patient, self-giving love for
-  others, all our knowledge and achievements mean nothing (1 Corinthians 13:1–3,
-  11).
-
-
-  Spiritual maturity does not happen overnight. I am certainly still a work in
-  progress, learning these lessons one small, faithful choice at a time. When we
-  stop chasing every trend, embrace our hard days, and choose integrity and love
-  in our daily lives, we finally step into the steady, grounded faith we were
-  meant to have.
-
+  Spiritual maturity does not happen overnight. I am certainly still a work in progress, learning these lessons one small, faithful choice at a time. When we stop chasing every trend, embrace our hard days, and choose integrity and love in our daily lives, we finally step into the steady, grounded faith we were meant to have.
 
   Reflective Questions
 
-
-  1. What usually steals your peace during a normal week, and how can you step
-  away from it?
-
-  2. What hard situation are you facing right now that might be helping you grow
-  stronger?
-
-  3. What is one good habit or truth you already know that you can start
-  practicing today?
-
+  1. What usually steals your peace during a normal week, and how can you step away from it?
+  2. What hard situation are you facing right now that might be helping you grow stronger?
+  3. What is one good habit or truth you already know that you can start practicing today?
   4. Where do you struggle most to pause before speaking or replying?
-
-  5. Who in your life needs a little extra kindness or patience from you this
-  week?
-prayer: >-
+  5. Who in your life needs a little extra kindness or patience from you this week?
+prayer: |-
   Lord,
-
-  Thank You for being patient with me as I grow. In a world that feels loud and
-  hurried, quiet my anxious thoughts and anchor my heart in Your truth. When
-  hard days come, give me the strength to stay steady rather than panic or
-  complain. Teach me to pause before I speak, to live with the same integrity in
-  private as I do in public, and to put Your wisdom into daily practice. Above
-  all, fill me with a humble, patient love for the people around me. Help me
-  grow into the steady, grounded person You created me to be, one faithful step
-  at a time. Amen.
+  Thank You for being patient with me as I grow. In a world that feels loud and hurried, quiet my anxious thoughts and anchor my heart in Your truth. When hard days come, give me the strength to stay steady rather than panic or complain. Teach me to pause before I speak, to live with the same integrity in private as I do in public, and to put Your wisdom into daily practice. Above all, fill me with a humble, patient love for the people around me. Help me grow into the steady, grounded person You created me to be, one faithful step at a time. Amen.
 video:
   kind: This message on video
 translations_checked: false
 draft: true
+malayalam:
+  title: 'വിശ്വാസത്തിൽ വളരുക: നിലനിൽക്കുന്ന ആത്മീയ പക്വത യഥാർത്ഥത്തിൽ എങ്ങനെയിരിക്കും?'
+  verse: എന്റെ സഹോദരന്മാരേ, നിങ്ങൾ വിവിധപരീക്ഷകളിൽ അകപ്പെടുമ്പോൾ നിങ്ങളുടെ വിശ്വാസത്തിന്റെ പരിശോധന സ്ഥിരത ഉളവാക്കുന്നു എന്നു അറിഞ്ഞു അതു അശേഷം സന്തോഷം എന്നു എണ്ണുവിൻ. എന്നാൽ നിങ്ങൾ ഒന്നിലും കുറവില്ലാതെ തികഞ്ഞവരും സമ്പൂർണ്ണരും ആകേണ്ടതിന്നു സ്ഥിരതെക്കു തികഞ്ഞ പ്രവൃത്തി ഉണ്ടാകട്ടെ.
+  message: |-
+    ആധുനിക ജീവിതത്തിന്റെ ബഹളത്തിൽ നാം തളർന്നുപോകുക എളുപ്പമാണ്. നിരന്തരം കേൾക്കുന്ന ദുഃഖവാർത്തകൾ, അവസാനമില്ലാതെ ഫോണിൽ കണ്ണോടിച്ചുകൊണ്ടിരിക്കുന്ന ശീലം, ദിവസേനയുള്ള മാനസിക സമ്മർദ്ദം എന്നിവയ്ക്കിടയിൽ ഉറച്ചുനിൽക്കുക മിക്കവാറും അസാധ്യമെന്നു തോന്നാം. ശരിയായ ഉത്തരങ്ങളെല്ലാം അറിയുക, കൂടുതൽ പുസ്തകങ്ങൾ വായിക്കുക, സഭാപരിപാടികളിൽ തിരക്കോടെ പങ്കെടുക്കുക എന്നിവയാണ് ആത്മീയ വളർച്ച എന്നു ഞാൻ ഏറെക്കാലം കരുതിയിരുന്നു. എന്നാൽ യഥാർത്ഥ പക്വത അതിനെക്കാൾ ഏറെ ശാന്തവും ഏറെ പ്രയാസമേറിയതുമാണെന്നു വർഷങ്ങൾ കടന്നുപോയപ്പോൾ ഞാൻ തിരിച്ചറിഞ്ഞു. ജീവിതം കലങ്ങിമറിയുമ്പോഴും തകരാതെ നിൽക്കുന്ന, ബലവും സ്ഥിരതയുമുള്ള ഒരു സ്വഭാവം പണിതെടുക്കുന്നതാണ് അത്. വിശ്വാസത്തിൽ വളരുവാൻ നാം തീരുമാനിക്കുമ്പോൾ, പരിഭ്രമത്തിനും ശ്രദ്ധ പതറുന്നതിനും പകരം സമാധാനവും ജ്ഞാനവും ആത്മാർത്ഥമായ സ്നേഹവും നമുക്കു ലഭിക്കുന്നു.
+
+    ചുറ്റുമുള്ള കോലാഹലങ്ങളിൽ ഞാൻ എത്ര എളുപ്പത്തിൽ ആടിയുലയുന്നു എന്നു തിരിച്ചറിഞ്ഞപ്പോഴാണ് എന്റെ ഈ യാത്ര ആരംഭിച്ചത്. അവസാനമില്ലാത്ത അഭിപ്രായങ്ങളും, സമൂഹമാധ്യമങ്ങളിൽ ആളിപ്പടരുന്ന രോഷവും, മാറിമറിയുന്ന പ്രവണതകളും നിറഞ്ഞ ശബ്ദമുഖരിതമായ ഒരു ലോകത്തിലാണ് നാം ജീവിക്കുന്നത്. തിരിഞ്ഞുനോക്കുമ്പോൾ, ഇളകിമറിയുന്ന കടലിലെ ഒരു ചെറുവള്ളം പോലെയായിരുന്നു പലപ്പോഴും ഞാൻ എന്നു മനസ്സിലാകുന്നു. ആരുടെയെങ്കിലും പരുഷമായ ഒരു വാക്കോ, മോശമായ ഒരു വാർത്തയോ, മറ്റൊരാളുടെ നീരസമോ എന്റെ ഒരാഴ്ച മുഴുവൻ നശിപ്പിക്കുവാൻ ഞാൻ അനുവദിച്ചു (എഫെസ്യർ 4:14). വളരുക എന്നാൽ ഉറപ്പുള്ള നിലത്തു കാലുറപ്പിക്കുക എന്നാണ്. ജീവിതം വരണ്ടതും പ്രയാസമേറിയതുമായി തോന്നുമ്പോഴും, നദീതീരത്ത് ആഴത്തിൽ വേരൂന്നിയ ആരോഗ്യമുള്ള ഒരു വൃക്ഷംപോലെ ഉറപ്പോടും പച്ചപ്പോടും കൂടെ നിൽക്കുവാൻ ഞാൻ ഇന്നും പഠിച്ചുകൊണ്ടിരിക്കുന്നു (സങ്കീർത്തനങ്ങൾ 1:3).
+
+    ആഴത്തിൽ വേരുകളുണ്ട് എന്നതുകൊണ്ടു കൊടുങ്കാറ്റുകളിൽനിന്നു നമുക്ക് ഒഴിവു ലഭിക്കും എന്നല്ല അർത്ഥം. വേദനയോ കാലതാമസമോ മാനസിക സമ്മർദ്ദമോ ആർക്കും ഇഷ്ടമല്ല; എനിക്കും അങ്ങനെതന്നെ. കഷ്ടത വരുമ്പോൾ പരാതി പറയുവാനോ എത്രയും വേഗം രക്ഷപ്പെടുവാനുള്ള വഴി തേടുവാനോ ആണ് സാധാരണയായി എനിക്ക് ആദ്യം തോന്നുന്നത്. എന്നാൽ പക്വതയുള്ള ഒരു വ്യക്തി പരിഭ്രമിക്കുകയോ പിന്മാറുകയോ ചെയ്യാതെ, പ്രയാസകാലങ്ങളെ ഒരു പരിശീലനക്കളരിയായി കാണുന്നു എന്നു ഞാൻ പഠിച്ചുവരികയാണ് (യാക്കോബ് 1:2–4). പ്രതിരോധത്തിനെതിരെ ബലം പ്രയോഗിക്കുമ്പോൾ മാത്രം പേശികൾ വളരുന്നതുപോലെ, നമ്മുടെ ക്ഷമ പരിശോധിക്കപ്പെടുമ്പോൾ മാത്രമാണ് നമ്മുടെ സ്വഭാവം ബലപ്പെടുന്നത്. എന്റെ ഏറ്റവും കഠിനമായ കാലങ്ങളിലേക്കു തിരിഞ്ഞുനോക്കുമ്പോൾ, എന്നെ ഏറ്റവും അധികം രൂപപ്പെടുത്തിയത് ആ നിമിഷങ്ങൾതന്നെയായിരുന്നു. പ്രയാസമുള്ള ദിനങ്ങൾ നമ്മിൽ അവയുടെ പ്രവൃത്തി പൂർത്തിയാക്കുവാൻ നാം അനുവദിക്കുമ്പോൾ, തളരാത്ത കരുത്തുള്ളവരും തികവുള്ളവരുമായി നാം പുറത്തുവരുന്നു.
+
+    അങ്ങനെയുള്ള കരുത്തു നേടുവാൻ, ആത്മീയ ശിശുക്കളുടെ ആഹാരം വിട്ടു മുന്നോട്ടു പോകേണ്ടതും എനിക്ക് ആവശ്യമായിരുന്നു. പ്രചോദനം നൽകുന്ന ഉദ്ധരണികൾ ശേഖരിക്കുന്നതും നല്ല പ്രസംഗങ്ങൾ കേൾക്കുന്നതും ഏറെ ഇഷ്ടപ്പെട്ട്, അതു മതി എന്നു കരുതിയ ഒരു കാലം എന്റെ ജീവിതത്തിലുണ്ടായിരുന്നു. അവ നല്ല തുടക്കമാണ്; എന്നാൽ അവ "പാൽ" മാത്രമാണ്, എന്നേക്കും പാൽ കുടിച്ചു ജീവിക്കുവാൻ നമുക്കു സാധിക്കുകയില്ല (എബ്രായർ 5:12–14). ദിവസേനയുള്ള അഭ്യാസത്തിലൂടെ ശരിയും തെറ്റും തിരിച്ചറിയുവാൻ നാം നമ്മെത്തന്നെ പരിശീലിപ്പിക്കുമ്പോഴാണ് യഥാർത്ഥ പക്വത ഉണ്ടാകുന്നത്. നല്ല ഉപദേശം കേട്ടു തലകുലുക്കി, അഞ്ചു മിനിറ്റിനകം അതു മറന്നുകളയുന്നതിനു പകരം, ഉടൻതന്നെ നാം അതു പ്രവൃത്തിയിൽ കൊണ്ടുവരണം (യാക്കോബ് 1:22). ഞായറാഴ്ച ഞാൻ വിശ്വസിക്കുന്നു എന്നു പറയുന്ന കാര്യങ്ങൾകൊണ്ടു മാത്രമല്ല, സാധാരണമായ ഒരു ചൊവ്വാഴ്ച ഞാൻ ആളുകളോട് എങ്ങനെ പെരുമാറുന്നു എന്നതുകൊണ്ടാണ് യഥാർത്ഥ വിശ്വാസം അളക്കപ്പെടുന്നത് എന്ന് എനിക്ക് എന്നെത്തന്നെ ഓർമ്മിപ്പിക്കേണ്ടിവന്നിട്ടുണ്ട്.
+
+    ഈ ദൈനംദിന അഭ്യാസം ഏറ്റവും പ്രയാസത്തോടെയും ഏറ്റവും വ്യക്തമായും വെളിപ്പെടുന്ന ഇടങ്ങളിലൊന്ന് നമ്മുടെ വാക്കുകളും പ്രതികരണങ്ങളും നാം എങ്ങനെ കൈകാര്യം ചെയ്യുന്നു എന്നതിലാണ്. തൽക്ഷണ മറുപടികളുടെയും, എടുത്തുചാടിയുള്ള അഭിപ്രായങ്ങളുടെയും, നിരന്തരമായ രോഷപ്രകടനങ്ങളുടെയും ഈ കാലത്ത്, വളർച്ച പ്രാപിച്ച ഒരാളുടെ യഥാർത്ഥ അടയാളം ആത്മനിയന്ത്രണമാണ് (യാക്കോബ് 3:2). അപമാനിക്കപ്പെടുമ്പോൾ തിരിച്ചടിക്കുവാനും, വിരസത തോന്നുമ്പോൾ പരദൂഷണത്തിൽ പങ്കുചേരുവാനും ആർക്കും കഴിയും. തിടുക്കത്തിൽ സന്ദേശം അയച്ചുപോയതിനെക്കുറിച്ച് ഒന്നിലധികം തവണ ഞാനും ഖേദിച്ചിട്ടുണ്ട്. പക്വതയുള്ള വ്യക്തി കേൾക്കുവാൻ വേഗതയും, സംസാരിക്കുവാൻ താമസവും, കോപിക്കുവാൻ താമസവും ഉള്ളവനായിരിക്കുവാൻ തീരുമാനിക്കുന്നു (യാക്കോബ് 1:19). പ്രതികരിക്കുന്നതിനു മുമ്പ് അല്പമൊന്നു നിൽക്കുമ്പോൾ, ഞാൻ എന്റെ സമാധാനം കാത്തുസൂക്ഷിക്കുന്നു എന്ന് എനിക്കു ബോധ്യമായിട്ടുണ്ട്. നമ്മുടെ നാവിനെയും വിരൽത്തുമ്പുകളെയും നിയന്ത്രിക്കുവാൻ പഠിക്കുന്നതു നമ്മുടെ ജീവിതത്തിന്റെ മുഴുവൻ ഗതിയെയും നയിക്കുവാൻ സത്യമായും നമ്മെ സഹായിക്കുന്നു.
+
+    അത്തരം ആത്മനിയന്ത്രണം സ്വാഭാവികമായും നമ്മെ വിഭജിക്കപ്പെടാത്ത സത്യസന്ധതയിലേക്കു നയിക്കുന്നു. പൊതുസ്ഥലത്തോ ഇന്റർനെറ്റിലോ ഒരു വിധത്തിലും, അടഞ്ഞ വാതിലുകൾക്കു പിന്നിൽ മറ്റൊരു വിധത്തിലും പെരുമാറുന്ന ഇരട്ടജീവിതം അവസാനിപ്പിക്കുവാൻ ആത്മീയ വളർച്ച നമ്മെ ആഹ്വാനം ചെയ്യുന്നു. "ഇരുമനസ്സുള്ള" വ്യക്തി അസ്വസ്ഥനും അസ്ഥിരനുമാണ്; കാരണം, ഒരേ സമയം ദൈവത്തെയും ജനക്കൂട്ടത്തെയും പ്രസാദിപ്പിക്കുവാൻ അവൻ ശ്രമിക്കുന്നു (യാക്കോബ് 1:8; 4:8). സ്വന്തം ആത്മാവിനെ അവഗണിച്ചുകൊണ്ടു മറ്റുള്ളവർക്കു മുമ്പിൽ ഒരു പ്രതിച്ഛായ മെനഞ്ഞെടുക്കുന്നത് എത്ര തളർത്തുന്നതാണെന്ന് എനിക്കറിയാം. ആരും കാണാത്തപ്പോൾപോലും നമ്മുടെ സ്വകാര്യ ശീലങ്ങളെ നമ്മുടെ ഏറ്റവും ഉന്നതമായ മൂല്യങ്ങളോടു ശ്രദ്ധയോടെ ചേർത്തുനിർത്തി, എല്ലായിടത്തും ഒരേ വ്യക്തിയായിരിക്കുന്നതാണ് പക്വത.
+
+    ആത്യന്തികമായി, ഈ ശീലങ്ങളെല്ലാം ഒരേയൊരു ലക്ഷ്യത്തിലേക്കു വിരൽചൂണ്ടുന്നു: താഴ്മയുള്ളതും പ്രായോഗികവുമായ സ്നേഹത്തോടെ മുന്നിൽ നടക്കുക. ചെറുപ്പകാലത്ത്, എന്റെ ഭാഗം ശരിയായിരിക്കുന്നതാണ് ജ്ഞാനം എന്നു ഞാൻ പലപ്പോഴും തെറ്റിദ്ധരിച്ചിരുന്നു. എന്നാൽ യഥാർത്ഥ ജ്ഞാനം ഒരിക്കലും ഒച്ചപ്പാടുണ്ടാക്കുന്നതോ, അഹങ്കാരമുള്ളതോ, തർക്കങ്ങളിൽ ജയിക്കുവാൻ വ്യഗ്രതപ്പെടുന്നതോ അല്ലെന്ന് ഇന്നു ഞാൻ മനസ്സിലാക്കുന്നു (യാക്കോബ് 3:13–17). താഴ്മയും ക്ഷമയും, പകരം ഒന്നും നൽകുവാൻ കഴിയാത്തവരോടുള്ള, അതായത് ഏകാകികളോടും കഷ്ടപ്പെടുന്നവരോടും അവഗണിക്കപ്പെട്ടവരോടുമുള്ള, ആത്മാർത്ഥമായ കരുതലുമാണ് ആത്മീയ പ്രായപൂർത്തിയുടെ ലക്ഷണം (യാക്കോബ് 1:27). എല്ലാറ്റിനും ഉപരിയായി നാം സ്നേഹം ധരിക്കണം; കാരണം, മറ്റുള്ളവരോടു യഥാർത്ഥവും ക്ഷമയുള്ളതും സ്വയം നൽകുന്നതുമായ സ്നേഹം ഇല്ലെങ്കിൽ, നമ്മുടെ എല്ലാ അറിവും നേട്ടങ്ങളും അർത്ഥശൂന്യമാണ് (1 കൊരിന്ത്യർ 13:1–3, 11).
+
+    ആത്മീയ പക്വത ഒറ്റരാത്രികൊണ്ട് ഉണ്ടാകുന്നതല്ല. ഞാനും തീർച്ചയായും ഇനിയും പണിതുതീരാത്ത ഒരാളാണ്; വിശ്വസ്തതയോടെയുള്ള ചെറിയ ചെറിയ തീരുമാനങ്ങളിലൂടെ ഈ പാഠങ്ങൾ ഓരോന്നായി പഠിച്ചുകൊണ്ടിരിക്കുന്നു. എല്ലാ പ്രവണതകളുടെയും പിന്നാലെ ഓടുന്നതു നിർത്തി, പ്രയാസമുള്ള ദിനങ്ങളെ സ്വീകരിച്ച്, അനുദിന ജീവിതത്തിൽ സത്യസന്ധതയും സ്നേഹവും തിരഞ്ഞെടുക്കുമ്പോൾ, നമുക്ക് ഉണ്ടായിരിക്കേണ്ട സ്ഥിരതയുള്ളതും അടിയുറച്ചതുമായ വിശ്വാസത്തിലേക്കു നാം ഒടുവിൽ ചുവടുവയ്ക്കുന്നു.
+
+    ചിന്തയ്ക്കുള്ള ചോദ്യങ്ങൾ
+
+    1. സാധാരണ ഒരാഴ്ചയിൽ നിങ്ങളുടെ സമാധാനം കവർന്നെടുക്കുന്നത് എന്താണ്? അതിൽനിന്നു നിങ്ങൾക്ക് എങ്ങനെ അകന്നുനിൽക്കാം?
+    2. കൂടുതൽ ബലത്തോടെ വളരുവാൻ നിങ്ങളെ സഹായിക്കുന്നുണ്ടാകാവുന്ന ഏതു പ്രയാസസാഹചര്യത്തിലൂടെയാണ് നിങ്ങൾ ഇപ്പോൾ കടന്നുപോകുന്നത്?
+    3. നിങ്ങൾക്ക് ഇതിനകം അറിയാവുന്നതും ഇന്നുതന്നെ ശീലിച്ചുതുടങ്ങാവുന്നതുമായ ഒരു നല്ല ശീലമോ സത്യമോ ഏതാണ്?
+    4. സംസാരിക്കുന്നതിനോ മറുപടി നൽകുന്നതിനോ മുമ്പ് അല്പമൊന്നു നിൽക്കുവാൻ നിങ്ങൾ ഏറ്റവും പ്രയാസപ്പെടുന്നത് എവിടെയാണ്?
+    5. ഈ ആഴ്ച നിങ്ങളിൽനിന്ന് അല്പംകൂടി ദയയോ ക്ഷമയോ ആവശ്യമുള്ളത് നിങ്ങളുടെ ജീവിതത്തിൽ ആർക്കാണ്?
+  prayer: |-
+    കർത്താവേ,
+    ഞാൻ വളരുമ്പോൾ എന്നോടു ക്ഷമയോടെ ഇടപെടുന്നതിനായി അങ്ങേക്കു നന്ദി. ബഹളവും തിരക്കും നിറഞ്ഞ ഈ ലോകത്തിൽ എന്റെ ആകുലചിന്തകളെ ശാന്തമാക്കി, എന്റെ ഹൃദയത്തെ അങ്ങയുടെ സത്യത്തിൽ നങ്കൂരമിട്ട് ഉറപ്പിക്കേണമേ. പ്രയാസമുള്ള ദിനങ്ങൾ വരുമ്പോൾ, പരിഭ്രമിക്കുകയോ പരാതിപ്പെടുകയോ ചെയ്യാതെ ഉറച്ചുനിൽക്കുവാൻ എനിക്കു ശക്തി നൽകേണമേ. സംസാരിക്കുന്നതിനു മുമ്പ് അല്പമൊന്നു നിൽക്കുവാനും, പരസ്യമായി ജീവിക്കുന്ന അതേ സത്യസന്ധതയോടെ രഹസ്യത്തിലും ജീവിക്കുവാനും, അങ്ങയുടെ ജ്ഞാനം അനുദിനം പ്രാവർത്തികമാക്കുവാനും എന്നെ പഠിപ്പിക്കേണമേ. എല്ലാറ്റിനും ഉപരിയായി, എനിക്കു ചുറ്റുമുള്ളവരോടു താഴ്മയും ക്ഷമയുമുള്ള സ്നേഹത്താൽ എന്നെ നിറയ്ക്കേണമേ. ഞാൻ ആയിത്തീരേണ്ടതിന് അങ്ങ് എന്നെ സൃഷ്ടിച്ചതുപോലെ, സ്ഥിരതയും ഉറപ്പുമുള്ള വ്യക്തിയായി, വിശ്വസ്തതയോടെ ഓരോ ചുവടും വച്ചു വളരുവാൻ എന്നെ സഹായിക്കേണമേ. ആമേൻ.
+  reference: യാക്കോബ് 1:2–4 · സത്യവേദപുസ്തകം
+hindi:
+  title: 'विश्वास में बढ़ते जाना: स्थायी आत्मिक परिपक्वता वास्तव में कैसी होती है'
+  verse: हे मेरे भाइयों, जब तुम नाना प्रकार की परीक्षाओं में पड़ो तो इसको पूरे आनन्द की बात समझो, यह जानकर, कि तुम्हारे विश्वास के परखे जाने से धीरज उत्पन्न होता है। पर धीरज को अपना पूरा काम करने दो, कि तुम पूरे और सिद्ध हो जाओ और तुम में किसी बात की घटी न रहे।
+  message: |-
+    आज के जीवन के शोरगुल से घबरा जाना बहुत आसान है। लगातार आती बुरी खबरों, मोबाइल पर घंटों की स्क्रॉलिंग और रोज़ के तनाव के बीच स्थिर बने रहना लगभग असम्भव लग सकता है। बहुत समय तक मैं यही सोचता था कि आत्मिक उन्नति का अर्थ है सारे सही उत्तर जानना, अधिक पुस्तकें पढ़ना, या कलीसिया के कार्यक्रमों में व्यस्त रहना। पर इन वर्षों में मैंने जाना है कि सच्ची परिपक्वता इससे कहीं अधिक शान्त और कहीं अधिक कठिन होती है। इसका अर्थ है ऐसा मज़बूत और स्थिर चरित्र बनाना, जो जीवन के उलझ जाने पर भी टिका रहे। जब हम अपने विश्वास में बढ़ने का निर्णय लेते हैं, तब घबराहट और भटकाव के बदले हमें शान्ति, बुद्धि और सच्चा प्रेम मिलता है।
+
+    मेरे लिए यह यात्रा तब आरम्भ हुई जब मुझे एहसास हुआ कि मैं अपने आसपास की उथल-पुथल से कितनी आसानी से डगमगा जाता था। हम एक कोलाहल भरे संसार में रहते हैं, जहाँ अनगिनत विचार हैं, सोशल मीडिया पर फैलता आक्रोश है और हर दिन बदलते चलन हैं। पीछे मुड़कर देखता हूँ तो समझ आता है कि कितनी ही बार मैं अशान्त समुद्र में एक छोटी नाव के समान था—किसी की कड़वी टिप्पणी, कोई बुरी खबर, या किसी और का बिगड़ा हुआ मिज़ाज मेरा पूरा सप्ताह बिगाड़ देता था (इफिसियों 4:14)। बढ़ने का अर्थ है अपने पाँव ठोस भूमि पर जमाना। मैं अब भी सीख रहा हूँ कि नदी के किनारे लगे, गहरी जड़ों वाले एक स्वस्थ वृक्ष के समान कैसे बनूँ, जो जीवन के सूखे और कठिन लगने पर भी स्थिर और हरा-भरा रहता है (भजन संहिता 1:3)।
+
+    निश्चय ही, गहरी जड़ें होने का अर्थ यह नहीं कि हमें आँधियों से छूट मिल जाती है। पीड़ा, देरी या तनाव किसी को अच्छा नहीं लगता—मुझे भी नहीं। मुसीबत आने पर मेरी पहली प्रतिक्रिया प्रायः यही होती है कि शिकायत करूँ या निकलने का सबसे जल्दी वाला रास्ता ढूँढ़ूँ। फिर भी मैं सीख रहा हूँ कि परिपक्व व्यक्ति घबराने या हार मानने के बजाय कठिन समय को प्रशिक्षण का मैदान समझता है (याकूब 1:2–4)। जैसे मांसपेशियाँ तभी बढ़ती हैं जब उन पर ज़ोर पड़ता है, वैसे ही हमारा चरित्र भी तभी मज़बूत होता है जब हमारे धीरज की परख होती है। जब मैं अपने सबसे कठिन दिनों को याद करता हूँ, तो पाता हूँ कि उन्हीं पलों ने मुझे सबसे अधिक गढ़ा। जब हम कठिन दिनों को अपने भीतर उनका काम पूरा करने देते हैं, तब हम दृढ़ और परिपूर्ण होकर निकलते हैं।
+
+    ऐसी दृढ़ता पाने के लिए मुझे आत्मिक शिशु-आहार से भी आगे बढ़ना पड़ा। मेरे जीवन में एक ऐसा समय था जब मुझे प्रेरणादायक कथन इकट्ठा करना और अच्छे-अच्छे उपदेश सुनना बहुत भाता था, और मैं सोचता था कि इतना ही काफ़ी है। ये बातें आरम्भ के लिए बहुत अच्छी हैं, पर ये केवल "दूध" हैं, और हम सदा दूध पर ही नहीं जी सकते (इब्रानियों 5:12–14)। सच्ची परिपक्वता तब आती है जब हम प्रतिदिन के अभ्यास से अपने आपको भले-बुरे में भेद करना सिखाते हैं। अच्छी सलाह पर केवल सिर हिलाकर पाँच मिनट बाद उसे भूल जाने के बजाय, हमें उसे तुरन्त व्यवहार में लाना है (याकूब 1:22)। मुझे अपने आपको याद दिलाना पड़ा है कि सच्चा विश्वास इस बात से मापा जाता है कि मैं किसी साधारण मंगलवार को लोगों से कैसा व्यवहार करता हूँ, केवल इससे नहीं कि रविवार को मैं अपने विश्वास के बारे में क्या कहता हूँ।
+
+    यह दैनिक अभ्यास जहाँ सबसे कठिन होता है—और सबसे स्पष्ट दिखाई भी देता है—उनमें से एक है हमारे शब्द और हमारी प्रतिक्रियाएँ। तुरन्त जवाब देने, झटपट राय सुनाने और हर समय भड़ास निकालने के इस युग में, सयाने व्यक्ति की सच्ची पहचान आत्म-संयम है (याकूब 3:2)। अपमान होने पर पलटकर जवाब देना, या खाली समय में दूसरों की चुगली में शामिल हो जाना, यह तो कोई भी कर सकता है; और मैं स्वयं भी एक से अधिक बार जल्दबाज़ी में "सेंड" दबाकर पछताया हूँ। परिपक्व व्यक्ति सुनने के लिये तत्पर, बोलने में धीर और क्रोध में धीमा होना चुनता है (याकूब 1:19)। मैंने पाया है कि जब मैं प्रतिक्रिया देने से पहले ठहरता हूँ, तब मेरी शान्ति बनी रहती है। अपनी जीभ और अपनी उँगलियों को वश में रखना सीखने से हमें सचमुच अपने पूरे जीवन की दिशा सँभालने में सहायता मिलती है।
+
+    ऐसा आत्म-संयम हमें स्वाभाविक रूप से सच्ची और अखण्ड खराई की ओर ले जाता है। आत्मिक उन्नति हमें बुलाती है कि हम दोहरा जीवन जीना छोड़ दें, जिसमें हम लोगों के सामने या ऑनलाइन कुछ और होते हैं, और बन्द दरवाज़ों के पीछे कुछ और। "दुचित्ता" व्यक्ति बेचैन और चंचल रहता है, क्योंकि वह एक ही समय में परमेश्वर और भीड़ दोनों को प्रसन्न करने का प्रयास करता है (याकूब 1:8; 4:8)। मैं जानता हूँ कि अपने ही प्राण की उपेक्षा करते हुए दूसरों के सामने अपनी छवि सँवारते रहना कितना थका देता है। परिपक्वता का अर्थ है हर जगह एक ही जैसा व्यक्ति होना, और जब कोई न देख रहा हो तब भी अपनी निजी आदतों को सावधानी से अपने सर्वोच्च मूल्यों के अनुरूप रखना।
+
+    अन्त में, ये सारी आदतें एक ही लक्ष्य की ओर ले जाती हैं: नम्र और व्यावहारिक प्रेम को सबसे आगे रखकर जीना। अपनी जवानी के दिनों में मैं अक्सर सही होने को ही बुद्धिमान होना समझ बैठता था। अब मैं देखता हूँ कि सच्ची बुद्धि कभी शोर नहीं मचाती, घमण्ड नहीं करती, और न ही बहस जीतने की धुन में रहती है (याकूब 3:13–17)। आत्मिक सयानापन नम्रता, धीरज और उन लोगों की सच्ची चिन्ता में दिखाई देता है जो बदले में हमें कुछ नहीं दे सकते—जो अकेले हैं, जो संघर्ष कर रहे हैं, और जिनकी ओर किसी का ध्यान नहीं जाता (याकूब 1:27)। सबसे बढ़कर, हमें प्रेम को धारण करना है, क्योंकि दूसरों के प्रति सच्चे, धीरजवन्त और अपने आपको दे देनेवाले प्रेम के बिना हमारा सारा ज्ञान और सारी उपलब्धियाँ कुछ भी नहीं (1 कुरिन्थियों 13:1–3, 11)।
+
+    आत्मिक परिपक्वता रातों-रात नहीं आती। निश्चय ही मुझमें भी काम अभी जारी है, और मैं ये पाठ एक-एक छोटे, विश्वासयोग्य निर्णय के द्वारा सीख रहा हूँ। जब हम हर नए चलन के पीछे भागना छोड़ देते हैं, अपने कठिन दिनों को स्वीकार करते हैं, और अपने दैनिक जीवन में खराई और प्रेम को चुनते हैं, तब हम अन्ततः उस स्थिर और दृढ़ विश्वास में कदम रखते हैं जो आरम्भ से हमारे लिए ठहराया गया था।
+
+    मनन के लिए प्रश्न
+
+    1. एक सामान्य सप्ताह में प्रायः कौन-सी बात आपकी शान्ति छीन लेती है, और आप उससे कैसे दूर हो सकते हैं?
+    2. इस समय आप किस कठिन परिस्थिति का सामना कर रहे हैं, जो शायद आपको और मज़बूत बनने में सहायता कर रही हो?
+    3. ऐसी कौन-सी एक अच्छी आदत या सच्चाई है जिसे आप पहले से जानते हैं और जिस पर आज से ही चलना आरम्भ कर सकते हैं?
+    4. बोलने या जवाब देने से पहले ठहरना आपको कहाँ सबसे अधिक कठिन लगता है?
+    5. आपके जीवन में ऐसा कौन है जिसे इस सप्ताह आपसे थोड़ी और दया या धीरज की आवश्यकता है?
+  prayer: |-
+    हे प्रभु,
+    मैं तेरा धन्यवाद करता हूँ कि मेरे बढ़ने के इस सफ़र में तू मेरे साथ धीरज रखता है। शोर और भागदौड़ से भरे इस संसार में मेरे चिन्तित विचारों को शान्त कर और मेरे हृदय को अपने सत्य में दृढ़ कर। जब कठिन दिन आएँ, तो मुझे सामर्थ्य दे कि मैं घबराने या शिकायत करने के बजाय स्थिर बना रहूँ। मुझे सिखा कि मैं बोलने से पहले ठहरूँ, एकान्त में भी उसी खराई से जीऊँ जिससे लोगों के सामने जीता हूँ, और तेरी बुद्धि को प्रतिदिन व्यवहार में लाऊँ। सबसे बढ़कर, मुझे मेरे आसपास के लोगों के लिए नम्र और धीरजवन्त प्रेम से भर दे। मेरी सहायता कर कि मैं विश्वासयोग्यता से एक-एक कदम बढ़ाते हुए वैसा स्थिर और दृढ़ व्यक्ति बनूँ, जैसा होने के लिए तूने मुझे रचा है। आमीन।
+  reference: याकूब 1:2–4 · IRV हिंदी
 ---
