@@ -119,6 +119,6 @@ prayer: >-
   me. Give me strength for today, one small step at a time. Amen.
 video:
   kind: This message on video
-translations_checked: false
+translations_checked: true
 draft: false
 ---
