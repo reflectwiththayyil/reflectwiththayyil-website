@@ -18,6 +18,6 @@ message: >-
   today: *"Jesus, I depend on You for strength and wisdom right now."*
 video:
   kind: This message on video
-translations_checked: false
+translations_checked: true
 draft: false
 ---
