@@ -2,7 +2,7 @@
 title: >-
   Are You a Resident Or A Tourist? Making God Your Home, Not Just Your Weekend
   Getaway
-date: 2027-01-23
+date: 2027-02-13
 author: Mathew K Thayyil
 verse: >-
   91: 1 Whoever dwells in the shelter of the Most High will rest in the shadow
