@@ -1,6 +1,6 @@
 ---
 title: "Day 8: Obedience That Flows From Love"
-date: 2026-12-29
+date: 2027-01-08
 author: Mathew K Thayyil
 verse: "\"If you love me, keep my commands.\" "
 reference: John 14:15 (NIV)
