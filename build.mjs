@@ -12,10 +12,14 @@ const SITE = 'https://reflectwiththayyil.com';
 const STR = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/strings.json'), 'utf8'));
 const { L, LANGS, LANGNAME, WD, MO, MS, TR } = STR;
 
-// "Today" is the date in India when the site is built. The site rebuilds every morning.
-const TODAY = process.env.SITE_DATE || new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date());
-const YEAR = TODAY.slice(0, 4);
 const LAUNCH = '2027-01-01'; // public launch day, shown on the home page until the first message appears
+// "Today" is the date in India when the site is built. The site rebuilds every morning.
+// A new day starts at 5 am, so a change saved during the night doesn't publish that day's messages early.
+// Launch day alone starts at midnight.
+const indiaDate = ms => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(ms);
+const now = Date.now();
+const TODAY = process.env.SITE_DATE || (indiaDate(now) === LAUNCH ? LAUNCH : indiaDate(now - 5 * 3600e3));
+const YEAR = TODAY.slice(0, 4);
 
 /* ---------- reading content ---------- */
 const readYaml = f => yaml.load(fs.readFileSync(f, 'utf8'), { schema: yaml.CORE_SCHEMA }) || {};

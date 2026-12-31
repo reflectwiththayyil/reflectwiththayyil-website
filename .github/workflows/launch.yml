@@ -1,0 +1,49 @@
+name: Launch at New Year midnight
+
+# One-time job for the public launch: waits until 12:00 am India time on 1 January 2027
+# (18:30 UTC on 31 December 2026), then starts "Publish the website".
+# GitHub often starts timed jobs late, so this one starts hours early and waits.
+# The extra start times are spares. Once the launch has been published they do nothing.
+on:
+  schedule:
+    - cron: "17 13-17 31 12 *"
+    - cron: "37 18,19 31 12 *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: launch
+  cancel-in-progress: false
+
+jobs:
+  launch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Wait for midnight, then publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          MIDNIGHT: "2026-12-31T18:30:00Z"
+        run: |
+          target=$(date -u -d "$MIDNIGHT" +%s)
+          wait=$((target - $(date +%s)))
+          if [ "$wait" -lt -18000 ]; then echo "The launch is over. Nothing to do."; exit 0; fi
+          if [ "$wait" -gt 21000 ]; then echo "Too early: a job can wait at most 6 hours. A later start will do it."; exit 0; fi
+          if [ "$wait" -gt 0 ]; then echo "Waiting $wait seconds."; sleep "$((wait + 1))"; fi
+
+          runs() { gh api "repos/$GH_REPO/actions/workflows/deploy.yml/runs?branch=main&per_page=20" --jq "[.workflow_runs[] | select(.created_at >= \"$MIDNIGHT\") | $1] | length"; }
+          for try in $(seq 1 40); do
+            done_=$(runs 'select(.conclusion == "success")') || done_=unknown
+            active=$(runs 'select(.status != "completed")') || active=unknown
+            if [ "$done_" != unknown ] && [ "$done_" -gt 0 ]; then echo "The launch is published."; exit 0; fi
+            if [ "$active" = 0 ]; then
+              echo "$(date -u +%T) Starting the publish."
+              gh api -X POST "repos/$GH_REPO/actions/workflows/deploy.yml/dispatches" -f ref=main || true
+            fi
+            sleep 15
+          done
+          echo "::error::The website was not published after midnight."
+          exit 1
