@@ -1,7 +1,7 @@
 ---
 title: Heartfelt greetings and blessings
 date: 2027-01-01
-author: Rt. Rev. Dr. Isaac Mar Philoxenos Episcopa
+author: Rev. Dr. Isaac Mar Philoxenos Episcopa
 summary: >-
   May “Reflect with Thayyil” serve as a meaningful space for spiritual
   reflection, learning and inspiration, bringing God’s Word closer to people’s
@@ -96,7 +96,7 @@ malayalam:
     അനുഗ്രഹങ്ങളോടും പ്രാർത്ഥനകളോടും കൂടെ,
 
 
-    **റൈറ്റ് റവ. ഡോ. ഐസക് മാർ ഫിലോക്സിനോസ് എപ്പിസ്കോപ്പ**
+    **റവ. ഡോ. ഐസക് മാർ ഫിലോക്സിനോസ് എപ്പിസ്കോപ്പ**
 
 
     ഭദ്രാസന ബിഷപ്പ്, മലങ്കര മാർത്തോമ്മാ സുറിയാനി സഭ  
@@ -145,7 +145,7 @@ hindi:
     आशीष और प्रार्थनाओं सहित,
 
 
-    **राइट रेव. डॉ. आइजैक मार फिलोक्सिनोस एपिस्कोपा**
+    **रेव. डॉ. आइजैक मार फिलोक्सिनोस एपिस्कोपा**
 
 
     धर्मप्रांतीय बिशप, मलंकारा मार थोमा सीरियाई चर्च  
