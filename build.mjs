@@ -294,6 +294,13 @@ const own = k => (L[k] && L[k][LI()]) || '';
 const headVerse = (v, ref) => own(v) ? `<blockquote class="verse hv">“${own(v)}”<cite class="vref">${own(ref)}</cite></blockquote>` : '';
 const honeypot = '<input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">';
 
+// A quiet countdown to midnight in India on launch day, at the foot of the launch card. It leaves with the card once the first
+// message is published. It needs script, so it stays hidden without it. After midnight app.js shows cdDone and looks for the new page.
+const countdown = () => own('cdLab') && own('cdDone') ? `<div class="cd" data-countdown="${LAUNCH}T00:00:00+05:30" hidden>
+      <div class="cdt" role="timer"><span class="cdl">${t('cdLab')}</span><div class="cdr">${['cdH', 'cdM', 'cdS'].map(k => `<span class="cdu" data-one="${esc(t(k + '1'))}" data-many="${esc(t(k))}"><b>–</b> <i>${t(k)}</i></span>`).join(' ')}</div></div>
+      <p class="cdd" role="status" data-done="${esc(t('cdDone'))}"></p>
+    </div><script>document.querySelector("[data-countdown]").hidden=false</script>` : '';
+
 /* ---------- views ---------- */
 const lead = () => { const ps = pub(); return ps.find(m => m.sec === 'guided') || ps[0]; };
 
@@ -334,6 +341,7 @@ function vHome() {
       <span class="t3f"><span class="vref">${t('pcRef')}</span>${me ? `<span class="t3by">${av(me)}${pick(P[me].n)}</span>` : ''}</span>
       <span class="t3r">${t('pcCta')} <i aria-hidden="true">→</i></span>
     </a>
+    ${countdown()}
   </article>` : '';
     const soonLine = pre && L.soonDate[LI()] ? t('soonDate') : t('soon');
     hero = `<div class="wrap hero1"><div class="h1t"><p class="lab">${t('eyebrow')}</p><h1 class="d">${t('tag')}</h1><p class="lead">${t('lead')}</p><p class="lead" style="margin-top:-10px">${soonLine}</p><div class="row">${waBtn('b-gold', 'wa')}</div></div>${pre ? `<div class="glow">${card}</div>` : ''}</div>`;
