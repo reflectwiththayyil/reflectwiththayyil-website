@@ -167,7 +167,7 @@ html[lang=en] .h1t h1{--tq:8.6}html[lang=hi] .h1t h1{--tq:8.95}html[lang=ml] .h1
 .t3r{display:inline-flex;align-items:center;gap:8px;margin-top:6px;font:600 16px var(--fu);color:var(--gd)}
 .t3r i{font-style:normal;transition:transform .2s}
 .t3:hover .t3r i{transform:translateX(4px)}
-.t3:hover .t3t{color:var(--gd)}
+a.t3:hover .t3t{color:var(--gd)}
 .today3 .also{margin-top:18px}
 .cd{margin-top:18px;padding-top:16px;border-top:1px solid #E3E5EA}
 .cdl{display:block;font:600 14px/1.4 var(--fu);color:var(--gd)}
