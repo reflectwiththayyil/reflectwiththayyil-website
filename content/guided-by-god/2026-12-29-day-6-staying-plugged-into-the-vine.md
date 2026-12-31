@@ -9,7 +9,7 @@ message: |-
   **Living It Out Today:** Whisper a short prayer before starting your main task today: *"Jesus, I depend on You for strength and wisdom right now."*
 video:
   kind: This message on video
-translations_checked: false
+translations_checked: true
 draft: false
 malayalam:
   title: 'ദിവസം 6: മുന്തിരിവള്ളിയോടു ചേർന്നു വസിക്കാം'
