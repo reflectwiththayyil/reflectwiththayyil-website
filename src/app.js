@@ -71,6 +71,35 @@
   if (about && sel) { sel.value = about; if (sel.value !== about) sel.value = ""; }
   if (location.hash === "#rform") { var ta = $("#r-text"); if (ta) setTimeout(function () { ta.focus({ preventScroll: true }); }, 300); }
 
+  /* Countdown to launch, on the launch card only. After midnight, look for the new home page and open it once it is there. */
+  var cd = $("[data-countdown]");
+  if (cd) {
+    var end = Date.parse(cd.dataset.countdown), units = $$(".cdu", cd), looks = 0;
+    var look = function () {
+      if (looks++ >= 40) return;
+      fetch(location.pathname, { cache: "reload" })
+        .then(function (r) { return r.ok ? r.text() : "data-countdown"; })
+        .then(function (h) { if (h.indexOf("data-countdown") < 0) location.reload(); else setTimeout(look, 30000); })
+        .catch(function () { setTimeout(look, 30000); });
+    };
+    var tick = function () {
+      var ms = end - Date.now(), left = Math.ceil(ms / 1000);
+      if (left <= 0) {
+        var done = $(".cdd", cd);
+        $(".cdt", cd).hidden = true; done.textContent = done.dataset.done;
+        // Visitors look at slightly different times, so they don't all ask at once
+        setTimeout(look, ms < -90000 ? 0 : 60000 + Math.random() * 30000);
+        return;
+      }
+      [Math.floor(left / 3600), Math.floor(left / 60) % 60, left % 60].forEach(function (n, i) {
+        $("b", units[i]).textContent = n;
+        $("i", units[i]).textContent = n === 1 ? units[i].dataset.one : units[i].dataset.many;
+      });
+      setTimeout(tick, ms % 1000 || 1000);
+    };
+    tick();
+  }
+
   /* Clicks */
   document.addEventListener("click", function (e) {
     var t = e.target;

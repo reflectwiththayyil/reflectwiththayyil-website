@@ -169,6 +169,14 @@ html[lang=en] .h1t h1{--tq:8.6}html[lang=hi] .h1t h1{--tq:8.95}html[lang=ml] .h1
 .t3:hover .t3r i{transform:translateX(4px)}
 .t3:hover .t3t{color:var(--gd)}
 .today3 .also{margin-top:18px}
+.cd{margin-top:18px;padding-top:16px;border-top:1px solid #E3E5EA}
+.cdl{display:block;font:600 14px/1.4 var(--fu);color:var(--gd)}
+.cdr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.cdu{display:flex;flex-direction:column;gap:6px}
+.cdu b{font:400 40px/1 'Libre Caslon Display',Georgia,serif;font-variant-numeric:tabular-nums lining-nums;color:var(--ind)}
+.cdu i{font:500 14px/1.35 var(--fu);color:var(--mut)}
+.cdd{margin:0;font:400 18px/var(--lh) var(--fb);color:var(--ind)}
+.cdd:empty{display:none}
 @media(prefers-reduced-motion:reduce){.today3{animation:none}.t3r i{transition:none}}
 .hero2{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);grid-template-areas:"intro card" "paths card";grid-template-rows:auto 1fr;gap:28px clamp(32px,5vw,72px);align-items:start;padding-top:clamp(28px,4.5vw,60px);padding-bottom:clamp(48px,6vw,88px)}
 .h-intro{grid-area:intro}
