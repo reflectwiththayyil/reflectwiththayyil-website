@@ -333,14 +333,13 @@ function vHome() {
     const pre = !!(L.pcTitle && L.pcTitle[LI()]);
     const pd = dp(LAUNCH), me = Object.keys(P).find(k => /^Mathew/.test(P[k].n[0])) || Object.keys(P)[0];
     const card = pre ? `<article class="today3">
-    <a class="t3" href="${pu('prayer')}" aria-label="${esc(t('pcTitle'))}">
+    <div class="t3">
       <span class="t3h"><span class="t3n">${pd.n}</span><span class="t3m"><b>${t('pcWhen')}</b><span>${WD[LI()][pd.w]} · ${MO[LI()][pd.m]} ${pd.y}</span></span></span>
       <span class="sec t3s">${ic('guided', 20)}${t('pcLab')}</span>
       <span class="d t3t">${t('pcTitle')}</span>
       <blockquote class="verse t3v">“${t('pcVerse')}”</blockquote>
       <span class="t3f"><span class="vref">${t('pcRef')}</span>${me ? `<span class="t3by">${av(me)}${pick(P[me].n)}</span>` : ''}</span>
-      <span class="t3r">${t('pcCta')} <i aria-hidden="true">→</i></span>
-    </a>
+    </div>
     ${countdown()}
   </article>` : '';
     const soonLine = pre && L.soonDate[LI()] ? t('soonDate') : t('soon');
