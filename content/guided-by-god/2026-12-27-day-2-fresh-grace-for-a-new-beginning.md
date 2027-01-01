@@ -13,10 +13,10 @@ message: >-
   in small drops; it comes from His endless fullness, meaning yesterday’s
   struggles can never drain today's supply. Every new morning brings a brand-new
   wave of grace, forgiveness, and strength tailored specifically for the hours
-  ahead of you.  
-
-  **Living It Out Today:** Let go of one regret or frustration from yesterday,
-  thank God for His fresh wave of grace, and step into today with a clean slate.
+  ahead of you.
+prayer: >-
+  Living It Out Today: Let go of one regret or frustration from yesterday, thank
+  God for His fresh wave of grace, and step into today with a clean slate.
 video:
   kind: This message on video
 malayalam:
