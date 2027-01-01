@@ -61,5 +61,5 @@ hindi:
     परमेश्वर के अनुग्रह की नई लहर के लिए उसका धन्यवाद कीजिए, और एक नई शुरुआत के
     साथ आज के दिन में कदम रखिए।
 translations_checked: true
-draft: false
+draft: true
 ---
