@@ -77,6 +77,6 @@ message: |-
   O Son of God.
 video:
   kind: A greeting
-translations_checked: false
+translations_checked: true
 draft: false
 ---
