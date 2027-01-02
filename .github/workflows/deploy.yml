@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    # Every morning at 05:01 India time (23:31 UTC), so messages dated today appear
+    # A last resort: morning.yml publishes at 5:00 am India time. This one (23:31 UTC) usually runs late.
     - cron: "31 23 * * *"
   workflow_dispatch:
 

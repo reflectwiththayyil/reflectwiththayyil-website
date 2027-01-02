@@ -24,6 +24,7 @@ The website at **reflectwiththayyil.com**: daily messages from Mathew K Thayyil 
 | `build.mjs` | Turns the content into the website |
 | `.pages.yml` | What the editor shows Mathew |
 | `.github/workflows/deploy.yml` | Publishes the site on every change and every morning |
+| `.github/workflows/morning.yml` | Starts each morning's publish at exactly 5 am India time |
 
 ## Working on it
 
